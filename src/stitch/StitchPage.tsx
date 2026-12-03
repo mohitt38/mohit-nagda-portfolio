@@ -574,6 +574,54 @@ export function StitchPage() {
 </div>
 </div>
 </div>
+{/* GITHUB WRAPPED 2026 */}
+<div className="p-space-lg rounded-xl bg-surface-container-low flex flex-col lg:flex-row gap-space-xl items-center shadow-lg">
+<div className="lg:w-1/2 flex flex-col gap-space-md">
+<div className="flex items-center gap-space-xs">
+<span className="font-mono-meta text-mono-meta text-primary font-semibold">ACTIVITY // 2026 WRAPPED</span>
+<span className="text-outline">•</span>
+<span className="font-mono-meta text-mono-meta text-on-surface-variant">GITHUB TELEMETRY</span>
+</div>
+<h3 className="font-headline-lg text-headline-lg text-on-surface">Public proof of the build habit.</h3>
+<p className="font-body-md text-body-md text-on-surface-variant">
+              Consistent shipping across Python AI pipelines, TypeScript interfaces, and backend services throughout 2026, logging 1,050 commits and ranking in the Top 2% (Elite Class) on GitHub.
+            </p>
+<div className="grid grid-cols-2 gap-space-sm p-space-sm rounded bg-surface-container">
+<div>
+<span className="font-mono-meta text-[10px] text-outline uppercase block">ANNUAL OUTPUT</span>
+<span className="font-mono-metric text-mono-metric text-on-surface font-medium">1,050 Commits (Top 2%)</span>
+</div>
+<div>
+<span className="font-mono-meta text-[10px] text-outline uppercase block">PRIMARY STACK</span>
+<span className="font-mono-metric text-mono-metric text-primary font-medium">Python 60% • TS 35%</span>
+</div>
+</div>
+<div className="flex flex-wrap gap-space-xs font-mono-meta text-[11px] text-outline">
+<span className="px-2 py-1 rounded bg-surface-container-high">Elite Class</span>
+<span className="px-2 py-1 rounded bg-surface-container-high">7-Day Streak</span>
+<span className="px-2 py-1 rounded bg-surface-container-high">Peak: October</span>
+<span className="px-2 py-1 rounded bg-surface-container-high">Best Day: Wed</span>
+</div>
+<div className="flex items-center gap-space-md pt-space-xs">
+<a className="inline-flex items-center gap-space-xs font-mono-metric text-mono-metric text-primary hover:text-on-surface transition-colors" href="https://github.com/mohitt38" rel="noopener noreferrer" target="_blank">
+<span className="material-symbols-outlined text-[16px]">code</span>
+<span className="">Explore github.com/mohitt38 →</span>
+</a>
+<span className="font-mono-meta text-mono-meta text-outline">@MOHITT38</span>
+</div>
+</div>
+{/* Theme-Adaptive GitHub Wrapped Showcase Frame */}
+<div className="lg:w-1/2 w-full p-space-sm rounded-lg bg-[#0c0e11] border border-outline-variant/40 flex flex-col gap-space-xs shadow-inner">
+<div className="flex items-center justify-between px-1 font-mono-meta text-[11px]">
+<span className="text-[#8c909f]">TELEMETRY // GIT-WRAPPED_2026</span>
+<span className="text-[#adc6ff]">@mohitt38</span>
+</div>
+<div className="w-full aspect-[4/3] overflow-hidden rounded bg-black">
+<img alt="Mohit Nagda 2026 GitHub Wrapped: 1,050 commits, Top 2%, Python 60% and TypeScript 35%" className="theme-only-dark w-full h-full object-cover object-center" loading="lazy" src="/github-wrapped-2026-dark.jpg"/>
+<img alt="Mohit Nagda 2026 GitHub Wrapped: 1,050 commits, Top 2%, Python 60% and TypeScript 35%" className="theme-only-light w-full h-full object-cover object-center" loading="lazy" src="/github-wrapped-2026-light.jpg"/>
+</div>
+</div>
+</div>
 </div>
 </div>
 </section>

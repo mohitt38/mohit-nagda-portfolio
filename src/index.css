@@ -305,6 +305,22 @@ html.dark .stack-ink {
   filter: invert(1);
 }
 
+.theme-only-dark {
+  display: block;
+}
+
+.theme-only-light {
+  display: none;
+}
+
+html.light .theme-only-dark {
+  display: none;
+}
+
+html.light .theme-only-light {
+  display: block;
+}
+
 @keyframes gridPan {
   to {
     background-position: 28px 28px;
