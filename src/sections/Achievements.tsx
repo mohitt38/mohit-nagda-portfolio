@@ -10,7 +10,7 @@ export function Achievements() {
           index="07"
           eyebrow="Achievements"
           title="Papers, training, and one exhibition."
-          lede="Research status stays qualified. Certifications are only the ones I have completed, plus RHCSA training with the exam still pending."
+          lede="Research status stays qualified. Certifications are only the ones I have completed."
         />
         <div className="mt-12 grid items-stretch gap-4 md:grid-cols-2">
           {credentials.map((item, index) => (

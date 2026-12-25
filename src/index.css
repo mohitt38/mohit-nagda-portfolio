@@ -302,7 +302,7 @@ html.light {
 }
 
 html.dark .stack-ink {
-  filter: invert(1);
+  filter: brightness(0) invert(1);
 }
 
 .theme-only-dark {
@@ -552,6 +552,12 @@ html.light .theme-only-light {
     -webkit-font-smoothing: antialiased;
   }
 }
+
+/* Google's icon stylesheet sets 24px outside any layer, which beats the size classes. */
+.material-symbols-outlined.text-\[14px\] { font-size: 14px; }
+.material-symbols-outlined.text-\[16px\] { font-size: 16px; }
+.material-symbols-outlined.text-\[18px\] { font-size: 18px; }
+.material-symbols-outlined.text-\[20px\] { font-size: 20px; }
 
 .scanline-effect {
   animation: scanbeam 4s ease-in-out infinite;

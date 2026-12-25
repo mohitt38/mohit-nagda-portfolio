@@ -2,7 +2,7 @@
 
 **Live site:** [mohit-nagda.vercel.app](https://mohit-nagda.vercel.app)
 
-Personal portfolio for **Mohit Nagda**, a final-year B.Tech Computer Science (Artificial Intelligence) student building practical AI systems across generative AI, language models, clinical NLP, RAG, and Python backend development.
+Personal portfolio for **Mohit Nagda**, an AI engineer, full-stack developer and final-year B.Tech Computer Science (Artificial Intelligence) student. Featured projects: UDR GO, SkyGuard AI, AgriNova, internal business portals, Document Summarizer, Meeting Task Manager and Parcel Label Reader.
 
 - **Live site:** [https://mohit-nagda.vercel.app](https://mohit-nagda.vercel.app)
 - **Resume:** [Mohit-Nagda-Resume.pdf](https://mohit-nagda.vercel.app/Mohit-Nagda-Resume.pdf)
@@ -14,7 +14,7 @@ Personal portfolio for **Mohit Nagda**, a final-year B.Tech Computer Science (Ar
 
 ## Featured Tech Stack
 
-All 20 tool and framework logos showcased on the portfolio:
+All 19 tool and framework logos showcased on the portfolio:
 
 <p align="left">
   <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mohitt38/mohitt38/main/icons/cursor-dark.svg" /><img src="public/icons/cursor.svg" width="24" height="24" alt="Cursor" title="Cursor" /></picture>&nbsp;
@@ -35,8 +35,7 @@ All 20 tool and framework logos showcased on the portfolio:
   <img src="public/icons/opencv.svg" width="24" height="24" alt="OpenCV" title="OpenCV" />&nbsp;
   <img src="public/icons/git.svg" width="24" height="24" alt="Git" title="Git" />&nbsp;
   <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mohitt38/mohitt38/main/icons/github-dark.svg" /><img src="public/icons/github.svg" width="24" height="24" alt="GitHub" title="GitHub" /></picture>&nbsp;
-  <img src="public/icons/linux.svg" width="24" height="24" alt="Linux" title="Linux" />&nbsp;
-  <img src="public/icons/redhat.svg" width="24" height="24" alt="Red Hat (RHCSA)" title="Red Hat (RHCSA)" />
+  <img src="public/icons/linux.svg" width="24" height="24" alt="Linux" title="Linux" />
 </p>
 
 **Site engineering stack:**
@@ -52,9 +51,9 @@ All 20 tool and framework logos showcased on the portfolio:
 
 - Dual **Dark (`#111317`) and Light (`#f7f8fa`)** themes with instant CSS token switching
 - Interactive hero terminal, live tech stack marquee, and AI architecture system map
-- Case study cards with inline visual previews (RAG trace, audio waveform, OCR bounding boxes)
+- Seven project cards with app screenshots, worked examples, and live demo and source links
 - Theme-adaptive **2026 GitHub Wrapped** showcase card
-- Research publications, filterable Technical Matrix (`stitch/`), academics, and visible FAQ (`#faq`)
+- Research publications, filterable skills section (`stitch/`), academics, and visible FAQ (`#faq`)
 - Machine-readable endpoints (`/llms.txt`, `/llms-full.txt`, `/profile.md`, `/sitemap.xml`)
 
 ---
@@ -102,7 +101,8 @@ src/
   theme/         Dark / Light ThemeProvider
   hooks/         Scroll and active-section hooks
 public/
-  icons/         20 SVG tech stack logos
+  icons/         19 SVG tech stack logos
+  udr-go-*.jpg   UDR GO app screenshots
   *.jpg / *.png  Portrait, favicon, OG image, and 2026 GitHub Wrapped dark/light cards
   Mohit-Nagda-Resume.pdf
 ```

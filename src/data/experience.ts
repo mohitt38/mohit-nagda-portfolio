@@ -30,7 +30,7 @@ export const experience: ExperienceItem[] = [
     role: "AI Research Intern",
     org: "Tech Adaptive Pandit Pty Ltd",
     place: "Australia · Remote",
-    dates: "December 2025 - June 2026",
+    dates: "January 2026 - June 2026",
     summary:
       "Applied LLM research for clinical healthcare systems, centered on SOAP note generation and diagnostic reasoning.",
     points: [
@@ -42,10 +42,10 @@ export const experience: ExperienceItem[] = [
   },
   {
     id: "grass",
-    role: "AI/ML Trainee",
+    role: "AI/ML Intern",
     org: "Grass Solutions Pvt. Ltd.",
     place: "Udaipur",
-    dates: "June 2025 - July 2025",
+    dates: "June 2025 - August 2025",
     summary:
       "Built end-to-end machine learning pipelines across business use cases, from raw data through evaluation.",
     points: [

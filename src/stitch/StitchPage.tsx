@@ -19,22 +19,22 @@ export function StitchPage() {
   <div className="page-dot page-dot-6" />
 </div>
 <StitchHeader /><main className="relative z-10 w-full pt-16 min-h-screen"><div className="flex flex-col w-full text-on-surface">
-{/* THEME CONTROLLER & TELEMETRY SCRIPT */}
+{/* PAGE */}
 
 {/* 00 // HERO SECTION */}
 <section className="relative w-full max-w-[1280px] mx-auto px-gutter-mobile lg:px-gutter py-space-xl lg:py-margin overflow-hidden" id="home">
 <div className="relative grid grid-cols-1 lg:grid-cols-12 gap-space-xl items-center">
-{/* Left Column: Architectural Thesis */}
+{/* Left column: introduction */}
 <div className="lg:col-span-7 flex flex-col gap-space-lg">
 {/* Live Status Metric Pill */}
 <div className="flex flex-wrap items-center gap-space-sm">
 <div className="inline-flex items-center gap-space-xs px-space-sm py-1 rounded-full bg-surface-container-high">
 <span className="w-2 h-2 rounded-full bg-primary animate-pulse"></span>
-<span className="font-mono-meta text-mono-meta tracking-wider uppercase text-on-surface-variant">STRONG CODER • VIBE WITH DEPTH</span>
+<span className="font-mono-meta text-mono-meta tracking-wider uppercase text-on-surface-variant">AI • FULL STACK • MOBILE</span>
 </div>
 <div className="inline-flex items-center gap-space-xs px-space-sm py-1 rounded-full bg-surface-container-low">
 <span className="material-symbols-outlined text-primary text-[14px]">terminal</span>
-<span className="font-mono-meta text-mono-meta text-on-surface-variant uppercase">Open to AI Engineer roles</span>
+<span className="font-mono-meta text-mono-meta text-on-surface-variant uppercase">Open to AI and software roles</span>
 </div>
 </div>
 {/* Hero Headline */}
@@ -43,14 +43,14 @@ export function StitchPage() {
             Mohit Nagda
           </h1>
 <p className="font-headline-md text-headline-md text-primary mt-space-xs">
-            Real code. Vibe speed. Zero shortcuts.
+            AI Engineer and Full-Stack Developer
           </p>
 <p className="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mt-space-sm">
-            I am <strong className="text-on-surface font-semibold">Mohit Nagda</strong> - a strong AI engineer from Udaipur first, and a vibe coder who covers the whole stack without cutting corners. Speed from vibes, depth from real engineering: production LLM pipelines, RAG that retrieves with receipts, clinical NLP for notes that matter, and Python backends that stay up - no half-built demos, no missing pieces. Then the tools people actually use: multilingual farming chatbots, document summarizers, meeting-to-task flows, and OCR that reads the label.
+            I am a final-year Computer Science (AI) student from Udaipur. I build complete products, from the Python backend and AI models to the app people use. My main project is <strong className="text-on-surface font-semibold whitespace-nowrap">UDR GO</strong>, a bilingual bus app for Udaipur with its own admin console and API.
           </p>
 </div>
 <StitchTerminal />
-{/* Telemetry Data Strip */}
+{/* Quick facts */}
 <div className="grid grid-cols-1 gap-space-sm rounded bg-surface-container-low p-space-md shadow-sm sm:grid-cols-3">
 <div className="flex flex-col">
 <span className="font-mono-meta text-mono-meta text-outline uppercase">EDUCATION</span>
@@ -70,40 +70,40 @@ export function StitchPage() {
 </div>
 {/* Action Matrix */}
 <div className="flex flex-wrap items-center gap-space-md pt-space-xs">
-<a className="inline-flex items-center gap-space-sm px-space-lg py-space-sm rounded font-mono-metric text-mono-metric font-medium bg-primary text-on-primary hover:bg-primary-fixed-dim transition-all shadow-md" href="#projects">
+<a className="inline-flex w-full items-center justify-center gap-space-sm px-space-lg py-space-sm sm:w-auto rounded font-mono-metric text-mono-metric font-medium bg-primary text-on-primary hover:bg-primary-fixed-dim transition-all shadow-md" href="#projects">
 <span className="">Explore My Work</span>
 <span className="material-symbols-outlined text-[16px]">arrow_downward</span>
 </a>
-<a className="inline-flex items-center gap-space-sm px-space-lg py-space-sm rounded font-mono-metric text-mono-metric text-on-surface bg-surface-container hover:bg-surface-container-high transition-colors" href="#contact">
+<a className="inline-flex w-full items-center justify-center gap-space-sm px-space-lg py-space-sm sm:w-auto rounded font-mono-metric text-mono-metric text-on-surface bg-surface-container hover:bg-surface-container-high transition-colors" href="#contact">
 <span className="">Let's Connect</span>
 <span className="material-symbols-outlined text-[16px]">send</span>
 </a>
-<a className="inline-flex items-center gap-space-xs px-space-md py-space-sm rounded font-mono-meta text-mono-meta text-primary hover:text-on-surface transition-colors" href="#system-map">
+<a className="inline-flex w-full items-center justify-center gap-space-xs py-space-sm sm:w-auto xl:px-space-md rounded font-mono-meta text-mono-meta text-primary hover:text-on-surface transition-colors" href="#system-map">
 <span className="material-symbols-outlined text-[14px]">account_tree</span>
-<span className="">View Architecture Map →</span>
+<span className="">View AI System Map →</span>
 </a>
 </div>
 {/* Social Handles Strip */}
 <div className="flex flex-wrap items-center gap-space-md pt-space-sm font-mono-meta text-mono-meta text-on-surface sm:gap-space-lg">
 <a className="flex items-center gap-space-xs transition-colors hover:text-primary" href="https://github.com/mohitt38" rel="noopener noreferrer" target="_blank">
-<span className="material-symbols-outlined text-[14px]">code</span> github.com/mohitt38
+<span className="material-symbols-outlined text-[16px]">code</span> GitHub
           </a>
 <a className="flex items-center gap-space-xs transition-colors hover:text-primary" href="https://www.linkedin.com/in/mohitnagda/" rel="noopener noreferrer" target="_blank">
-<SocialGlyph name="linkedin" /> linkedin.com/in/mohitnagda
+<SocialGlyph name="linkedin" /> LinkedIn
           </a>
 <a className="flex items-center gap-space-xs transition-colors hover:text-primary" href="https://www.instagram.com/_.mohiittt__/" rel="noopener noreferrer" target="_blank">
-<SocialGlyph name="instagram" /> instagram
+<SocialGlyph name="instagram" /> Instagram
           </a>
 <a className="flex items-center gap-space-xs transition-colors hover:text-primary" href="https://x.com/mohitt_19" rel="noopener noreferrer" target="_blank">
-<SocialGlyph name="x" /> x.com/mohitt_19
+<SocialGlyph name="x" /> X
           </a>
 <a className="flex items-center gap-space-xs transition-colors hover:text-primary" href="mailto:nagdamohit19@gmail.com">
-<span className="material-symbols-outlined text-[14px]">mail</span> nagdamohit19@gmail.com
+<span className="material-symbols-outlined text-[16px]">mail</span> nagdamohit19@gmail.com
           </a>
 </div>
 </div>
-{/* Right Column: Developer Avatar & Spatial Telemetry Frame */}
-<div className="lg:col-span-5 relative flex flex-col items-center">
+{/* Right Column: portrait */}
+<div className="lg:col-span-5 relative flex flex-col items-center lg:items-end">
 {/* Blueprint Back-Glow Ambient Circle */}
 <div className="absolute -inset-4 bg-primary-container/10 rounded-full blur-3xl pointer-events-none"></div>
 <div className="relative w-full max-w-[420px] rounded-xl bg-surface-container-low shadow-xl p-space-md flex flex-col gap-space-md overflow-hidden">
@@ -111,20 +111,20 @@ export function StitchPage() {
 <div className="flex items-center justify-between pb-space-xs">
 <div className="flex items-center gap-space-xs">
 <span className="w-2 h-2 rounded-full bg-primary"></span>
-<span className="font-mono-meta text-mono-meta uppercase tracking-wider text-on-surface-variant">SPEC: GEN-AI / RAG / PYTHON</span>
+<span className="font-mono-meta text-mono-meta uppercase tracking-wider text-on-surface-variant">AI / RAG / PYTHON</span>
 </div>
-<span className="font-mono-meta text-mono-meta text-primary">SYS.ID: NAGDA.EXE</span>
+<span className="font-mono-meta text-mono-meta text-primary">@mohitt38</span>
 </div>
 {/* Developer Avatar Frame */}
 <div className="relative w-full aspect-square rounded-lg bg-surface-container-lowest flex items-center justify-center overflow-hidden">
-<img alt="Mohit Nagda - AI Systems Engineer" className="w-full h-full object-cover object-center filter drop-shadow-[0_8px_24px_rgba(0,0,0,0.6)]" src="/stitch-portrait.jpg"/>
-{/* Corner Telemetry Overlay Ticks */}
+<img alt="Illustrated portrait of Mohit Nagda, AI Engineer" className="w-full h-full object-cover object-center filter drop-shadow-[0_8px_24px_rgba(0,0,0,0.6)]" src="/stitch-portrait.jpg"/>
+{/* Availability label */}
 <div className="absolute bottom-2 right-2 z-20 max-w-[calc(100%-1rem)] rounded bg-[#0c0e11]/95 px-space-xs py-1 text-right font-mono-meta text-[10px] leading-snug text-[#e2e2e6] shadow-sm">
               OPEN TO ROLES<br />
               <span className="font-semibold text-[#adc6ff]">UDAIPUR • REMOTE • RELOCATE</span>
             </div>
 <div className="scanline-effect absolute inset-x-0 h-16 bg-gradient-to-b from-transparent via-primary/20 to-transparent pointer-events-none z-10"></div><div className="absolute inset-0 pointer-events-none border border-primary/20 rounded-lg"></div></div>
-{/* Bottom Micro Telemetry Metrics */}
+{/* Affiliation and status */}
 <div className="flex items-center justify-between font-mono-meta text-mono-meta p-space-sm rounded bg-surface-container">
 <div className="flex flex-col">
 <span className="text-outline uppercase text-[10px]">AFFILIATION</span>
@@ -144,39 +144,39 @@ export function StitchPage() {
 <section className="w-full bg-surface-container-lowest py-space-xl lg:py-margin" id="about">
 <div className="max-w-[1280px] mx-auto px-gutter-mobile lg:px-gutter flex flex-col gap-space-xl">
 {/* Section Header */}
-<div className="flex flex-col md:flex-row md:items-end justify-between gap-space-md">
+<div className="flex flex-col lg:flex-row lg:items-end justify-between gap-space-md">
 <div className="flex flex-col gap-space-xs">
-<div className="flex items-center gap-space-xs">
-<span className="font-mono-meta text-mono-meta text-primary font-semibold">01 // CONTEXT &amp; PHILOSOPHY</span>
+<div className="flex items-center gap-space-sm">
+<span className="font-mono-meta text-mono-meta text-primary font-semibold">01 // ABOUT</span>
 <span className="text-outline">-</span>
-<span className="font-mono-meta text-mono-meta text-on-surface-variant uppercase">ARCHITECTURAL PROFILE</span>
+<span className="font-mono-meta text-mono-meta text-on-surface-variant uppercase">PROFILE</span>
 </div>
 <h2 className="font-headline-lg text-headline-lg text-on-surface">Curiosity drives the build.</h2>
 </div>
 <p className="font-mono-metric text-mono-metric text-outline max-w-md">
-          Designing at the intersection of statistical machine learning, language models, and high-performance server architectures.
+          AI models, Python backends, and the web and mobile apps built on top of them.
         </p>
 </div>
 {/* Narrative Context */}
-<div className="p-space-lg rounded-lg bg-surface-container flex flex-col md:flex-row gap-space-xl items-start">
-<div className="md:w-2/3 flex flex-col gap-space-md text-on-surface-variant font-body-md text-body-md leading-relaxed">
+<div className="p-space-lg rounded-lg bg-surface-container flex flex-col lg:flex-row gap-space-lg lg:gap-space-xl items-start shadow-md">
+<div className="lg:w-2/3 flex flex-col gap-space-md text-on-surface-variant font-body-md text-body-md leading-relaxed">
 <p className="">
-            I am a final-year Computer Science and Engineering student specializing in Artificial Intelligence at Geetanjali Institute of Technical Studies (GITS), Udaipur, maintaining a <strong className="text-on-surface">9.0 / 10.0 CGPA</strong>. My work focuses on demystifying applied AI - bridging the gap between cutting-edge foundation models and deterministic, reliable software solutions.
+            I am a final-year Computer Science and Engineering student specializing in Artificial Intelligence at Geetanjali Institute of Technical Studies (GITS), Udaipur, with a <strong className="text-on-surface whitespace-nowrap">9.0 / 10.0 CGPA</strong>. I like taking a real problem and turning it into a product that people can use.
           </p>
 <p className="">
-            Rather than assembling superficial wrapper prototypes, I investigate the inner mechanics of language models: vector indices, semantic embeddings, context management, and latency-optimized inference loops. Across my internships and research projects, I have developed tools ranging from multilingual agronomic reasoning engines to automated clinical note synthesizers.
+            In my internships I worked on an AI content platform, clinical language-model research and machine learning pipelines. In my own projects I build the whole system: data, model, API and interface. UDR GO is the largest of them, with a passenger app, an admin console and a backend.
           </p>
 </div>
-<div className="md:w-1/3 flex flex-col gap-space-sm w-full">
+<div className="lg:w-1/3 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-1 gap-space-sm w-full">
 <div className="p-space-md rounded bg-surface-container-high flex flex-col gap-space-xs">
 <span className="font-mono-meta text-mono-meta text-outline uppercase">CORE SPECIALIZATION</span>
-<span className="font-headline-sm text-headline-sm text-on-surface">Applied Generative AI &amp; RAG</span>
-<span className="font-mono-meta text-mono-meta text-primary">Python • LangChain • FastAPI</span>
+<span className="font-headline-sm text-headline-sm text-on-surface">Generative AI &amp; Full Stack</span>
+<span className="font-mono-meta text-mono-meta text-primary">Python • FastAPI • React</span>
 </div>
 <div className="p-space-md rounded bg-surface-container-high flex flex-col gap-space-xs">
-<span className="font-mono-meta text-mono-meta text-outline uppercase">VERIFIED MILESTONE</span>
-<span className="font-headline-sm text-headline-sm text-on-surface">2 Peer-Reviewed Papers</span>
-<span className="font-mono-meta text-mono-meta text-on-surface-variant">Healthcare AI • Agentic Workflows</span>
+<span className="font-mono-meta text-mono-meta text-outline uppercase">RESEARCH</span>
+<span className="font-headline-sm text-headline-sm text-on-surface">1 Paper, 1 Book Chapter</span>
+<span className="font-mono-meta text-mono-meta text-on-surface-variant">Camera-ready • Under review</span>
 </div>
 </div>
 </div>
@@ -186,48 +186,48 @@ export function StitchPage() {
 <div className="p-space-lg rounded-lg bg-surface-container-low hover:bg-surface-container transition-all flex flex-col justify-between gap-space-lg group">
 <div className="flex flex-col gap-space-sm">
 <div className="flex items-center justify-between">
-<span className="font-mono-meta text-mono-meta text-primary font-semibold">BLOCK 01</span>
+<span className="font-mono-meta text-mono-meta text-primary font-semibold">FOCUS 01</span>
 <span className="material-symbols-outlined text-outline group-hover:text-primary transition-colors">psychology</span>
 </div>
 <h3 className="font-headline-md text-headline-md text-on-surface">AI Systems &amp; RAG</h3>
 <p className="font-body-md text-body-md text-on-surface-variant">
-              Designing contextual retrieval pipelines, hybrid search mechanisms, and prompt routing. Mitigating hallucinations with grounded domain knowledge for farmers and clinical professionals.
+              Chatbots that search real documents before they answer. AgriNova uses this to give crop advice in Hindi, English and Punjabi.
             </p>
 </div>
 <div className="flex flex-wrap gap-space-xs font-mono-meta text-[11px] text-outline pt-space-xs">
 <span className="px-2 py-0.5 rounded bg-surface-container-highest">ChromaDB</span>
 <span className="px-2 py-0.5 rounded bg-surface-container-highest">LangChain</span>
-<span className="px-2 py-0.5 rounded bg-surface-container-highest">Llama-3</span>
+<span className="px-2 py-0.5 rounded bg-surface-container-highest">Gemini API</span>
 </div>
 </div>
 {/* Block 02: Engineering */}
 <div className="p-space-lg rounded-lg bg-surface-container-low hover:bg-surface-container transition-all flex flex-col justify-between gap-space-lg group">
 <div className="flex flex-col gap-space-sm">
 <div className="flex items-center justify-between">
-<span className="font-mono-meta text-mono-meta text-primary font-semibold">BLOCK 02</span>
+<span className="font-mono-meta text-mono-meta text-primary font-semibold">FOCUS 02</span>
 <span className="material-symbols-outlined text-outline group-hover:text-primary transition-colors">developer_board</span>
 </div>
-<h3 className="font-headline-md text-headline-md text-on-surface">Production Engineering</h3>
+<h3 className="font-headline-md text-headline-md text-on-surface">Full-Stack Engineering</h3>
 <p className="font-body-md text-body-md text-on-surface-variant">
-              Developing resilient Python services with FastAPI and Flask. Architecting automated script-to-content generation pipelines and streaming API endpoints.
+              Python APIs with a proper database, and the web and mobile apps that use them. UDR GO connects a passenger app and an admin console to one backend.
             </p>
 </div>
 <div className="flex flex-wrap gap-space-xs font-mono-meta text-[11px] text-outline pt-space-xs">
 <span className="px-2 py-0.5 rounded bg-surface-container-highest">FastAPI</span>
-<span className="px-2 py-0.5 rounded bg-surface-container-highest">Flask</span>
-<span className="px-2 py-0.5 rounded bg-surface-container-highest">Python</span>
+<span className="px-2 py-0.5 rounded bg-surface-container-highest">React</span>
+<span className="px-2 py-0.5 rounded bg-surface-container-highest">PostgreSQL</span>
 </div>
 </div>
 {/* Block 03: Research */}
 <div className="p-space-lg rounded-lg bg-surface-container-low hover:bg-surface-container transition-all flex flex-col justify-between gap-space-lg group">
 <div className="flex flex-col gap-space-sm">
 <div className="flex items-center justify-between">
-<span className="font-mono-meta text-mono-meta text-primary font-semibold">BLOCK 03</span>
+<span className="font-mono-meta text-mono-meta text-primary font-semibold">FOCUS 03</span>
 <span className="material-symbols-outlined text-outline group-hover:text-primary transition-colors">biotech</span>
 </div>
 <h3 className="font-headline-md text-headline-md text-on-surface">Clinical AI Research</h3>
 <p className="font-body-md text-body-md text-on-surface-variant">
-              Benchmarking LLMs for healthcare SOAP note generation, medical entity classification, and autonomous clinical agents. Validating factual consistency and diagnostic reasoning.
+              Studying how well language models write clinical SOAP notes, with a focus on accuracy and diagnostic reasoning.
             </p>
 </div>
 <div className="flex flex-wrap gap-space-xs font-mono-meta text-[11px] text-outline pt-space-xs">
@@ -244,10 +244,10 @@ export function StitchPage() {
 <div className="max-w-[1280px] mx-auto px-gutter-mobile lg:px-gutter flex flex-col gap-space-xl">
 {/* Section Header */}
 <div className="flex flex-col gap-space-xs">
-<div className="flex items-center gap-space-xs">
-<span className="font-mono-meta text-mono-meta text-primary font-semibold">02 // TRACK RECORD</span>
+<div className="flex items-center gap-space-sm">
+<span className="font-mono-meta text-mono-meta text-primary font-semibold">02 // EXPERIENCE</span>
 <span className="text-outline">-</span>
-<span className="font-mono-meta text-mono-meta text-on-surface-variant uppercase">INDUSTRY EXPERIENCE</span>
+<span className="font-mono-meta text-mono-meta text-on-surface-variant uppercase">INTERNSHIPS</span>
 </div>
 <h2 className="font-headline-lg text-headline-lg text-on-surface">Learning by building.</h2>
 </div>
@@ -261,21 +261,21 @@ export function StitchPage() {
 </div>
 <h3 className="font-headline-md text-headline-md text-on-surface">Full Stack Intern</h3>
 <span className="font-mono-metric text-mono-metric text-primary">Toba Tech Solutions</span>
-<span className="font-mono-meta text-mono-meta text-outline">Udaipur, Rajasthan • July 2026 - November 2026</span>
+<span className="font-mono-meta text-mono-meta text-outline">Udaipur, Rajasthan • <span className="whitespace-nowrap">July 2026 - November 2026</span></span>
 </div>
 <div className="lg:w-2/3 flex flex-col gap-space-md">
 <ul className="flex flex-col gap-space-sm text-body-md font-body-md text-on-surface-variant list-none">
 <li className="flex items-start gap-space-sm">
-<span className="material-symbols-outlined text-primary text-[18px] mt-1 shrink-0">check_circle</span>
-<span className="">Architecting high-throughput backend services for <strong className="text-on-surface">ContentX</strong>, handling automated image synthesis and script transformation workloads.</span>
+<span className="material-symbols-outlined text-primary text-[18px] mt-[3px] shrink-0">check_circle</span>
+<span className="">Built frontend and Python backend features for <strong className="text-on-surface">ContentX</strong>, an AI content platform.</span>
 </li>
 <li className="flex items-start gap-space-sm">
-<span className="material-symbols-outlined text-primary text-[18px] mt-1 shrink-0">check_circle</span>
-<span className="">Optimizing REST API responses and background asynchronous task queues to decrease latency across generative pipelines by 38%.</span>
+<span className="material-symbols-outlined text-primary text-[18px] mt-[3px] shrink-0">check_circle</span>
+<span className="">Worked on AI image generation features for the platform.</span>
 </li>
 <li className="flex items-start gap-space-sm">
-<span className="material-symbols-outlined text-primary text-[18px] mt-1 shrink-0">check_circle</span>
-<span className="">Integrating stable generative visual pipelines with robust error handling and multi-client payload validation.</span>
+<span className="material-symbols-outlined text-primary text-[18px] mt-[3px] shrink-0">check_circle</span>
+<span className="">Worked on the generation workflow from script input to finished content, and helped the team maintain it.</span>
 </li>
 </ul>
 <div className="flex flex-wrap gap-space-xs font-mono-meta text-[11px] text-outline pt-space-xs">
@@ -295,21 +295,21 @@ export function StitchPage() {
 </div>
 <h3 className="font-headline-md text-headline-md text-on-surface">AI Research Intern</h3>
 <span className="font-mono-metric text-mono-metric text-primary">Tech Adaptive Pandit Pty Ltd</span>
-<span className="font-mono-meta text-mono-meta text-outline">Australia • Remote • Jan 2026 - June 2026</span>
+<span className="font-mono-meta text-mono-meta text-outline">Australia • Remote • <span className="whitespace-nowrap">Jan 2026 - June 2026</span></span>
 </div>
 <div className="lg:w-2/3 flex flex-col gap-space-md">
 <ul className="flex flex-col gap-space-sm text-body-md font-body-md text-on-surface-variant list-none">
 <li className="flex items-start gap-space-sm">
-<span className="material-symbols-outlined text-primary text-[18px] mt-1 shrink-0">check_circle</span>
-<span className="">Conducted applied research on foundational language models for autonomous <strong className="text-on-surface">Clinical SOAP note generation</strong> from patient-clinician conversations.</span>
+<span className="material-symbols-outlined text-primary text-[18px] mt-[3px] shrink-0">check_circle</span>
+<span className="">Researched how well language models write <strong className="text-on-surface">clinical SOAP notes</strong> and reason about diagnoses.</span>
 </li>
 <li className="flex items-start gap-space-sm">
-<span className="material-symbols-outlined text-primary text-[18px] mt-1 shrink-0">check_circle</span>
-<span className="">Formulated prompt engineering paradigms and token scoring protocols that minimized factual hallucinations in medical summary outputs.</span>
+<span className="material-symbols-outlined text-primary text-[18px] mt-[3px] shrink-0">check_circle</span>
+<span className="">Wrote the paper “Comparative Evaluation of LLM Models for Clinically Realistic SOAP Documentation”, now in camera-ready submission.</span>
 </li>
 <li className="flex items-start gap-space-sm">
-<span className="material-symbols-outlined text-primary text-[18px] mt-1 shrink-0">check_circle</span>
-<span className="">Co-authored 2 research papers documenting multi-agent clinical automation frameworks and empirical evaluation metrics.</span>
+<span className="material-symbols-outlined text-primary text-[18px] mt-[3px] shrink-0">check_circle</span>
+<span className="">Co-authored the book chapter “Agentic AI-Based Clinical Automation Framework for Healthcare Systems”, now under peer review.</span>
 </li>
 </ul>
 <div className="flex flex-wrap gap-space-xs font-mono-meta text-[11px] text-outline pt-space-xs">
@@ -328,21 +328,21 @@ export function StitchPage() {
 </div>
 <h3 className="font-headline-md text-headline-md text-on-surface">AI/ML Intern</h3>
 <span className="font-mono-metric text-mono-metric text-primary">Grass Solutions Pvt. Ltd.</span>
-<span className="font-mono-meta text-mono-meta text-outline">Udaipur, Rajasthan • June 2025 - August 2025</span>
+<span className="font-mono-meta text-mono-meta text-outline">Udaipur, Rajasthan • <span className="whitespace-nowrap">June 2025 - August 2025</span></span>
 </div>
 <div className="lg:w-2/3 flex flex-col gap-space-md">
 <ul className="flex flex-col gap-space-sm text-body-md font-body-md text-on-surface-variant list-none">
 <li className="flex items-start gap-space-sm">
-<span className="material-symbols-outlined text-primary text-[18px] mt-1 shrink-0">check_circle</span>
-<span className="">Constructed complete machine learning pipelines spanning data cleaning, exploratory analysis, categorical feature engineering, and model validation.</span>
+<span className="material-symbols-outlined text-primary text-[18px] mt-[3px] shrink-0">check_circle</span>
+<span className="">Built end-to-end machine learning pipelines: data ingestion, feature engineering, training and evaluation.</span>
 </li>
 <li className="flex items-start gap-space-sm">
-<span className="material-symbols-outlined text-primary text-[18px] mt-1 shrink-0">check_circle</span>
-<span className="">Implemented predictive classifiers and regression pipelines with Scikit-learn, achieving consistent test accuracy improvements across baseline benchmarks.</span>
+<span className="material-symbols-outlined text-primary text-[18px] mt-[3px] shrink-0">check_circle</span>
+<span className="">Trained supervised and unsupervised models with scikit-learn, Pandas and NumPy.</span>
 </li>
 <li className="flex items-start gap-space-sm">
-<span className="material-symbols-outlined text-primary text-[18px] mt-1 shrink-0">check_circle</span>
-<span className="">Collaborated on internal analytics dashboards utilizing Pandas, NumPy, and Matplotlib for automated report generation.</span>
+<span className="material-symbols-outlined text-primary text-[18px] mt-[3px] shrink-0">check_circle</span>
+<span className="">Explored TensorFlow and Keras neural networks for business prediction tasks.</span>
 </li>
 </ul>
 <div className="flex flex-wrap gap-space-xs font-mono-meta text-[11px] text-outline pt-space-xs">
@@ -361,259 +361,428 @@ export function StitchPage() {
 <section className="w-full py-space-xl lg:py-margin" id="projects">
 <div className="max-w-[1280px] mx-auto px-gutter-mobile lg:px-gutter flex flex-col gap-space-xl">
 {/* Section Header */}
-<div className="flex flex-col md:flex-row md:items-end justify-between gap-space-md">
+<div className="flex flex-col lg:flex-row lg:items-end justify-between gap-space-md">
 <div className="flex flex-col gap-space-xs">
-<div className="flex items-center gap-space-xs">
-<span className="font-mono-meta text-mono-meta text-primary font-semibold">03 // DELIVERED ARTIFACTS</span>
+<div className="flex items-center gap-space-sm">
+<span className="font-mono-meta text-mono-meta text-primary font-semibold">03 // PROJECTS</span>
 <span className="text-outline">-</span>
-<span className="font-mono-meta text-mono-meta text-on-surface-variant uppercase">PRODUCTION ARCHITECTURES</span>
+<span className="font-mono-meta text-mono-meta text-on-surface-variant uppercase">SELECTED WORK</span>
 </div>
 <h2 className="font-headline-lg text-headline-lg text-on-surface">Ideas into working systems.</h2>
 </div>
 <p className="font-mono-metric text-mono-metric text-outline max-w-md">
-          Applied solutions built for domain challenges: agriculture, document intelligence, speech-to-action, and automated computer vision OCR.
+          City transport, weather sensors, farming, business operations and document tools.
         </p>
 </div>
 {/* Projects Grid */}
 <div className="flex flex-col gap-space-xl">
-{/* PROJECT 01: AGRINOVA */}
+{/* PROJECT 01: UDR GO */}
 <div className="p-space-lg rounded-xl bg-surface-container-low flex flex-col lg:flex-row gap-space-xl items-center shadow-lg">
-<div className="lg:w-1/2 flex flex-col gap-space-md">
-<div className="flex items-center gap-space-xs">
-<span className="font-mono-meta text-mono-meta text-primary font-semibold">PROJECT // 01</span>
+<div className="lg:w-1/2 w-full flex flex-col gap-space-md">
+<div className="flex items-center gap-space-sm">
+<span className="font-mono-meta text-mono-meta text-primary font-semibold shrink-0">PROJECT // 01</span>
 <span className="text-outline">•</span>
-<span className="font-mono-meta text-mono-meta text-on-surface-variant">GENERATIVE AI • RAG • AGRI-TECH</span>
+<span className="font-mono-meta text-mono-meta text-on-surface-variant">MOBILE APP • FULL STACK</span>
 </div>
-<h3 className="font-headline-lg text-headline-lg text-on-surface">AgriNova - Multilingual Agricultural Advisory</h3>
+<h3 className="font-headline-lg text-headline-lg text-on-surface">UDR GO - Udaipur City Bus App</h3>
 <p className="font-body-md text-body-md text-on-surface-variant">
-              An intelligent agricultural decision-support engine helping farmers diagnose crop diseases, analyze practical soil requirements, and receive verified localized remedies. Built with multilingual RAG support spanning Hindi, English, and Punjabi.
+              A public transport platform for Udaipur that I designed and built: a passenger app, an admin console for staff, and the backend behind both. Riders can find buses, plan a trip and save their daily commute in English or Hindi.
             </p>
+<ul className="flex flex-col gap-space-sm font-body-md text-body-md text-on-surface-variant list-none">
+<li className="flex items-start gap-space-sm">
+<span className="material-symbols-outlined text-primary text-[18px] mt-[3px] shrink-0">check_circle</span>
+<span>Route search and trip planner that also work offline</span>
+</li>
+<li className="flex items-start gap-space-sm">
+<span className="material-symbols-outlined text-primary text-[18px] mt-[3px] shrink-0">check_circle</span>
+<span>Share My Bus, stop-arrival alerts and one-tap SOS for safety</span>
+</li>
+<li className="flex items-start gap-space-sm">
+<span className="material-symbols-outlined text-primary text-[18px] mt-[3px] shrink-0">check_circle</span>
+<span>Admin console with two-step sign-in for routes, buses and notices</span>
+</li>
+<li className="flex items-start gap-space-sm">
+<span className="material-symbols-outlined text-primary text-[18px] mt-[3px] shrink-0">check_circle</span>
+<span>FastAPI and PostGIS backend with Google sign-in and rate limits</span>
+</li>
+</ul>
 <div className="grid grid-cols-2 gap-space-sm p-space-sm rounded bg-surface-container">
 <div>
-<span className="font-mono-meta text-[10px] text-outline uppercase block">RETRIEVAL MODEL</span>
-<span className="font-mono-metric text-mono-metric text-on-surface font-medium">LangChain + Gemini</span>
+<span className="font-mono-meta text-[10px] text-outline uppercase block">Coverage</span>
+<span className="font-mono-metric text-mono-metric text-on-surface font-medium">21 routes, 310 stops</span>
 </div>
 <div>
-<span className="font-mono-meta text-[10px] text-outline uppercase block">SUPPORTED LOCALES</span>
-<span className="font-mono-metric text-mono-metric text-primary font-medium">HI, EN, PA (Multilingual)</span>
+<span className="font-mono-meta text-[10px] text-outline uppercase block">Platforms</span>
+<span className="font-mono-metric text-mono-metric text-primary font-medium">Android, Web, API</span>
 </div>
 </div>
 <div className="flex flex-wrap gap-space-xs font-mono-meta text-[11px] text-outline">
-<span className="px-2 py-1 rounded bg-surface-container-high">Gemini API</span>
-<span className="px-2 py-1 rounded bg-surface-container-high">LangChain</span>
-<span className="px-2 py-1 rounded bg-surface-container-high">Streamlit</span>
-<span className="px-2 py-1 rounded bg-surface-container-high">Vector Search</span>
-<span className="px-2 py-1 rounded bg-surface-container-high">Python 3.11</span>
+<span className="px-2 py-1 rounded bg-surface-container">React Native (Expo)</span>
+<span className="px-2 py-1 rounded bg-surface-container">Next.js</span>
+<span className="px-2 py-1 rounded bg-surface-container">TypeScript</span>
+<span className="px-2 py-1 rounded bg-surface-container">FastAPI</span>
+<span className="px-2 py-1 rounded bg-surface-container">PostgreSQL + PostGIS</span>
+<span className="px-2 py-1 rounded bg-surface-container">Redis</span>
 </div>
-<div className="flex items-center gap-space-md pt-space-xs">
-<a className="inline-flex items-center gap-space-xs font-mono-metric text-mono-metric text-primary hover:text-on-surface transition-colors" href="https://github.com/mohitt38" rel="noopener noreferrer" target="_blank">
+<div className="flex flex-wrap items-center gap-x-space-md gap-y-space-xs pt-space-xs">
+<a className="inline-flex items-center gap-space-xs font-mono-metric text-mono-metric text-primary hover:text-on-surface transition-colors" href="#contact">
+<span className="material-symbols-outlined text-[16px]">smartphone</span>
+<span className="">Ask for a Demo →</span>
+</a>
+<span className="font-mono-meta text-mono-meta text-outline">PRIVATE REPOSITORY</span>
+</div>
+</div>
+<div className="lg:w-1/2 w-full p-space-md rounded-lg bg-surface-container-lowest font-mono-meta text-[12px] flex flex-col gap-space-md shadow-inner">
+<div className="flex items-center justify-between gap-space-sm">
+<span className="text-outline">UDR GO // PASSENGER APP</span>
+<span className="text-primary text-right">ENGLISH + हिंदी</span>
+</div>
+<div className="mx-auto grid w-full max-w-[520px] grid-cols-2 gap-space-md lg:max-w-none">
+<img alt="UDR GO home screen showing nearby Udaipur bus stops and the buses at each stop" className="w-full rounded-xl border border-outline-variant/40" height={1280} loading="lazy" src="/udr-go-home.jpg" width={640}/>
+<img alt="UDR GO trip planner showing a direct bus from Sukhadia Circle to Dabok Airport" className="w-full rounded-xl border border-outline-variant/40" height={1280} loading="lazy" src="/udr-go-plan.jpg" width={640}/>
+</div>
+</div>
+</div>
+{/* PROJECT 02: SKYGUARD AI */}
+<div className="p-space-lg rounded-xl bg-surface-container-low flex flex-col lg:flex-row-reverse gap-space-xl items-center shadow-lg">
+<div className="lg:w-1/2 w-full flex flex-col gap-space-md">
+<div className="flex items-center gap-space-sm">
+<span className="font-mono-meta text-mono-meta text-primary font-semibold shrink-0">PROJECT // 02</span>
+<span className="text-outline">•</span>
+<span className="font-mono-meta text-mono-meta text-on-surface-variant">ML • ANOMALY DETECTION</span>
+</div>
+<h3 className="font-headline-lg text-headline-lg text-on-surface">SkyGuard AI - Weather Sensor Fault Detection</h3>
+<p className="font-body-md text-body-md text-on-surface-variant">
+              Checks temperature, pressure and humidity readings from automatic weather stations, flags likely sensor faults and explains each alert. A final-year project by a team of three, where I worked on the detection models and APIs.
+            </p>
+<div className="grid grid-cols-2 gap-space-sm p-space-sm rounded bg-surface-container">
+<div>
+<span className="font-mono-meta text-[10px] text-outline uppercase block">Detection</span>
+<span className="font-mono-metric text-mono-metric text-on-surface font-medium">Rules + Isolation Forest</span>
+</div>
+<div>
+<span className="font-mono-meta text-[10px] text-outline uppercase block">My Part</span>
+<span className="font-mono-metric text-mono-metric text-primary font-medium">AI/ML, detection, APIs</span>
+</div>
+</div>
+<div className="flex flex-wrap gap-space-xs font-mono-meta text-[11px] text-outline">
+<span className="px-2 py-1 rounded bg-surface-container">Python</span>
+<span className="px-2 py-1 rounded bg-surface-container">FastAPI</span>
+<span className="px-2 py-1 rounded bg-surface-container">scikit-learn</span>
+<span className="px-2 py-1 rounded bg-surface-container">SHAP</span>
+<span className="px-2 py-1 rounded bg-surface-container">WebSocket</span>
+<span className="px-2 py-1 rounded bg-surface-container">React</span>
+</div>
+<div className="flex flex-wrap items-center gap-x-space-md gap-y-space-xs pt-space-xs">
+<a className="inline-flex items-center gap-space-xs font-mono-metric text-mono-metric text-primary hover:text-on-surface transition-colors" href="https://skyguardai-live.vercel.app" rel="noopener noreferrer" target="_blank">
+<span className="material-symbols-outlined text-[16px]">open_in_new</span>
+<span className="">Live Demo →</span>
+</a>
+<a className="inline-flex items-center gap-space-xs font-mono-metric text-mono-metric text-primary hover:text-on-surface transition-colors" href="https://github.com/mohitt38/SkyGuard-AI" rel="noopener noreferrer" target="_blank">
 <span className="material-symbols-outlined text-[16px]">code</span>
 <span className="">Source Repository →</span>
 </a>
-<span className="font-mono-meta text-mono-meta text-outline">TEST ACCURACY: 94.6%</span>
 </div>
 </div>
-{/* AgriNova Visual Trace Terminal */}
-<div className="lg:w-1/2 w-full p-space-md rounded-lg bg-surface-container-lowest font-mono-meta text-[12px] flex flex-col gap-space-sm shadow-inner hover:scale-[1.01]">
-<div className="flex items-center justify-between pb-space-xs">
-<span className="text-outline">TERMINAL // AGRINOVA_RAG_TRACE</span>
-<span className="text-primary">LOCALE: HI_IN (HINDI)</span>
+<div className="lg:w-1/2 w-full p-space-md rounded-lg bg-surface-container-lowest font-mono-meta text-[12px] flex flex-col gap-space-sm shadow-inner">
+<div className="flex items-center justify-between gap-space-sm pb-space-xs">
+<span className="text-outline">EXAMPLE // SENSOR CHECK</span>
+<span className="text-primary text-right">SAMPLE DATA</span>
 </div>
 <div className="p-space-sm rounded bg-surface-container flex flex-col gap-1">
-<span className="text-outline uppercase text-[10px]">&gt; USER PROMPT [AUDIO/TEXT]</span>
+<span className="text-outline uppercase text-[10px]">&gt; Reading</span>
+<p className="text-on-surface">Temperature 55.4 °C</p>
+</div>
+<div className="p-space-sm rounded bg-surface-container-low flex flex-col gap-1">
+<span className="text-primary uppercase text-[10px]">&gt; Checks</span>
+<p className="text-on-surface">Range • Sudden spike • Frozen value • Dew point • Isolation Forest</p>
+</div>
+<div className="p-space-sm rounded bg-surface-container flex flex-col gap-1">
+<span className="text-outline uppercase text-[10px]">&gt; Result</span>
+<p className="text-on-surface">Alert raised, with the reason, a severity level and a suggested value</p>
+</div>
+</div>
+</div>
+{/* PROJECT 03: AGRINOVA */}
+<div className="p-space-lg rounded-xl bg-surface-container-low flex flex-col lg:flex-row gap-space-xl items-center shadow-lg">
+<div className="lg:w-1/2 w-full flex flex-col gap-space-md">
+<div className="flex items-center gap-space-sm">
+<span className="font-mono-meta text-mono-meta text-primary font-semibold shrink-0">PROJECT // 03</span>
+<span className="text-outline">•</span>
+<span className="font-mono-meta text-mono-meta text-on-surface-variant">GENERATIVE AI • RAG</span>
+</div>
+<h3 className="font-headline-lg text-headline-lg text-on-surface">AgriNova - Farming Advice Chatbot</h3>
+<p className="font-body-md text-body-md text-on-surface-variant">
+              Answers crop questions in Hindi, English and Punjabi. It searches stored farming knowledge first, so the answers stay tied to real information instead of guesses.
+            </p>
+<div className="grid grid-cols-2 gap-space-sm p-space-sm rounded bg-surface-container">
+<div>
+<span className="font-mono-meta text-[10px] text-outline uppercase block">Retrieval</span>
+<span className="font-mono-metric text-mono-metric text-on-surface font-medium">LangChain + ChromaDB</span>
+</div>
+<div>
+<span className="font-mono-meta text-[10px] text-outline uppercase block">Languages</span>
+<span className="font-mono-metric text-mono-metric text-primary font-medium">Hindi, English, Punjabi</span>
+</div>
+</div>
+<div className="flex flex-wrap gap-space-xs font-mono-meta text-[11px] text-outline">
+<span className="px-2 py-1 rounded bg-surface-container">Gemini API</span>
+<span className="px-2 py-1 rounded bg-surface-container">LangChain</span>
+<span className="px-2 py-1 rounded bg-surface-container">ChromaDB</span>
+<span className="px-2 py-1 rounded bg-surface-container">Streamlit</span>
+<span className="px-2 py-1 rounded bg-surface-container">Python</span>
+</div>
+<div className="flex flex-wrap items-center gap-x-space-md gap-y-space-xs pt-space-xs">
+<a className="inline-flex items-center gap-space-xs font-mono-metric text-mono-metric text-primary hover:text-on-surface transition-colors" href="https://github.com/mohitt38/AgriNova-chatbot" rel="noopener noreferrer" target="_blank">
+<span className="material-symbols-outlined text-[16px]">code</span>
+<span className="">Source Repository →</span>
+</a>
+</div>
+</div>
+<div className="lg:w-1/2 w-full p-space-md rounded-lg bg-surface-container-lowest font-mono-meta text-[12px] flex flex-col gap-space-sm shadow-inner">
+<div className="flex items-center justify-between gap-space-sm pb-space-xs">
+<span className="text-outline">EXAMPLE // HOW IT ANSWERS</span>
+<span className="text-primary text-right">HINDI</span>
+</div>
+<div className="p-space-sm rounded bg-surface-container flex flex-col gap-1">
+<span className="text-outline uppercase text-[10px]">&gt; Question</span>
 <p className="text-on-surface">"गेहूं की पत्तियों पर पीले धब्बे दिख रहे हैं, इसका क्या इलाज है?"</p>
 </div>
 <div className="p-space-sm rounded bg-surface-container-low flex flex-col gap-1">
-<span className="text-primary uppercase text-[10px]">&gt; VECTOR CHUNK RETRIEVAL (TOP-K = 2)</span>
-<p className="text-on-surface-variant font-mono-meta text-[11px]">
-                [Doc-842] Yellow Rust (Puccinia striiformis) • Similarity: 0.912<br/>
-                [Doc-319] Fungicide dosage guidelines • State Agri Handbook
-              </p>
+<span className="text-primary uppercase text-[10px]">&gt; Knowledge found</span>
+<p className="text-on-surface">Yellow Rust (Puccinia striiformis) • Fungicide dosage guide</p>
 </div>
 <div className="p-space-sm rounded bg-surface-container flex flex-col gap-1">
-<span className="text-on-surface uppercase text-[10px]">&gt; SYNTHESIZED SYSTEM ADVISORY</span>
-<p className="text-on-surface">
-                "यह पीला रतुआ (Yellow Rust) हो सकता है। प्रोपिकोनाजोल 25% ईसी का 0.1% घोल (1 मिली प्रति लीटर पानी) छिड़कें।"
-              </p>
+<span className="text-outline uppercase text-[10px]">&gt; Answer</span>
+<p className="text-on-surface">"यह पीला रतुआ (Yellow Rust) हो सकता है। प्रोपिकोनाजोल 25% ईसी का 0.1% घोल (1 मिली प्रति लीटर पानी) छिड़कें।"</p>
 </div>
 </div>
 </div>
-{/* PROJECT 02: TEXT SUMMARIZER */}
+{/* PROJECT 04: INTERNAL BUSINESS PORTALS (company name kept private) */}
 <div className="p-space-lg rounded-xl bg-surface-container-low flex flex-col lg:flex-row-reverse gap-space-xl items-center shadow-lg">
-<div className="lg:w-1/2 flex flex-col gap-space-md">
-<div className="flex items-center gap-space-xs">
-<span className="font-mono-meta text-mono-meta text-primary font-semibold">PROJECT // 02</span>
+<div className="lg:w-1/2 w-full flex flex-col gap-space-md">
+<div className="flex items-center gap-space-sm">
+<span className="font-mono-meta text-mono-meta text-primary font-semibold shrink-0">PROJECT // 04</span>
 <span className="text-outline">•</span>
-<span className="font-mono-meta text-mono-meta text-on-surface-variant">NLP • LANGUAGE MODELS</span>
+<span className="font-mono-meta text-mono-meta text-on-surface-variant">BUSINESS SOFTWARE</span>
 </div>
-<h3 className="font-headline-lg text-headline-lg text-on-surface">Dual-Mode Document Summarizer</h3>
+<h3 className="font-headline-lg text-headline-lg text-on-surface">Order and Purchase Portals</h3>
 <p className="font-body-md text-body-md text-on-surface-variant">
-              High-efficiency document processing engine converting expansive legal, medical, and technical documents into synthesized executive briefs using extractive and abstractive NLP models.
+              Internal web apps for a pharmaceutical company. One takes a sales order from entry to dispatch and payment. The other follows a purchase from a department’s request to goods received.
             </p>
 <div className="grid grid-cols-2 gap-space-sm p-space-sm rounded bg-surface-container">
 <div>
-<span className="font-mono-meta text-[10px] text-outline uppercase block">ABSTRACTIVE CORE</span>
+<span className="font-mono-meta text-[10px] text-outline uppercase block">Access</span>
+<span className="font-mono-metric text-mono-metric text-on-surface font-medium">Role-based, server-checked</span>
+</div>
+<div>
+<span className="font-mono-meta text-[10px] text-outline uppercase block">Works On</span>
+<span className="font-mono-metric text-mono-metric text-primary font-medium">Phone and desktop</span>
+</div>
+</div>
+<div className="flex flex-wrap gap-space-xs font-mono-meta text-[11px] text-outline">
+<span className="px-2 py-1 rounded bg-surface-container">Google Apps Script</span>
+<span className="px-2 py-1 rounded bg-surface-container">Google Sheets</span>
+<span className="px-2 py-1 rounded bg-surface-container">JavaScript</span>
+<span className="px-2 py-1 rounded bg-surface-container">HTML / CSS</span>
+</div>
+<div className="flex flex-wrap items-center gap-x-space-md gap-y-space-xs pt-space-xs">
+<span className="font-mono-meta text-mono-meta text-outline">COMPANY PROJECT • CODE AND DATA ARE PRIVATE</span>
+</div>
+</div>
+<div className="lg:w-1/2 w-full p-space-md rounded-lg bg-surface-container-lowest font-mono-meta text-[12px] flex flex-col gap-space-sm shadow-inner">
+<div className="flex items-center justify-between gap-space-sm pb-space-xs">
+<span className="text-outline">INTERNAL TOOLS // WORKFLOW</span>
+<span className="text-primary text-right">2 PORTALS</span>
+</div>
+<div className="p-space-sm rounded bg-surface-container flex flex-col gap-1">
+<span className="text-outline uppercase text-[10px]">&gt; Sales order</span>
+<p className="text-on-surface">Order entered → Processing → Dispatch → Payment</p>
+</div>
+<div className="p-space-sm rounded bg-surface-container-low flex flex-col gap-1">
+<span className="text-primary uppercase text-[10px]">&gt; Purchase request</span>
+<p className="text-on-surface">Request raised → Assigned → Ordered → Received</p>
+</div>
+<div className="p-space-sm rounded bg-surface-container flex flex-col gap-1">
+<span className="text-outline uppercase text-[10px]">&gt; Built in</span>
+<p className="text-on-surface">Email updates • Reports • PDF documents • Change history</p>
+</div>
+</div>
+</div>
+{/* PROJECT 05: TEXT SUMMARIZER */}
+<div className="p-space-lg rounded-xl bg-surface-container-low flex flex-col lg:flex-row gap-space-xl items-center shadow-lg">
+<div className="lg:w-1/2 w-full flex flex-col gap-space-md">
+<div className="flex items-center gap-space-sm">
+<span className="font-mono-meta text-mono-meta text-primary font-semibold shrink-0">PROJECT // 05</span>
+<span className="text-outline">•</span>
+<span className="font-mono-meta text-mono-meta text-on-surface-variant">NLP • LANGUAGE MODELS</span>
+</div>
+<h3 className="font-headline-lg text-headline-lg text-on-surface">Document Summarizer</h3>
+<p className="font-body-md text-body-md text-on-surface-variant">
+              Paste a long article or report and get a short, readable summary in the browser. A Flask app sends the text to the BART language model and shows the result.
+            </p>
+<div className="grid grid-cols-2 gap-space-sm p-space-sm rounded bg-surface-container">
+<div>
+<span className="font-mono-meta text-[10px] text-outline uppercase block">Model</span>
 <span className="font-mono-metric text-mono-metric text-on-surface font-medium">BART-Large-CNN</span>
 </div>
 <div>
-<span className="font-mono-meta text-[10px] text-outline uppercase block">EXTRACTIVE PARSER</span>
-<span className="font-mono-metric text-mono-metric text-primary font-medium">spaCy Dependency Graph</span>
+<span className="font-mono-meta text-[10px] text-outline uppercase block">Interface</span>
+<span className="font-mono-metric text-mono-metric text-primary font-medium">Flask web app</span>
 </div>
 </div>
 <div className="flex flex-wrap gap-space-xs font-mono-meta text-[11px] text-outline">
-<span className="px-2 py-1 rounded bg-surface-container-high">Hugging Face</span>
-<span className="px-2 py-1 rounded bg-surface-container-high">Flask</span>
-<span className="px-2 py-1 rounded bg-surface-container-high">Python</span>
-<span className="px-2 py-1 rounded bg-surface-container-high">spaCy</span>
-<span className="px-2 py-1 rounded bg-surface-container-high">NLTK</span>
+<span className="px-2 py-1 rounded bg-surface-container">Hugging Face</span>
+<span className="px-2 py-1 rounded bg-surface-container">Transformers</span>
+<span className="px-2 py-1 rounded bg-surface-container">Flask</span>
+<span className="px-2 py-1 rounded bg-surface-container">Python</span>
 </div>
-<div className="flex items-center gap-space-md pt-space-xs">
-<a className="inline-flex items-center gap-space-xs font-mono-metric text-mono-metric text-primary hover:text-on-surface transition-colors" href="https://github.com/mohitt38" rel="noopener noreferrer" target="_blank">
+<div className="flex flex-wrap items-center gap-x-space-md gap-y-space-xs pt-space-xs">
+<a className="inline-flex items-center gap-space-xs font-mono-metric text-mono-metric text-primary hover:text-on-surface transition-colors" href="https://github.com/mohitt38/Text-Summarizer" rel="noopener noreferrer" target="_blank">
 <span className="material-symbols-outlined text-[16px]">code</span>
 <span className="">Source Repository →</span>
 </a>
-<span className="font-mono-meta text-mono-meta text-outline">COMPRESSION: 82.4%</span>
 </div>
 </div>
-{/* Split Comparison Visualizer */}
 <div className="grid w-full grid-cols-1 gap-space-sm font-mono-meta text-[11px] sm:grid-cols-2 lg:w-1/2">
 <div className="flex flex-col gap-space-xs rounded-lg bg-surface-container-lowest p-space-md">
 <div className="flex items-center justify-between text-outline">
-<span className="">INPUT CORPUS</span>
-<span className="">12 PAGES (4,210 W)</span>
+<span className="">LONG TEXT</span>
+<span className="">EXAMPLE</span>
 </div>
-<div className="h-40 overflow-hidden text-on-surface-variant opacity-60">
+<div className="h-[168px] overflow-hidden text-on-surface-variant opacity-60">
 <div className="doc-run space-y-1.5">
-<p>• Comprehensive evaluation of clinical data models...</p>
-<p>• Statistical significance measured across 24 variables...</p>
-<p>• P-values recorded at p &lt; 0.001 under stratified sampling...</p>
-<p>• Architectural redundancies isolated in pipeline...</p>
-<p>• Latency constraints evaluated under high burst...</p>
-<p>• Comprehensive evaluation of clinical data models...</p>
-<p>• Statistical significance measured across 24 variables...</p>
-<p>• P-values recorded at p &lt; 0.001 under stratified sampling...</p>
-<p>• Architectural redundancies isolated in pipeline...</p>
-<p>• Latency constraints evaluated under high burst...</p>
+<p>• The city recorded low rainfall for the third year...</p>
+<p>• Farmers reported delays in planting winter crops...</p>
+<p>• Reservoir levels fell before the start of summer...</p>
+<p>• Officials advised drip irrigation in dry areas...</p>
+<p>• New storage tanks are planned for next season...</p>
+<p>• The city recorded low rainfall for the third year...</p>
+<p>• Farmers reported delays in planting winter crops...</p>
+<p>• Reservoir levels fell before the start of summer...</p>
+<p>• Officials advised drip irrigation in dry areas...</p>
+<p>• New storage tanks are planned for next season...</p>
 </div>
 </div>
-<span className="text-[10px] text-error font-medium">RAW DENSITY: HIGH</span>
+<span className="text-[10px] text-outline font-medium">BEFORE</span>
 </div>
 <div className="p-space-md rounded-lg bg-surface-container flex flex-col gap-space-xs shadow-inner">
 <div className="flex items-center justify-between text-primary font-semibold">
-<span className="">BART SYNTHESIS</span>
-<span className="">210 WORDS</span>
+<span className="">SHORT SUMMARY</span>
+<span className="">BART</span>
 </div>
-<div className="space-y-1.5 text-on-surface h-40 overflow-hidden">
-<p className="font-semibold text-primary">• Key Finding:</p>
-<p className="">System maintains statistical validity while trimming 82% token load.</p>
-<p className="font-semibold text-primary mt-2">• Clinical Impact:</p>
-<p className="">Reduced physician transcription time by 4.2 hours weekly.</p>
+<div className="space-y-1.5 text-on-surface min-h-[168px]">
+<p className="font-semibold text-primary">• Main point:</p>
+<p className="">Low rainfall has cut water levels and delayed planting.</p>
+<p className="font-semibold text-primary mt-2">• What is next:</p>
+<p className="">Drip irrigation now, and new storage tanks next season.</p>
 </div>
-<span className="text-[10px] text-primary font-medium">SYNTHESIS: COMPLETED</span>
+<span className="text-[10px] text-primary font-medium">AFTER</span>
 </div>
 </div>
 </div>
-{/* PROJECT 03 & 04 COMBO ROW */}
+{/* PROJECTS 06 AND 07 */}
 <div className="grid grid-cols-1 md:grid-cols-2 gap-space-lg">
-{/* PROJECT 03: MEETING TASK MANAGEMENT */}
 <div className="p-space-lg rounded-xl bg-surface-container-low flex flex-col justify-between gap-space-lg shadow-md">
 <div className="flex flex-col gap-space-sm">
 <div className="flex items-center justify-between">
-<span className="font-mono-meta text-mono-meta text-primary font-semibold">PROJECT // 03</span>
+<span className="font-mono-meta text-mono-meta text-primary font-semibold">PROJECT // 06</span>
 <span className="material-symbols-outlined text-outline">mic</span>
 </div>
-<h3 className="font-headline-md text-headline-md text-on-surface">Meeting Task Management Pipeline</h3>
+<h3 className="font-headline-md text-headline-md text-on-surface">Meeting Task Manager</h3>
 <p className="font-body-md text-body-md text-on-surface-variant">
-                Offline speech-to-action pipeline converting recorded meeting audio into structured, timestamped task items, assignee metadata, and deadline priorities without third-party API dependencies.
+                Turns a meeting recording into a task list with owners, deadlines and priorities. Speech recognition runs offline, so private meetings stay private.
               </p>
-{/* Audio Waveform to Checklist Preview */}
 <div className="p-space-sm rounded bg-surface-container-lowest flex flex-col gap-space-xs mt-space-xs">
 <div className="flex items-center justify-between font-mono-meta text-[10px] text-outline">
-<span className="">AUDIO INFERENCE STREAM</span>
-<span className="text-primary">48.2 MIN → 6 ACTION TASKS</span>
+<span className="">MEETING AUDIO</span>
+<span className="text-primary">EXAMPLE</span>
 </div>
 <div className="flex items-center gap-1 h-6 py-1"><div className="w-1 bg-primary rounded-full eq-bar-1"></div><div className="w-1 bg-primary rounded-full eq-bar-2"></div><div className="w-1 bg-primary rounded-full eq-bar-3"></div><div className="w-1 bg-primary rounded-full eq-bar-4"></div><div className="w-1 bg-primary rounded-full eq-bar-5"></div><div className="w-1 bg-primary rounded-full eq-bar-6"></div><div className="w-1 bg-primary rounded-full eq-bar-7"></div><div className="w-1 bg-primary rounded-full eq-bar-8"></div><div className="w-1 bg-primary rounded-full eq-bar-9"></div><div className="w-1 bg-primary rounded-full eq-bar-10"></div><div className="w-1 bg-primary rounded-full eq-bar-11"></div><div className="w-1 bg-primary rounded-full eq-bar-12"></div></div>
-<div className="font-mono-meta text-[11px] text-on-surface flex items-center gap-space-xs">
-<span className="material-symbols-outlined text-[14px] text-primary">task_alt</span>
-<span className="">[00:14:22] Deploy FastAPI microservice on test node (Assigned: Mohit)</span>
+<div className="font-mono-meta text-[11px] text-on-surface flex items-start gap-space-xs">
+<span className="material-symbols-outlined text-[14px] mt-[5px] shrink-0 text-primary">task_alt</span>
+<span className="">Share the test report by Friday (Owner: Mohit, Priority: High)</span>
 </div>
 </div>
 </div>
-<div className="flex flex-col gap-space-sm">
+<div className="flex flex-col gap-space-md">
 <div className="flex flex-wrap gap-space-xs font-mono-meta text-[11px] text-outline">
-<span className="px-2 py-0.5 rounded bg-surface-container">Whisper / Speech</span>
-<span className="px-2 py-0.5 rounded bg-surface-container">NLP Extraction</span>
-<span className="px-2 py-0.5 rounded bg-surface-container">Python Backend</span>
+<span className="px-2 py-0.5 rounded bg-surface-container">Whisper</span>
+<span className="px-2 py-0.5 rounded bg-surface-container">NLP</span>
+<span className="px-2 py-0.5 rounded bg-surface-container">Streamlit</span>
+<span className="px-2 py-0.5 rounded bg-surface-container">Python</span>
 </div>
-<a className="font-mono-metric text-mono-metric text-primary hover:text-on-surface transition-colors" href="https://github.com/mohitt38" rel="noopener noreferrer" target="_blank">
-                View Project Repository →
-              </a>
+<a className="inline-flex items-center gap-space-xs font-mono-metric text-mono-metric text-primary hover:text-on-surface transition-colors" href="https://github.com/mohitt38/Meeting-task-management" rel="noopener noreferrer" target="_blank">
+<span className="material-symbols-outlined text-[16px]">code</span>
+<span className="">Source Repository →</span>
+</a>
 </div>
 </div>
-{/* PROJECT 04: OCR TEXT EXTRACTOR */}
 <div className="p-space-lg rounded-xl bg-surface-container-low flex flex-col justify-between gap-space-lg shadow-md">
+<div className="flex flex-col gap-space-sm">
 <div className="flex items-center justify-between">
-<span className="font-mono-meta text-mono-meta text-primary font-semibold">PROJECT // 04</span>
+<span className="font-mono-meta text-mono-meta text-primary font-semibold">PROJECT // 07</span>
 <span className="material-symbols-outlined text-outline">document_scanner</span>
 </div>
-<h3 className="font-headline-md text-headline-md text-on-surface">OCR Shipping Label Extractor</h3>
+<h3 className="font-headline-md text-headline-md text-on-surface">Parcel Label Reader</h3>
 <p className="font-body-md text-body-md text-on-surface-variant">
-                Computer vision label parsing pipeline extracting structured address lines, SKUs, barcode tracking digits, and dimensions from captured parcels under harsh lighting and oblique angles.
+                Reads the waybill number from photos of parcel labels. OpenCV cleans up the image and EasyOCR reads the text, with a confidence score for each result.
               </p>
-{/* Vision Bounding Box Overlay Preview */}
-<div className="p-space-sm rounded bg-surface-container-lowest flex flex-col gap-space-xs mt-space-xs"><div className="relative overflow-hidden rounded p-space-xs"><div className="laser-sweep-line absolute inset-x-0 h-0.5 bg-primary shadow-[0_0_8px_#adc6ff] z-10 pointer-events-none"></div><div className="flex items-center justify-between font-mono-meta text-[10px] text-outline pb-1"><span className="">PARCEL BOUNDING BOXES</span><span className="text-primary animate-pulse">CONFIDENCE: 98.4%</span></div><div className="p-space-xs rounded bg-surface-container font-mono-meta text-[11px] space-y-1 text-on-surface"><div className="flex justify-between"><span className="text-outline">TRACKING ID:</span><span className="text-primary font-semibold">IN-8940-2025-MN</span></div><div className="flex justify-between"><span className="text-outline">DESTINATION:</span><span className="">Udaipur, RJ 313001</span></div></div></div></div>
-<div className="flex flex-col gap-space-sm">
+<div className="p-space-sm rounded bg-surface-container-lowest flex flex-col gap-space-xs mt-space-xs"><div className="relative overflow-hidden rounded p-space-xs"><div className="laser-sweep-line absolute inset-x-0 h-0.5 bg-primary shadow-[0_0_8px_#adc6ff] z-10 pointer-events-none"></div><div className="flex items-center justify-between font-mono-meta text-[10px] text-outline pb-1"><span className="">LABEL PHOTO</span><span className="text-primary">EXAMPLE</span></div><div className="p-space-xs rounded bg-surface-container font-mono-meta text-[11px] space-y-1 text-on-surface"><div className="flex justify-between gap-space-sm"><span className="text-outline">WAYBILL:</span><span className="text-primary font-semibold">100200300400_1_abc</span></div><div className="flex justify-between gap-space-sm"><span className="text-outline">CONFIDENCE:</span><span className="">Shown with every result</span></div></div></div></div>
+</div>
+<div className="flex flex-col gap-space-md">
 <div className="flex flex-wrap gap-space-xs font-mono-meta text-[11px] text-outline">
 <span className="px-2 py-0.5 rounded bg-surface-container">OpenCV</span>
 <span className="px-2 py-0.5 rounded bg-surface-container">EasyOCR</span>
-<span className="px-2 py-0.5 rounded bg-surface-container">Image Preprocessing</span>
+<span className="px-2 py-0.5 rounded bg-surface-container">Streamlit</span>
+<span className="px-2 py-0.5 rounded bg-surface-container">Python</span>
 </div>
-<a className="font-mono-metric text-mono-metric text-primary hover:text-on-surface transition-colors" href="https://github.com/mohitt38" rel="noopener noreferrer" target="_blank">
-                View Project Repository →
-              </a>
+<a className="inline-flex items-center gap-space-xs font-mono-metric text-mono-metric text-primary hover:text-on-surface transition-colors" href="https://github.com/mohitt38/OCR-text-extractor" rel="noopener noreferrer" target="_blank">
+<span className="material-symbols-outlined text-[16px]">code</span>
+<span className="">Source Repository →</span>
+</a>
 </div>
 </div>
 </div>
 {/* GITHUB WRAPPED 2026 */}
 <div className="p-space-lg rounded-xl bg-surface-container-low flex flex-col lg:flex-row gap-space-xl items-center shadow-lg">
-<div className="lg:w-1/2 flex flex-col gap-space-md">
-<div className="flex items-center gap-space-xs">
-<span className="font-mono-meta text-mono-meta text-primary font-semibold">ACTIVITY // 2026 WRAPPED</span>
+<div className="lg:w-1/2 w-full flex flex-col gap-space-md">
+<div className="flex items-center gap-space-sm">
+<span className="font-mono-meta text-mono-meta text-primary font-semibold">ACTIVITY // 2026</span>
 <span className="text-outline">•</span>
-<span className="font-mono-meta text-mono-meta text-on-surface-variant">GITHUB TELEMETRY</span>
+<span className="font-mono-meta text-mono-meta text-on-surface-variant">GITHUB</span>
 </div>
-<h3 className="font-headline-lg text-headline-lg text-on-surface">Public proof of the build habit.</h3>
+<h3 className="font-headline-lg text-headline-lg text-on-surface">A full year of building.</h3>
 <p className="font-body-md text-body-md text-on-surface-variant">
-              Consistent shipping across Python AI pipelines, TypeScript interfaces, and backend services throughout 2026, logging 1,050 commits and ranking in the Top 2% (Elite Class) on GitHub.
+              1,050 commits in 2026, mostly in Python and TypeScript. Git Wrapped places this in the top 2% on GitHub.
             </p>
 <div className="grid grid-cols-2 gap-space-sm p-space-sm rounded bg-surface-container">
 <div>
-<span className="font-mono-meta text-[10px] text-outline uppercase block">ANNUAL OUTPUT</span>
-<span className="font-mono-metric text-mono-metric text-on-surface font-medium">1,050 Commits (Top 2%)</span>
+<span className="font-mono-meta text-[10px] text-outline uppercase block">Commits in 2026</span>
+<span className="font-mono-metric text-mono-metric text-on-surface font-medium">1,050 (Top 2%)</span>
 </div>
 <div>
-<span className="font-mono-meta text-[10px] text-outline uppercase block">PRIMARY STACK</span>
+<span className="font-mono-meta text-[10px] text-outline uppercase block">Main Languages</span>
 <span className="font-mono-metric text-mono-metric text-primary font-medium">Python 60% • TS 35%</span>
 </div>
 </div>
 <div className="flex flex-wrap gap-space-xs font-mono-meta text-[11px] text-outline">
-<span className="px-2 py-1 rounded bg-surface-container-high">Elite Class</span>
-<span className="px-2 py-1 rounded bg-surface-container-high">7-Day Streak</span>
-<span className="px-2 py-1 rounded bg-surface-container-high">Peak: October</span>
-<span className="px-2 py-1 rounded bg-surface-container-high">Best Day: Wed</span>
+<span className="px-2 py-1 rounded bg-surface-container">7-Day Streak</span>
+<span className="px-2 py-1 rounded bg-surface-container">Peak: October</span>
+<span className="px-2 py-1 rounded bg-surface-container">Best Day: Wed</span>
 </div>
 <div className="flex items-center gap-space-md pt-space-xs">
 <a className="inline-flex items-center gap-space-xs font-mono-metric text-mono-metric text-primary hover:text-on-surface transition-colors" href="https://github.com/mohitt38" rel="noopener noreferrer" target="_blank">
 <span className="material-symbols-outlined text-[16px]">code</span>
-<span className="">Explore github.com/mohitt38 →</span>
+<span className="">Open GitHub Profile →</span>
 </a>
-<span className="font-mono-meta text-mono-meta text-outline">@MOHITT38</span>
+<span className="font-mono-meta text-mono-meta text-outline">@mohitt38</span>
 </div>
 </div>
 {/* Theme-Adaptive GitHub Wrapped Showcase Frame */}
 <div className="lg:w-1/2 w-full p-space-sm rounded-lg bg-[#0c0e11] border border-outline-variant/40 flex flex-col gap-space-xs shadow-inner">
 <div className="flex items-center justify-between px-1 font-mono-meta text-[11px]">
-<span className="text-[#8c909f]">TELEMETRY // GIT-WRAPPED_2026</span>
+<span className="text-[#8c909f]">GITHUB WRAPPED // 2026</span>
 <span className="text-[#adc6ff]">@mohitt38</span>
 </div>
 <div className="w-full aspect-[4/3] overflow-hidden rounded bg-black">
@@ -629,16 +798,16 @@ export function StitchPage() {
 <section className="w-full bg-surface-container-lowest py-space-xl lg:py-margin" id="research">
 <div className="max-w-[1280px] mx-auto px-gutter-mobile lg:px-gutter flex flex-col gap-space-xl">
 {/* Section Header */}
-<div className="flex flex-col md:flex-row md:items-end justify-between gap-space-md">
+<div className="flex flex-col lg:flex-row lg:items-end justify-between gap-space-md">
 <div className="flex flex-col gap-space-xs">
-<div className="flex items-center gap-space-xs">
-<span className="font-mono-meta text-mono-meta text-primary font-semibold">04 // SCHOLARLY CONTRIBUTIONS</span>
+<div className="flex items-center gap-space-sm">
+<span className="font-mono-meta text-mono-meta text-primary font-semibold">04 // RESEARCH</span>
 <span className="text-outline">-</span>
-<span className="font-mono-meta text-mono-meta text-on-surface-variant uppercase">ACADEMIC RESEARCH</span>
+<span className="font-mono-meta text-mono-meta text-on-surface-variant uppercase">PAPER AND BOOK CHAPTER</span>
 </div>
-<h2 className="font-headline-lg text-headline-lg text-on-surface">Exploring the intelligence behind the systems.</h2>
+<h2 className="font-headline-lg text-headline-lg text-on-surface">Research on AI in healthcare.</h2>
 </div>
-<div className="flex items-center gap-space-xs font-mono-meta text-mono-meta text-outline">
+<div className="flex shrink-0 items-center gap-space-xs font-mono-meta text-mono-meta text-outline">
 <span className="material-symbols-outlined text-[16px]">menu_book</span>
 <span className="">Healthcare NLP • Multi-Agent Systems</span>
 </div>
@@ -651,43 +820,43 @@ export function StitchPage() {
 <div className="flex flex-wrap items-center gap-space-xs">
 <span className="px-2 py-0.5 rounded bg-primary text-on-primary font-mono-meta text-[11px] font-semibold">AUTHOR</span>
 <span className="font-mono-meta text-mono-meta text-outline">STATUS: CAMERA-READY SUBMISSION</span>
-<span className="text-outline">•</span>
+<span className="hidden text-outline sm:inline">•</span>
 <span className="font-mono-meta text-mono-meta text-primary">CLINICAL NLP</span>
 </div>
 <h3 className="font-headline-md text-headline-md text-on-surface">
               Comparative Evaluation of LLM Models for Clinically Realistic SOAP Documentation
             </h3>
 <p className="font-body-md text-body-md text-on-surface-variant">
-              An empirical investigation evaluating proprietary and open-weights foundational models (including Llama-3, GPT-4, and Gemini) on multi-speaker clinical dialogues. Formulates domain-specific evaluation metrics across Subjective, Objective, Assessment, and Plan (SOAP) transcription categories, quantifying clinical hallucination bounds and diagnostic entity preservation.
+              Compares large language models on writing realistic clinical notes in the SOAP format (Subjective, Objective, Assessment, Plan), looking at accuracy and diagnostic reasoning.
             </p>
 <div className="flex flex-wrap gap-space-xs font-mono-meta text-[11px] text-outline pt-space-xs">
 <span className="px-2 py-0.5 rounded bg-surface-container-high">Healthcare AI</span>
 <span className="px-2 py-0.5 rounded bg-surface-container-high">SOAP Documentation</span>
-<span className="px-2 py-0.5 rounded bg-surface-container-high">Entity Preservation Score</span>
-<span className="px-2 py-0.5 rounded bg-surface-container-high">Hallucination Mitigation</span>
+<span className="px-2 py-0.5 rounded bg-surface-container-high">LLM Evaluation</span>
+<span className="px-2 py-0.5 rounded bg-surface-container-high">Diagnostic Reasoning</span>
 </div>
 </div>
 <div className="lg:w-1/3 flex flex-col justify-between p-space-md rounded-lg bg-surface-container-high gap-space-md">
 <div className="flex flex-col gap-space-xs">
-<span className="font-mono-meta text-mono-meta text-outline uppercase">EVALUATION BENCHMARK</span>
+<span className="font-mono-meta text-mono-meta text-outline uppercase">PAPER DETAILS</span>
 <div className="space-y-1 font-mono-meta text-[12px]">
-<div className="flex justify-between">
-<span className="text-on-surface-variant">Entity Retention:</span>
-<span className="text-primary font-semibold">97.4%</span>
+<div className="flex justify-between gap-space-sm">
+<span className="text-on-surface-variant">Role:</span>
+<span className="text-on-surface font-semibold text-right">Author</span>
 </div>
-<div className="flex justify-between">
-<span className="text-on-surface-variant">ROUGE-L Score:</span>
-<span className="text-on-surface font-semibold">0.512</span>
+<div className="flex justify-between gap-space-sm">
+<span className="text-on-surface-variant">Status:</span>
+<span className="text-primary font-semibold text-right">Camera-ready</span>
 </div>
-<div className="flex justify-between">
-<span className="text-on-surface-variant">Fact Hallucination:</span>
-<span className="text-error font-semibold">&lt; 1.8%</span>
+<div className="flex justify-between gap-space-sm">
+<span className="text-on-surface-variant">Field:</span>
+<span className="text-on-surface font-semibold text-right">Clinical NLP</span>
 </div>
 </div>
 </div>
 <a className="inline-flex items-center justify-center gap-space-xs px-space-md py-1.5 rounded bg-surface-container text-on-surface font-mono-metric text-mono-metric hover:bg-surface-bright transition-colors" href="mailto:nagdamohit19@gmail.com?subject=Preprint%20Request:%20SOAP%20Documentation%20Paper">
 <span className="material-symbols-outlined text-[16px]">draft</span>
-<span className="">Request Paper Preprint</span>
+<span className="">Request a Copy</span>
 </a>
 </div>
 </div>
@@ -697,43 +866,43 @@ export function StitchPage() {
 <div className="flex flex-wrap items-center gap-space-xs">
 <span className="px-2 py-0.5 rounded bg-surface-container-highest text-on-surface font-mono-meta text-[11px] font-semibold">CO-AUTHOR</span>
 <span className="font-mono-meta text-mono-meta text-outline">STATUS: UNDER PEER REVIEW</span>
-<span className="text-outline">•</span>
+<span className="hidden text-outline sm:inline">•</span>
 <span className="font-mono-meta text-mono-meta text-primary">AGENTIC AI</span>
 </div>
 <h3 className="font-headline-md text-headline-md text-on-surface">
               Agentic AI-Based Clinical Automation Framework for Healthcare Systems
             </h3>
 <p className="font-body-md text-body-md text-on-surface-variant">
-              Proposing a decentralized multi-agent orchestration architecture where specialized agents autonomously verify pharmacological conflicts, check insurance triage codes, and formulate deterministic diagnostic summaries with human-in-the-loop oversight.
+              Describes a framework where several AI agents each handle part of a clinical workflow, with a person reviewing the result.
             </p>
 <div className="flex flex-wrap gap-space-xs font-mono-meta text-[11px] text-outline pt-space-xs">
 <span className="px-2 py-0.5 rounded bg-surface-container-high">Multi-Agent Systems</span>
 <span className="px-2 py-0.5 rounded bg-surface-container-high">Clinical Workflows</span>
 <span className="px-2 py-0.5 rounded bg-surface-container-high">LangGraph</span>
-<span className="px-2 py-0.5 rounded bg-surface-container-high">Deterministic Validation</span>
+<span className="px-2 py-0.5 rounded bg-surface-container-high">Human Review</span>
 </div>
 </div>
 <div className="lg:w-1/3 flex flex-col justify-between p-space-md rounded-lg bg-surface-container-high gap-space-md">
 <div className="flex flex-col gap-space-xs">
-<span className="font-mono-meta text-mono-meta text-outline uppercase">COORDINATION TOPOLOGY</span>
+<span className="font-mono-meta text-mono-meta text-outline uppercase">CHAPTER DETAILS</span>
 <div className="space-y-1 font-mono-meta text-[12px]">
-<div className="flex justify-between">
-<span className="text-on-surface-variant">Agent Roles:</span>
-<span className="text-on-surface font-semibold">Triage • Audit • Synth</span>
+<div className="flex justify-between gap-space-sm">
+<span className="text-on-surface-variant">Role:</span>
+<span className="text-on-surface font-semibold text-right">Co-author</span>
 </div>
-<div className="flex justify-between">
-<span className="text-on-surface-variant">Conflict Resolution:</span>
-<span className="text-primary font-semibold">Deterministic</span>
+<div className="flex justify-between gap-space-sm">
+<span className="text-on-surface-variant">Status:</span>
+<span className="text-primary font-semibold text-right">Under review</span>
 </div>
-<div className="flex justify-between">
-<span className="text-on-surface-variant">Protocol:</span>
-<span className="text-on-surface font-semibold">StateGraph</span>
+<div className="flex justify-between gap-space-sm">
+<span className="text-on-surface-variant">Field:</span>
+<span className="text-on-surface font-semibold text-right">Agentic AI</span>
 </div>
 </div>
 </div>
 <a className="inline-flex items-center justify-center gap-space-xs px-space-md py-1.5 rounded bg-surface-container text-on-surface font-mono-metric text-mono-metric hover:bg-surface-bright transition-colors" href="mailto:nagdamohit19@gmail.com?subject=Preprint%20Request:%20Agentic%20AI%20Paper">
 <span className="material-symbols-outlined text-[16px]">draft</span>
-<span className="">Request Paper Preprint</span>
+<span className="">Request a Copy</span>
 </a>
 </div>
 </div>
@@ -746,12 +915,12 @@ export function StitchPage() {
 <div className="max-w-[1280px] mx-auto px-gutter-mobile lg:px-gutter flex flex-col gap-space-xl">
 {/* Section Header */}
 <div className="flex flex-col gap-space-xs">
-<div className="flex items-center gap-space-xs">
-<span className="font-mono-meta text-mono-meta text-primary font-semibold">06 // FOUNDATIONAL MERIT</span>
+<div className="flex items-center gap-space-sm">
+<span className="font-mono-meta text-mono-meta text-primary font-semibold">06 // EDUCATION</span>
 <span className="text-outline">-</span>
-<span className="font-mono-meta text-mono-meta text-on-surface-variant uppercase">ACADEMICS &amp; CERTIFICATIONS</span>
+<span className="font-mono-meta text-mono-meta text-on-surface-variant uppercase">DEGREE AND CERTIFICATIONS</span>
 </div>
-<h2 className="font-headline-lg text-headline-lg text-on-surface">Rigorous credentials.</h2>
+<h2 className="font-headline-lg text-headline-lg text-on-surface">Education and certifications.</h2>
 </div>
 <div className="grid grid-cols-1 lg:grid-cols-12 gap-space-lg">
 {/* Education Card (Left) */}
@@ -766,10 +935,10 @@ export function StitchPage() {
               Bachelor of Technology in Computer Science and Engineering with specialization in <strong className="text-on-surface">Artificial Intelligence</strong>.
             </p>
 </div>
-<div className="p-space-md rounded bg-surface-container-high flex items-center justify-between">
+<div className="p-space-md rounded bg-surface-container-high flex items-center justify-between gap-space-sm">
 <div className="flex flex-col">
 <span className="font-mono-meta text-[10px] text-outline uppercase">CUMULATIVE GRADE POINT</span>
-<span className="font-display-xl text-[36px] leading-tight text-primary font-semibold">9.0 / 10.0</span>
+<span className="font-display-xl text-[36px] leading-tight whitespace-nowrap text-primary font-semibold">9.0 / 10.0</span>
 </div>
 <div className="flex flex-col text-right">
 <span className="font-mono-meta text-[10px] text-outline uppercase">LOCATION</span>
@@ -780,37 +949,30 @@ export function StitchPage() {
 {/* Verified Certifications Editorial List (Right) */}
 <div className="lg:col-span-6 p-space-lg rounded-xl bg-surface-container flex flex-col justify-between gap-space-md shadow-md">
 <div className="flex items-center justify-between pb-space-xs">
-<span className="font-mono-meta text-mono-meta text-primary font-semibold">LICENSES &amp; CERTIFICATIONS</span>
-<span className="font-mono-meta text-mono-meta text-outline">VERIFIED ISSUERS</span>
+<span className="font-mono-meta text-mono-meta text-primary font-semibold">CERTIFICATIONS</span>
+<span className="font-mono-meta text-mono-meta text-outline">COMPLETED</span>
 </div>
-<div className="flex flex-col divide-y divide-surface-container-highest">
-<div className="py-space-sm flex items-center justify-between">
+<div className="flex grow flex-col divide-y divide-surface-container-highest">
+<div className="py-space-sm flex grow items-center justify-between gap-space-sm">
 <div className="flex flex-col">
 <span className="font-headline-sm text-headline-sm text-on-surface">AI Agent Architect &amp; Chatbot Builder</span>
-<span className="font-mono-meta text-mono-meta text-on-surface-variant">IBM • Enterprise Autonomous Agents</span>
+<span className="font-mono-meta text-mono-meta text-on-surface-variant">IBM • 2025</span>
 </div>
-<span className="material-symbols-outlined text-primary text-[18px]">verified</span>
+<span className="material-symbols-outlined shrink-0 text-primary text-[18px]">verified</span>
 </div>
-<div className="py-space-sm flex items-center justify-between">
+<div className="py-space-sm flex grow items-center justify-between gap-space-sm">
 <div className="flex flex-col">
-<span className="font-headline-sm text-headline-sm text-on-surface">Prompt Engineering Specialization</span>
-<span className="font-mono-meta text-mono-meta text-on-surface-variant">IBM SkillsBuild • CSRBOX</span>
+<span className="font-headline-sm text-headline-sm text-on-surface">Prompt Engineering</span>
+<span className="font-mono-meta text-mono-meta text-on-surface-variant">IBM SkillsBuild / CSRBOX • 2024-25</span>
 </div>
-<span className="material-symbols-outlined text-primary text-[18px]">verified</span>
+<span className="material-symbols-outlined shrink-0 text-primary text-[18px]">verified</span>
 </div>
-<div className="py-space-sm flex items-center justify-between">
+<div className="py-space-sm flex grow items-center justify-between gap-space-sm">
 <div className="flex flex-col">
-<span className="font-headline-sm text-headline-sm text-on-surface">Data Science, ML, DL &amp; NLP Masterclass</span>
-<span className="font-mono-meta text-mono-meta text-on-surface-variant">Krish Naik • End-to-End Deep Learning</span>
+<span className="font-headline-sm text-headline-sm text-on-surface">Data Science, ML, DL &amp; NLP Bootcamp</span>
+<span className="font-mono-meta text-mono-meta text-on-surface-variant">Krish Naik • 2024</span>
 </div>
-<span className="material-symbols-outlined text-primary text-[18px]">verified</span>
-</div>
-<div className="py-space-sm flex items-center justify-between">
-<div className="flex flex-col">
-<span className="font-headline-sm text-headline-sm text-on-surface">RHCSA Linux Administration Training</span>
-<span className="font-mono-meta text-mono-meta text-on-surface-variant">Red Hat Enterprise Linux Systems</span>
-</div>
-<span className="material-symbols-outlined text-primary text-[18px]">verified</span>
+<span className="material-symbols-outlined shrink-0 text-primary text-[18px]">verified</span>
 </div>
 </div>
 </div>
@@ -821,21 +983,21 @@ export function StitchPage() {
 <section className="w-full bg-surface-container-lowest py-space-xl lg:py-margin" id="faq" aria-labelledby="faq-heading">
 <div className="mx-auto flex max-w-[1280px] flex-col gap-space-xl px-gutter-mobile lg:px-gutter">
 <div className="flex flex-col gap-space-xs">
-<div className="flex items-center gap-space-xs">
+<div className="flex items-center gap-space-sm">
 <span className="font-mono-meta text-mono-meta font-semibold text-primary">07 // QUICK ANSWERS</span>
 <span className="text-outline">-</span>
-<span className="font-mono-meta text-mono-meta text-on-surface-variant uppercase">Facts for people and answer engines</span>
+<span className="font-mono-meta text-mono-meta text-on-surface-variant uppercase">COMMON QUESTIONS</span>
 </div>
 <h2 id="faq-heading" className="font-headline-lg text-headline-lg text-on-surface">Straight answers about Mohit Nagda.</h2>
-<p className="max-w-2xl font-body-md text-body-md text-on-surface-variant">
-Short, citeable facts. The same answers live in the page schema, <a className="text-primary hover:underline" href="/llms.txt">/llms.txt</a>, <a className="text-primary hover:underline" href="/llms-full.txt">/llms-full.txt</a>, and <a className="text-primary hover:underline" href="/profile.md">/profile.md</a>.
+<p className="max-w-3xl font-body-md text-body-md text-on-surface-variant">
+Short facts about my work. AI assistants can read the same facts in <a className="text-primary hover:underline" href="/llms.txt">/llms.txt</a>, <a className="text-primary hover:underline" href="/llms-full.txt">/llms-full.txt</a>, and <a className="text-primary hover:underline" href="/profile.md">/profile.md</a>.
 </p>
 </div>
-<dl className="grid gap-space-md md:grid-cols-2">
+<dl className="grid grid-cols-1 gap-space-md md:grid-cols-2">
 {faq.map((item) => (
 <div key={item.question} className="rounded-lg bg-surface-container-low p-space-lg shadow-sm">
 <dt className="font-headline-sm text-headline-sm text-on-surface">{item.question}</dt>
-<dd className="mt-space-sm font-body-md text-body-md text-on-surface-variant">{item.answer}</dd>
+<dd className="mt-space-sm font-body-md text-body-md break-words text-on-surface-variant">{item.answer}</dd>
 </div>
 ))}
 </dl>
@@ -844,38 +1006,38 @@ Short, citeable facts. The same answers live in the page schema, <a className="t
 {/* 08 // CONTACT & ACTION PORTAL */}
 <section className="w-full py-space-xl lg:py-margin" id="contact">
 <div className="max-w-[1280px] mx-auto px-gutter-mobile lg:px-gutter flex flex-col gap-space-xl">
-<div className="p-space-xl lg:p-margin rounded-2xl bg-surface-container flex flex-col lg:flex-row gap-space-xl justify-between items-start shadow-xl relative overflow-hidden">
+<div className="p-space-lg sm:p-space-xl lg:p-margin rounded-2xl bg-surface-container flex flex-col lg:flex-row gap-space-xl justify-between shadow-xl relative overflow-hidden">
 {/* Ambient Radial Tint */}
 <div className="absolute -right-20 -bottom-20 w-96 h-96 bg-primary/10 rounded-full blur-3xl pointer-events-none"></div>
 <div className="lg:w-3/5 flex flex-col gap-space-lg relative z-10">
-<div className="flex items-center gap-space-xs">
-<span className="font-mono-meta text-mono-meta text-primary font-semibold">08 // INITIALIZE HANDSHAKE</span>
+<div className="flex items-center gap-space-sm">
+<span className="font-mono-meta text-mono-meta text-primary font-semibold">08 // CONTACT</span>
 <span className="text-outline">-</span>
-<span className="font-mono-meta text-mono-meta text-on-surface-variant uppercase">OPEN FOR CONVERSATIONS</span>
+<span className="font-mono-meta text-mono-meta text-on-surface-variant uppercase">OPEN TO WORK</span>
 </div>
 <h2 className="font-display-xl text-headline-lg lg:text-display-xl tracking-tight text-on-surface">
             Have a problem worth solving?<br/>Let's build something intelligent.
           </h2>
 <p className="font-body-lg text-body-lg text-on-surface-variant max-w-xl">
-            Currently speaking with engineering teams, AI laboratories, and founders for full-time engineering appointments, research collaborations, and production consulting.
+            I am open to AI and software engineering roles, freelance projects and research work. Tell me what you need and I will reply by email.
           </p>
 {/* Direct Interactive Actions */}
 <StitchCopyEmail />
 </div>
-{/* Telemetry Coordinates Rail (Right) */}
+{/* Contact details (right) */}
 <div className="lg:w-2/5 flex flex-col gap-space-md w-full relative z-10">
-<div className="p-space-lg rounded-xl bg-surface-container-high flex flex-col gap-space-md">
+<div className="p-space-md sm:p-space-lg rounded-xl bg-surface-container-high flex grow flex-col gap-space-md">
 <div className="flex items-center justify-between pb-space-xs">
-<span className="font-mono-meta text-mono-meta text-outline uppercase">VERIFIED CHANNELS</span>
+<span className="font-mono-meta text-mono-meta text-outline uppercase">CONTACT DETAILS</span>
 <span className="w-2 h-2 rounded-full bg-primary"></span>
 </div>
-<div className="flex min-w-0 flex-col gap-space-sm font-mono-metric text-mono-metric">
+<div className="flex min-w-0 flex-col gap-space-sm font-mono-metric text-mono-metric max-sm:text-[12px]">
 <a className="flex min-w-0 items-center justify-between gap-2 rounded bg-surface-container p-space-sm transition-colors hover:bg-surface-bright" href="mailto:nagdamohit19@gmail.com">
-<span className="min-w-0 flex-1 break-all text-on-surface-variant">nagdamohit19@gmail.com</span>
+<span className="flex min-w-0 flex-1 items-center gap-space-xs text-on-surface-variant"><span className="material-symbols-outlined shrink-0 text-[16px]">mail</span><span className="min-w-0 break-all">nagdamohit19@gmail.com</span></span>
 <span className="material-symbols-outlined shrink-0 text-[16px] text-primary">arrow_outward</span>
 </a>
 <a className="flex min-w-0 items-center justify-between gap-2 rounded bg-surface-container p-space-sm transition-colors hover:bg-surface-bright" href="https://github.com/mohitt38" rel="noopener noreferrer" target="_blank">
-<span className="min-w-0 flex-1 break-all text-on-surface-variant">github.com/mohitt38</span>
+<span className="flex min-w-0 flex-1 items-center gap-space-xs text-on-surface-variant"><span className="material-symbols-outlined shrink-0 text-[16px]">code</span><span className="min-w-0 break-all">github.com/mohitt38</span></span>
 <span className="material-symbols-outlined shrink-0 text-[16px] text-primary">arrow_outward</span>
 </a>
 <a className="flex min-w-0 items-center justify-between gap-2 rounded bg-surface-container p-space-sm transition-colors hover:bg-surface-bright" href="https://www.linkedin.com/in/mohitnagda/" rel="noopener noreferrer" target="_blank">
@@ -897,8 +1059,8 @@ Short, citeable facts. The same answers live in the page schema, <a className="t
 </div>
 </div>
 {/* Agent profiles reference */}
-<div className="flex flex-wrap items-center justify-between gap-2 pt-space-xs font-mono-meta text-[11px] text-outline">
-<span>MACHINE READABLE:</span>
+<div className="mt-auto flex flex-wrap items-center justify-between gap-2 pt-space-xs font-mono-meta text-[11px] text-outline">
+<span>FOR AI ASSISTANTS:</span>
 <span className="text-primary">/llms.txt • /llms-full.txt • /profile.md • /#faq</span>
 </div>
 </div>
@@ -907,7 +1069,7 @@ Short, citeable facts. The same answers live in the page schema, <a className="t
 <StitchContactForm />
 </div>
 </section>
-</div></main><footer className="w-full bg-surface-container-lowest mt-margin"><div className="max-w-[1280px] mx-auto px-gutter-mobile lg:px-gutter py-space-xl flex flex-col md:flex-row items-start md:items-center justify-between gap-space-lg"><div className="flex flex-col gap-space-xs"><div className="flex items-center gap-space-sm"><img alt="Mohit Nagda logo" className="h-6 w-6 rounded object-cover" src="/favicon.jpg"/><span className="font-headline-sm text-headline-sm text-on-surface uppercase">Mohit Nagda</span></div><p className="font-mono-meta text-mono-meta text-on-surface-variant">AI Systems Engineer // Architecture, Inference &amp; Scaled Deployment</p></div><div className="flex flex-wrap items-center gap-space-lg font-mono-metric text-mono-metric"><a className="flex items-center gap-space-xs text-on-surface-variant hover:text-primary transition-colors" href="https://github.com/mohitt38" rel="noopener noreferrer" target="_blank"><span className="material-symbols-outlined text-[16px]">terminal</span><span className="">github.com/mohitt38</span></a><a className="flex items-center gap-space-xs text-on-surface-variant hover:text-primary transition-colors" href="https://www.linkedin.com/in/mohitnagda/" rel="noopener noreferrer" target="_blank"><SocialGlyph name="linkedin" /><span>LinkedIn</span></a><a className="flex items-center gap-space-xs text-on-surface-variant hover:text-primary transition-colors" href="https://www.instagram.com/_.mohiittt__/" rel="noopener noreferrer" target="_blank"><SocialGlyph name="instagram" /><span>Instagram</span></a><a className="flex items-center gap-space-xs text-on-surface-variant hover:text-primary transition-colors" href="https://x.com/mohitt_19" rel="noopener noreferrer" target="_blank"><SocialGlyph name="x" /><span>X</span></a><a className="flex items-center gap-space-xs text-on-surface-variant hover:text-primary transition-colors" href="mailto:nagdamohit19@gmail.com"><span className="material-symbols-outlined text-[16px]">mail</span><span>nagdamohit19@gmail.com</span></a><a className="flex items-center gap-space-xs text-on-surface-variant hover:text-primary transition-colors" href="https://wa.me/919601258617" rel="noopener noreferrer" target="_blank"><span className="material-symbols-outlined text-[16px]">chat</span><span className="">+91 96012 58617</span></a></div></div><div className="max-w-[1280px] mx-auto px-gutter-mobile lg:px-gutter py-space-md flex flex-col sm:flex-row items-center justify-between gap-space-sm"><span className="font-mono-meta text-mono-meta text-outline">© 2026 Mohit Nagda. All systems operational.</span><span className="font-mono-meta text-mono-meta text-outline">LATENCY: 12ms // VERIFIED BUILD #4092</span></div></footer>
+</div></main><footer className="w-full bg-surface-container-lowest mt-margin"><div className="max-w-[1280px] mx-auto px-gutter-mobile lg:px-gutter py-space-xl flex flex-col xl:flex-row items-start xl:items-center justify-between gap-space-lg"><div className="flex flex-col gap-space-xs"><div className="flex items-center gap-space-sm"><img alt="Mohit Nagda logo" className="h-6 w-6 rounded object-cover" src="/favicon.jpg"/><span className="font-headline-sm text-headline-sm text-on-surface uppercase">Mohit Nagda</span></div><p className="font-mono-meta text-mono-meta text-on-surface-variant">AI Engineer and Full-Stack Developer</p></div><div className="flex flex-wrap items-center gap-x-space-md gap-y-space-sm lg:gap-x-space-lg font-mono-metric text-mono-metric"><a className="flex items-center gap-space-xs text-on-surface-variant hover:text-primary transition-colors" href="https://github.com/mohitt38" rel="noopener noreferrer" target="_blank"><span className="material-symbols-outlined text-[16px]">code</span><span className="">GitHub</span></a><a className="flex items-center gap-space-xs text-on-surface-variant hover:text-primary transition-colors" href="https://www.linkedin.com/in/mohitnagda/" rel="noopener noreferrer" target="_blank"><SocialGlyph name="linkedin" /><span>LinkedIn</span></a><a className="flex items-center gap-space-xs text-on-surface-variant hover:text-primary transition-colors" href="https://www.instagram.com/_.mohiittt__/" rel="noopener noreferrer" target="_blank"><SocialGlyph name="instagram" /><span>Instagram</span></a><a className="flex items-center gap-space-xs text-on-surface-variant hover:text-primary transition-colors" href="https://x.com/mohitt_19" rel="noopener noreferrer" target="_blank"><SocialGlyph name="x" /><span>X</span></a><a className="flex items-center gap-space-xs text-on-surface-variant hover:text-primary transition-colors" href="mailto:nagdamohit19@gmail.com"><span className="material-symbols-outlined text-[16px]">mail</span><span>nagdamohit19@gmail.com</span></a><a className="flex items-center gap-space-xs text-on-surface-variant hover:text-primary transition-colors" href="https://wa.me/919601258617" rel="noopener noreferrer" target="_blank"><span className="material-symbols-outlined text-[16px]">chat</span><span className="">+91 96012 58617</span></a></div></div><div className="max-w-[1280px] mx-auto px-gutter-mobile lg:px-gutter py-space-md flex flex-col sm:flex-row items-start sm:items-center justify-between gap-space-sm"><span className="font-mono-meta text-mono-meta text-outline">© 2026 Mohit Nagda. All rights reserved.</span><span className="font-mono-meta text-mono-meta text-outline">Udaipur, India</span></div></footer>
     </>
   )
 }

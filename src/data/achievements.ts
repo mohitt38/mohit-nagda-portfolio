@@ -39,13 +39,6 @@ export const credentials: Credential[] = [
     title: "Data Science, ML, Deep Learning & NLP - Krish Naik",
     detail: "End-to-end training across the ML, deep learning, and NLP stack, with project work. 2024.",
   },
-  {
-    id: "rhcsa",
-    kind: "Training",
-    title: "Red Hat Certified System Administrator",
-    detail: "Training completed. The certification exam is still pending.",
-    status: "Exam pending",
-  },
 ]
 
 export const volunteer = {
