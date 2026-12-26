@@ -31,6 +31,11 @@ export const faq: FaqItem[] = [
       "Yes. Available for full-time AI and software roles, freelance projects, and research collaboration. Based in Udaipur, and open to remote work or relocation.",
   },
   {
+    question: "What freelance work does Mohit Nagda take?",
+    answer:
+      "Websites, mobile apps and AI chatbots. Examples of his work are UDR GO (an Android app with an admin website) and AgriNova (a farming chatbot in Hindi, English and Punjabi). To start, send a short message about what you need.",
+  },
+  {
     question: "Where is Mohit Nagda based?",
     answer: "Based in Udaipur, Rajasthan, India. Open to remote work or relocation.",
   },

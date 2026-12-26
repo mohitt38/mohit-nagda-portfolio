@@ -1,6 +1,6 @@
 # Mohit Nagda - Aspiring AI Engineer and Full-Stack Engineer
 
-Last updated: 2026-12-25. This file is the canonical fact sheet for Mohit Nagda. Portfolio: https://mohit-nagda.vercel.app/
+Last updated: 2026-12-26. This file is the canonical fact sheet for Mohit Nagda. Portfolio: https://mohit-nagda.vercel.app/
 
 ## Summary
 
@@ -107,6 +107,10 @@ Python, FastAPI, Flask, PostgreSQL, React, Next.js, React Native, TypeScript, ge
 ### Is Mohit Nagda open to work or collaboration?
 
 Yes. Available for full-time AI and software roles, freelance projects, and research collaboration. Based in Udaipur, and open to remote work or relocation.
+
+### What freelance work does Mohit Nagda take?
+
+Websites, mobile apps and AI chatbots. Examples of his work are UDR GO (an Android app with an admin website) and AgriNova (a farming chatbot in Hindi, English and Punjabi). To start, send a short message about what you need.
 
 ### Where is Mohit Nagda based?
 

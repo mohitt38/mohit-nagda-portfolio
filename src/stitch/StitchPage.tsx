@@ -948,7 +948,7 @@ Short facts about my work. AI assistants can read the same facts in <a className
 </p>
 <dl className="grid grid-cols-1 gap-space-md md:grid-cols-2">
 {faq.map((item) => (
-<div key={item.question} className="rounded-lg bg-surface-container-low p-space-lg shadow-sm" data-reveal="">
+<div key={item.question} className="rounded-lg bg-surface-container-low p-space-lg shadow-sm md:last:odd:col-span-2" data-reveal="">
 <dt className="font-headline-sm text-headline-sm text-on-surface">{item.question}</dt>
 <dd className="mt-space-sm font-body-md text-body-md break-words text-on-surface-variant">{item.answer}</dd>
 </div>

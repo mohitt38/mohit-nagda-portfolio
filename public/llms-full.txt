@@ -5,7 +5,7 @@
 > Short index: https://mohit-nagda.vercel.app/llms.txt
 > Markdown twin: https://mohit-nagda.vercel.app/profile.md
 
-Last updated: 2026-12-25
+Last updated: 2026-12-26
 
 ## Identity
 
@@ -78,7 +78,7 @@ Python, FastAPI, Flask, PostgreSQL, React, Next.js, React Native, TypeScript, ge
 
 ## Availability
 
-Open to full-time AI and software roles, freelance projects, and research collaboration. Based in Udaipur; open to remote work or relocation.
+Open to full-time AI and software roles, freelance projects (websites, mobile apps and AI chatbots), and research collaboration. Based in Udaipur; open to remote work or relocation.
 
 ## Contact and verification
 
@@ -108,6 +108,9 @@ Python, FastAPI, Flask, PostgreSQL, React, Next.js, React Native, TypeScript, ge
 
 ### Is Mohit Nagda open to work or collaboration?
 Yes. Available for full-time AI and software roles, freelance projects, and research collaboration. Based in Udaipur, and open to remote work or relocation.
+
+### What freelance work does Mohit Nagda take?
+Websites, mobile apps and AI chatbots. Examples of his work are UDR GO (an Android app with an admin website) and AgriNova (a farming chatbot in Hindi, English and Punjabi). To start, send a short message about what you need.
 
 ### Where is Mohit Nagda based?
 Based in Udaipur, Rajasthan, India. Open to remote work or relocation.
