@@ -16,18 +16,25 @@ type ThemeContextValue = {
   toggleTheme: () => void
 }
 
-const STORAGE_KEY = "theme"
+// Holds only a theme the visitor picked. The old "theme" key was saved on every visit, so it is not read.
+const STORAGE_KEY = "theme-choice"
 const ThemeContext = createContext<ThemeContextValue | null>(null)
 
 function readTheme(): Theme {
   try {
-    const stored = localStorage.getItem(STORAGE_KEY)
-    if (stored === "light" || stored === "dark") return stored
+    if (localStorage.getItem(STORAGE_KEY) === "dark") return "dark"
   } catch {
     /* ignore */
   }
-  if (document.documentElement.classList.contains("light")) return "light"
-  return "dark"
+  return "light"
+}
+
+function saveTheme(theme: Theme) {
+  try {
+    localStorage.setItem(STORAGE_KEY, theme)
+  } catch {
+    /* ignore */
+  }
 }
 
 function applyTheme(theme: Theme) {
@@ -36,32 +43,28 @@ function applyTheme(theme: Theme) {
   root.classList.toggle("dark", theme === "dark")
   root.style.colorScheme = theme
   const meta = document.querySelector('meta[name="theme-color"]')
-  if (meta) meta.setAttribute("content", theme === "light" ? "#F7F8FA" : "#111317")
+  if (meta) meta.setAttribute("content", theme === "light" ? "#F7F8FA" : "#18202b")
   const scheme = document.querySelector('meta[name="color-scheme"]')
   if (scheme) scheme.setAttribute("content", theme)
 }
 
 export function ThemeProvider({ children }: { children: ReactNode }) {
   const [theme, setThemeState] = useState<Theme>(() =>
-    typeof document === "undefined" ? "dark" : readTheme(),
+    typeof document === "undefined" ? "light" : readTheme(),
   )
 
   useEffect(() => {
     applyTheme(theme)
-    try {
-      localStorage.setItem(STORAGE_KEY, theme)
-    } catch {
-      /* ignore */
-    }
   }, [theme])
 
   const setTheme = useCallback((next: Theme) => {
     setThemeState(next)
+    saveTheme(next)
   }, [])
 
   const toggleTheme = useCallback(() => {
-    setThemeState((current) => (current === "dark" ? "light" : "dark"))
-  }, [])
+    setTheme(theme === "dark" ? "light" : "dark")
+  }, [setTheme, theme])
 
   const value = useMemo(
     () => ({ theme, setTheme, toggleTheme }),

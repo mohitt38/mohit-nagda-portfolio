@@ -1,14 +1,18 @@
 import { useEffect, useRef, useState, type FormEvent } from "react"
+import { useCurrentSection } from "../hooks/useSections"
+import { useMotionAllowed } from "../hooks/useMotion"
 import { sendContact } from "../lib/sendContact"
 import { useTheme, type Theme } from "../theme/ThemeProvider"
+import { SectionHeader } from "./Sections"
 
+// In the order of the page.
 const navLinks = [
   { href: "#about", label: "About" },
   { href: "#experience", label: "Experience" },
   { href: "#projects", label: "Projects" },
   { href: "#research", label: "Research" },
-  { href: "#skills", label: "Toolkit" },
   { href: "#system-map", label: "AI System Map" },
+  { href: "#skills", label: "Toolkit" },
   { href: "#faq", label: "Answers" },
 ]
 
@@ -40,22 +44,33 @@ export function StitchThemeSwitch() {
 
 export function StitchHeader() {
   const [open, setOpen] = useState(false)
+  const section = useCurrentSection()
 
   return (
     <header className="fixed top-0 right-0 left-0 z-50 bg-surface/85 shadow-[0_1px_8px_rgba(0,0,0,0.45)] backdrop-blur-md">
       <div className="mx-auto flex h-16 max-w-[1280px] items-center justify-between gap-space-sm px-gutter-mobile lg:px-gutter">
         <div className="flex min-w-0 items-center gap-space-sm">
           <a className="flex min-w-0 items-center gap-space-sm" href="#home">
-            <img alt="Mohit Nagda logo" className="h-8 w-8 shrink-0 rounded-md object-cover" src="/favicon.jpg" />
+            <img alt="Mohit Nagda logo" className="h-8 w-8 shrink-0" height={32} src="/favicon.svg" width={32} />
             <span className="truncate font-headline-sm text-headline-sm tracking-tight text-on-surface uppercase">Mohit Nagda</span>
           </a>
         </div>
         <nav className="hidden items-center gap-space-lg xl:flex">
-          {navLinks.map((link) => (
-            <a key={link.href} className="font-label-ui text-label-ui text-on-surface-variant transition-colors hover:text-on-surface" href={link.href}>
-              {link.label}
-            </a>
-          ))}
+          {navLinks.map((link) => {
+            const here = link.href === `#${section}`
+            return (
+              <a
+                key={link.href}
+                aria-current={here ? "location" : undefined}
+                className={`relative py-1 font-label-ui text-label-ui transition-colors after:absolute after:inset-x-0 after:-bottom-0.5 after:h-0.5 after:origin-left after:rounded-full after:bg-primary after:transition-transform after:duration-300 hover:text-on-surface ${
+                  here ? "text-on-surface after:scale-x-100" : "text-on-surface-variant after:scale-x-0"
+                }`}
+                href={link.href}
+              >
+                {link.label}
+              </a>
+            )
+          })}
         </nav>
         <div className="flex shrink-0 items-center gap-space-sm">
           <StitchThemeSwitch />
@@ -141,7 +156,7 @@ export function SocialGlyph({ name }: { name: "linkedin" | "instagram" | "x" }) 
 }
 
 const welcomeLines = [
-  "Mohit Nagda, AI engineer from Udaipur",
+  "Aspiring AI and full-stack engineer",
   "Open to AI and software roles",
   "Built UDR GO, a bus app for Udaipur",
   "Python, FastAPI, RAG, React",
@@ -156,6 +171,7 @@ const commandResponses: Record<string, string> = {
 }
 
 export function StitchTerminal() {
+  const motion = useMotionAllowed()
   const [cmd, setCmd] = useState("")
   const [output, setOutput] = useState(welcomeLines[0])
   const [status, setStatus] = useState("TYPING")
@@ -168,6 +184,11 @@ export function StitchTerminal() {
   const [epoch, setEpoch] = useState(0)
 
   useEffect(() => {
+    if (!motion) {
+      setCmd(welcomeLines[0])
+      setStatus("READY")
+      return
+    }
     let cancelled = false
     const later = (fn: () => void, ms: number) => {
       window.clearTimeout(timer.current)
@@ -220,13 +241,19 @@ export function StitchTerminal() {
       cancelled = true
       window.clearTimeout(timer.current)
     }
-  }, [epoch])
+  }, [epoch, motion])
 
   function runChip(key: string) {
     window.clearTimeout(timer.current)
     locked.current = true
     setChip(key)
     const line = commandResponses[key] ?? key
+    if (!motion) {
+      setCmd(line)
+      setOutput(line)
+      setHot(true)
+      return
+    }
     setStatus("RUNNING")
     const later = (fn: () => void, ms: number) => {
       timer.current = window.setTimeout(fn, ms)
@@ -371,27 +398,20 @@ const mapNodes = [
 ]
 
 export function StitchSystemMap() {
+  const motion = useMotionAllowed()
   const [active, setActive] = useState("rag")
   const node = mapNodes.find((item) => item.id === active) ?? mapNodes[0]
 
   return (
-    <section className="w-full bg-surface-container-lowest py-space-xl lg:py-margin" id="system-map">
+    <section className="relative w-full py-16 lg:py-24" data-section="" id="system-map">
       <div className="mx-auto flex max-w-[1280px] flex-col gap-space-xl px-gutter-mobile lg:px-gutter">
-        <div className="flex flex-col justify-between gap-space-md md:flex-row md:items-end">
-          <div className="flex flex-col gap-space-xs">
-            <div className="flex items-center gap-space-sm">
-              <span className="font-mono-meta text-mono-meta font-semibold text-primary">HOW I BUILD</span>
-              <span className="text-outline">-</span>
-              <span className="font-mono-meta text-mono-meta text-on-surface-variant uppercase">INTERACTIVE MAP</span>
-            </div>
-            <h2 className="font-headline-lg text-headline-lg text-on-surface">The AI System Map</h2>
-          </div>
+        <SectionHeader id="system-map" line="Most systems I build are made of the same few parts." note="INTERACTIVE MAP" title="The AI System Map">
           <div className="flex items-center gap-space-xs font-mono-meta text-mono-meta text-on-surface-variant">
             <span className="material-symbols-outlined text-[16px] text-primary">touch_app</span>
             <span>Select a block to see how I use it</span>
           </div>
-        </div>
-        <div className="grid grid-cols-1 gap-space-md lg:grid-cols-12">
+        </SectionHeader>
+        <div className="grid grid-cols-1 gap-space-md lg:grid-cols-12" data-reveal="">
           <div className="relative flex flex-col gap-space-lg overflow-hidden rounded-lg bg-surface-container p-space-lg shadow-lg lg:col-span-8">
             <div className="flex flex-wrap items-center justify-between gap-2">
               <div className="flex items-center gap-space-xs font-mono-meta text-mono-meta text-outline">
@@ -427,19 +447,19 @@ export function StitchSystemMap() {
                 <path d="M 30 40 Q 150 10, 300 40 T 570 40" opacity="0.4" stroke="currentColor" strokeDasharray="4 4" strokeWidth="1.5" />
                 <path className="dash-animated" d="M 30 40 C 180 80, 420 0, 570 40" opacity="0.9" stroke="currentColor" strokeWidth="2.5" />
                 <circle cx="30" cy="40" fill="currentColor" r="5">
-                  <animate attributeName="r" dur="2s" repeatCount="indefinite" values="4;6;4" />
+                  {motion ? <animate attributeName="r" dur="2s" repeatCount="indefinite" values="4;6;4" /> : null}
                 </circle>
                 <circle cx="160" cy="28" fill="currentColor" r="4">
-                  <animate attributeName="opacity" dur="1.5s" repeatCount="indefinite" values="0.5;1;0.5" />
+                  {motion ? <animate attributeName="opacity" dur="1.5s" repeatCount="indefinite" values="0.5;1;0.5" /> : null}
                 </circle>
                 <circle cx="300" cy="40" fill="currentColor" r="5">
-                  <animate attributeName="r" dur="2.2s" repeatCount="indefinite" values="4;7;4" />
+                  {motion ? <animate attributeName="r" dur="2.2s" repeatCount="indefinite" values="4;7;4" /> : null}
                 </circle>
                 <circle cx="450" cy="22" fill="currentColor" r="4">
-                  <animate attributeName="opacity" dur="1.8s" repeatCount="indefinite" values="0.4;1;0.4" />
+                  {motion ? <animate attributeName="opacity" dur="1.8s" repeatCount="indefinite" values="0.4;1;0.4" /> : null}
                 </circle>
                 <circle cx="570" cy="40" fill="currentColor" r="5">
-                  <animate attributeName="r" dur="2s" repeatCount="indefinite" values="4;6;4" />
+                  {motion ? <animate attributeName="r" dur="2s" repeatCount="indefinite" values="4;6;4" /> : null}
                 </circle>
               </svg>
               <div className="flex items-start gap-space-xs font-mono-meta text-[10px] leading-relaxed text-outline">
@@ -508,15 +528,15 @@ const toolLogos: Record<string, string[]> = {
   OpenCV: ["opencv"],
   "Git & GitHub": ["git", "github"],
   "Linux Shell Scripting": ["linux"],
+  "Claude Code": ["claude"],
+  Codex: ["chatgpt"],
   Cursor: ["cursor"],
-  Claude: ["claude"],
-  ChatGPT: ["chatgpt"],
 }
 
 const stackLogos = [
+  { name: "Claude Code", slug: "claude" },
+  { name: "Codex", slug: "chatgpt" },
   { name: "Cursor", slug: "cursor" },
-  { name: "Claude", slug: "claude" },
-  { name: "ChatGPT", slug: "chatgpt" },
   { name: "Python", slug: "python" },
   { name: "FastAPI", slug: "fastapi" },
   { name: "Flask", slug: "flask" },
@@ -550,7 +570,9 @@ export function StitchStackLine() {
               <img
                 alt=""
                 className={`h-7 w-7 ${inkLogos.has(logo.slug) ? "stack-ink" : ""}`}
+                height={28}
                 src={`/icons/${logo.slug}.svg`}
+                width={28}
               />
             </li>
           ))}
@@ -579,7 +601,7 @@ const skillGroups = [
     icon: "smart_toy",
     title: "Developer Tools",
     count: "07 TOOLS",
-    items: ["Cursor", "Claude", "ChatGPT", "Git & GitHub", "Linux Shell Scripting", "Docker (Basic)", "REST APIs"],
+    items: ["Claude Code", "Codex", "Cursor", "Git & GitHub", "Linux Shell Scripting", "Docker (Basic)", "REST APIs"],
   },
   {
     category: "genai",
@@ -622,17 +644,9 @@ export function StitchSkills() {
   const [filter, setFilter] = useState("all")
 
   return (
-    <section className="w-full py-space-xl lg:py-margin" id="skills">
+    <section className="relative w-full bg-surface-container-lowest py-16 lg:py-24" data-section="" id="skills">
       <div className="mx-auto flex max-w-[1280px] flex-col gap-space-xl px-gutter-mobile lg:px-gutter">
-        <div className="flex flex-col justify-between gap-space-md xl:flex-row xl:items-end">
-          <div className="flex flex-col gap-space-xs">
-            <div className="flex items-center gap-space-sm">
-              <span className="font-mono-meta text-mono-meta font-semibold text-primary">05 // SKILLS</span>
-              <span className="text-outline">-</span>
-              <span className="font-mono-meta text-mono-meta text-on-surface-variant uppercase">TOOLS I USE</span>
-            </div>
-            <h2 className="font-headline-lg text-headline-lg text-on-surface">The tools behind the work.</h2>
-          </div>
+        <SectionHeader id="skills" line="What I carry from one project to the next." note="TOOLS I USE" title="The tools behind the work.">
           <div className="flex flex-wrap items-center gap-space-xs font-mono-meta text-mono-meta">
             {skillFilters.map((item) => {
               const on = filter === item.id
@@ -650,14 +664,16 @@ export function StitchSkills() {
               )
             })}
           </div>
-        </div>
+        </SectionHeader>
         <div className="grid grid-cols-1 gap-space-md md:grid-cols-2 lg:grid-cols-3">
-          {skillGroups.map((group) => {
+          {skillGroups.map((group, index) => {
             const visible = filter === "all" || group.category === filter
             return (
               <div
                 key={group.title}
                 className={`flex flex-col gap-space-md rounded-lg bg-surface-container-low p-space-lg shadow-sm ${visible ? "" : "hidden"}`}
+                data-reveal=""
+                style={{ "--wait": `${(index % 3) * 90}ms` }}
               >
                 <div className="flex items-center justify-between pb-space-xs">
                   <div className="flex items-center gap-space-xs">
@@ -757,7 +773,7 @@ export function StitchContactForm() {
   }
 
   return (
-    <form onSubmit={onSubmit} className="rounded-xl bg-surface-container-low p-space-lg shadow-md" autoComplete="on">
+    <form onSubmit={onSubmit} className="rounded-xl bg-surface-container-low p-space-lg shadow-md" autoComplete="on" data-reveal="">
       <div className="flex items-center gap-space-sm">
         <span className="font-mono-meta text-mono-meta font-semibold text-primary">GET IN TOUCH</span>
         <span className="text-outline">-</span>

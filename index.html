@@ -1,32 +1,33 @@
 <!doctype html>
-<html lang="en" class="dark">
+<html lang="en" class="light">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/jpeg" href="/favicon.jpg" />
-    <link rel="apple-touch-icon" href="/favicon.jpg" />
+    <link rel="icon" href="/favicon.ico?v=2" sizes="48x48" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg?v=2" sizes="any" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=2" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="theme-color" content="#111317" />
-    <meta name="color-scheme" content="dark" />
+    <meta name="theme-color" content="#f7f8fa" />
+    <meta name="color-scheme" content="light" />
     <script>
       (function () {
         try {
-          var stored = localStorage.getItem("theme")
-          var theme = stored === "light" || stored === "dark" ? stored : "dark"
+          // Light for everyone, unless the visitor picked dark with the switch
+          var theme = localStorage.getItem("theme-choice") === "dark" ? "dark" : "light"
           var root = document.documentElement
           root.classList.toggle("light", theme === "light")
           root.classList.toggle("dark", theme === "dark")
           root.style.colorScheme = theme
           var meta = document.querySelector('meta[name="theme-color"]')
-          if (meta) meta.setAttribute("content", theme === "light" ? "#eef1f7" : "#08090d")
+          if (meta) meta.setAttribute("content", theme === "light" ? "#f7f8fa" : "#18202b")
           var scheme = document.querySelector('meta[name="color-scheme"]')
           if (scheme) scheme.setAttribute("content", theme)
         } catch (e) {}
       })()
     </script>
-    <title>Mohit Nagda | AI Engineer - Generative AI, RAG &amp; Python</title>
+    <title>Mohit Nagda | Aspiring AI Engineer and Full-Stack Engineer</title>
     <meta
       name="description"
-      content="Mohit Nagda, AI engineer and full-stack developer from Udaipur. Builder of UDR GO, a city bus app, plus RAG chatbots, clinical NLP research and Python backends."
+      content="Mohit Nagda, aspiring AI engineer and full-stack engineer from Udaipur. Web and mobile apps, Python backends, RAG chatbots and clinical NLP research."
     />
     <meta
       name="keywords"
@@ -51,34 +52,35 @@
     <meta property="og:type" content="profile" />
     <meta property="og:site_name" content="Mohit Nagda" />
     <meta property="og:url" content="https://mohit-nagda.vercel.app/" />
-    <meta property="og:title" content="Mohit Nagda | AI Engineer - Generative AI, RAG &amp; Python" />
+    <meta property="og:title" content="Mohit Nagda | Aspiring AI Engineer and Full-Stack Engineer" />
     <meta
       property="og:description"
-      content="AI engineer and full-stack developer from Udaipur. Builder of UDR GO, a bilingual city bus app, plus RAG chatbots and Python backends."
+      content="Aspiring AI engineer and full-stack engineer from Udaipur. I build web and mobile apps, Python backends and RAG chatbots."
     />
     <meta property="og:image" content="https://mohit-nagda.vercel.app/stitch-portrait.jpg" />
     <meta property="og:image:secure_url" content="https://mohit-nagda.vercel.app/stitch-portrait.jpg" />
     <meta property="og:image:type" content="image/jpeg" />
     <meta property="og:image:width" content="1024" />
     <meta property="og:image:height" content="1024" />
-    <meta property="og:image:alt" content="Illustrated portrait of Mohit Nagda, AI Engineer" />
+    <meta property="og:image:alt" content="Illustrated portrait of Mohit Nagda, aspiring AI and full-stack engineer" />
     <meta property="og:locale" content="en_IN" />
     <meta property="profile:first_name" content="Mohit" />
     <meta property="profile:last_name" content="Nagda" />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:creator" content="@mohitt_19" />
-    <meta name="twitter:title" content="Mohit Nagda | AI Engineer - Generative AI, RAG &amp; Python" />
+    <meta name="twitter:title" content="Mohit Nagda | Aspiring AI Engineer and Full-Stack Engineer" />
     <meta
       name="twitter:description"
-      content="AI engineer and full-stack developer from Udaipur. Builder of UDR GO, a bilingual city bus app, plus RAG chatbots and Python backends."
+      content="Aspiring AI engineer and full-stack engineer from Udaipur. I build web and mobile apps, Python backends and RAG chatbots."
     />
     <meta name="twitter:image" content="https://mohit-nagda.vercel.app/stitch-portrait.jpg" />
-    <meta name="twitter:image:alt" content="Illustrated portrait of Mohit Nagda, AI Engineer"     />
+    <meta name="twitter:image:alt" content="Illustrated portrait of Mohit Nagda, aspiring AI and full-stack engineer"     />
     <link
-      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0&display=block"
       rel="stylesheet"
     />
     <link rel="sitemap" type="application/xml" title="Sitemap" href="/sitemap.xml" />
+    <link rel="preload" as="image" type="image/webp" href="/portrait-832.webp" imagesrcset="/portrait-416.webp 416w, /portrait-832.webp 832w" imagesizes="(min-width: 640px) 416px, calc(100vw - 64px)" fetchpriority="high" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -93,9 +95,9 @@
             "@type": "WebSite",
             "@id": "https://mohit-nagda.vercel.app/#website",
             "url": "https://mohit-nagda.vercel.app/",
-            "name": "Mohit Nagda | AI Engineer",
+            "name": "Mohit Nagda | Aspiring AI Engineer and Full-Stack Engineer",
             "alternateName": ["Mohit Nagda Portfolio", "Mohit Nagda AI Engineer"],
-            "description": "Portfolio of Mohit Nagda, an AI engineer and full-stack developer from Udaipur, India.",
+            "description": "Portfolio of Mohit Nagda, an aspiring AI engineer and full-stack engineer from Udaipur, India.",
             "inLanguage": "en-IN",
             "dateModified": "2026-12-25T18:00:00+05:30",
             "publisher": { "@id": "https://mohit-nagda.vercel.app/#person" }
@@ -104,7 +106,7 @@
             "@type": "ProfilePage",
             "@id": "https://mohit-nagda.vercel.app/#profilepage",
             "url": "https://mohit-nagda.vercel.app/",
-            "name": "Mohit Nagda | AI Engineer - Generative AI, RAG & Python",
+            "name": "Mohit Nagda | Aspiring AI Engineer and Full-Stack Engineer",
             "isPartOf": { "@id": "https://mohit-nagda.vercel.app/#website" },
             "about": { "@id": "https://mohit-nagda.vercel.app/#person" },
             "mainEntity": { "@id": "https://mohit-nagda.vercel.app/#person" },
@@ -125,9 +127,9 @@
             "alternateName": ["Mohit Nagda AI Engineer", "Mohitt38"],
             "url": "https://mohit-nagda.vercel.app/",
             "image": "https://mohit-nagda.vercel.app/stitch-portrait.jpg",
-            "jobTitle": "AI Engineer",
-            "description": "AI engineer and full-stack developer in Udaipur. Final-year Computer Science (AI) student. Built UDR GO, a public transport platform for Udaipur. Completed a Full Stack Internship at Toba Tech Solutions, July 2026 to November 2026.",
-            "disambiguatingDescription": "AI Engineer from Udaipur, India; portfolio at mohit-nagda.vercel.app; GitHub mohitt38; not the other LinkedIn profiles named Mohit Nagda.",
+            "jobTitle": "Aspiring AI Engineer and Full-Stack Engineer",
+            "description": "Aspiring AI engineer and full-stack engineer in Udaipur. Final-year Computer Science (AI) student. Built UDR GO, a public transport platform for Udaipur. Completed a Full Stack Internship at Toba Tech Solutions, July 2026 to November 2026.",
+            "disambiguatingDescription": "Aspiring AI and full-stack engineer from Udaipur, India; portfolio at mohit-nagda.vercel.app; GitHub mohitt38; not the other LinkedIn profiles named Mohit Nagda.",
             "email": "mailto:nagdamohit19@gmail.com",
             "telephone": "+91-96012-58617",
             "address": {
@@ -242,7 +244,7 @@
                 "name": "Who is Mohit Nagda?",
                 "acceptedAnswer": {
                   "@type": "Answer",
-                  "text": "Mohit Nagda is an AI engineer and full-stack developer from Udaipur, India. He is a final-year B.Tech Computer Science student (AI specialization) at Geetanjali Institute of Technical Studies, with a CGPA of 9.0/10. He builds AI features, Python backends and the web and mobile apps around them. He completed a Full Stack Internship at Toba Tech Solutions from July 2026 to November 2026."
+                  "text": "Mohit Nagda is an aspiring AI engineer and full-stack engineer from Udaipur, India. He is a final-year B.Tech Computer Science student (AI specialization) at Geetanjali Institute of Technical Studies, with a CGPA of 9.0/10. He builds AI features, Python backends and the web and mobile apps around them, and he is learning software engineering in depth. He completed a Full Stack Internship at Toba Tech Solutions from July 2026 to November 2026."
                 }
               },
               {
@@ -266,7 +268,7 @@
                 "name": "What skills does Mohit Nagda use?",
                 "acceptedAnswer": {
                   "@type": "Answer",
-                  "text": "Python, FastAPI, Flask, PostgreSQL, React, Next.js, React Native, TypeScript, generative AI, RAG, LangChain, Hugging Face, PyTorch, scikit-learn, OpenCV and OCR. Daily AI tools include Cursor, Claude, and ChatGPT."
+                  "text": "Python, FastAPI, Flask, PostgreSQL, React, Next.js, React Native, TypeScript, generative AI, RAG, LangChain, Hugging Face, PyTorch, scikit-learn, OpenCV and OCR. Daily AI tools include Claude Code, Codex, and Cursor."
                 }
               },
               {
@@ -274,7 +276,7 @@
                 "name": "Is Mohit Nagda open to work or collaboration?",
                 "acceptedAnswer": {
                   "@type": "Answer",
-                  "text": "Yes. Available for AI and software roles, freelance projects, research collaboration, and internship conversations. Based in Udaipur, and open to remote work or relocation."
+                  "text": "Yes. Available for full-time AI and software roles, freelance projects, and research collaboration. Based in Udaipur, and open to remote work or relocation."
                 }
               },
               {
@@ -311,9 +313,9 @@
     <div id="root"></div>
     <noscript>
       <main style="max-width: 42rem; margin: 2rem auto; padding: 0 1.5rem; font-family: system-ui, sans-serif; line-height: 1.6">
-        <h1>Mohit Nagda - AI Engineer</h1>
+        <h1>Mohit Nagda - Aspiring AI Engineer and Full-Stack Engineer</h1>
         <p>
-          AI engineer and full-stack developer from Udaipur. I build AI features, Python backends, and the web and
+          Aspiring AI engineer and full-stack engineer from Udaipur. I build AI features, Python backends, and the web and
           mobile apps around them.
         </p>
         <h2>Projects</h2>
@@ -335,7 +337,7 @@
         <h2>Quick answers</h2>
         <h3>Who is Mohit Nagda?</h3>
         <p>
-          Mohit Nagda is an AI engineer, full-stack developer and final-year B.Tech CS (AI) student at Geetanjali
+          Mohit Nagda is an aspiring AI engineer, full-stack engineer and final-year B.Tech CS (AI) student at Geetanjali
           Institute of Technical Studies in Udaipur (CGPA 9.0/10). He completed a Full Stack Internship at Toba Tech
           Solutions from July 2026 to November 2026.
         </p>
@@ -345,7 +347,7 @@
           Pandit Pty Ltd (January 2026 - June 2026), and AI/ML Intern at Grass Solutions (June 2025 - August 2025).
         </p>
         <h3>Is Mohit Nagda open to work?</h3>
-        <p>Yes - available for AI and software roles, freelance, research collaboration, and internship conversations. Based in Udaipur, and open to remote work or relocation.</p>
+        <p>Yes - available for full-time AI and software roles, freelance projects, and research collaboration. Based in Udaipur, and open to remote work or relocation.</p>
         <h3>How can I contact Mohit Nagda?</h3>
         <p>Email nagdamohit19@gmail.com or WhatsApp +91 96012 58617.</p>
         <h2>Contact</h2>

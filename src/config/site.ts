@@ -1,9 +1,9 @@
 export const site = {
   url: "https://mohit-nagda.vercel.app",
-  title: "Mohit Nagda | AI Engineer - Generative AI, RAG & Python",
+  title: "Mohit Nagda | Aspiring AI Engineer and Full-Stack Engineer",
   description:
-    "Mohit Nagda, AI engineer and full-stack developer from Udaipur. Builder of UDR GO, a city bus app, plus RAG chatbots, clinical NLP research and Python backends.",
-  positioning: "AI Engineer",
+    "Mohit Nagda, aspiring AI engineer and full-stack engineer from Udaipur. Web and mobile apps, Python backends, RAG chatbots and clinical NLP research.",
+  positioning: "Aspiring AI Engineer and Full-Stack Engineer",
   roles: "LLM pipelines • RAG • Clinical NLP • Python",
   /** Plain-language line for non-tech visitors (SEO keywords stay in title/meta). */
   plainPitch:
@@ -26,7 +26,7 @@ export const site = {
   contactTypeLines: [
     "Have an idea? Send a short note - I usually reply within 48 hours.",
     "Tell me what you need built. I will get back at nagdamohit19@gmail.com.",
-    "Open to AI work, internships, and collaboration conversations.",
+    "Open to full-time roles and freelance projects in AI and software.",
     "Your idea + my skills - chatbots, RAG, NLP, Python. Let's talk.",
   ],
   resumePath: "/Mohit-Nagda-Resume.pdf",
