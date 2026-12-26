@@ -37,7 +37,7 @@ Mohit Nagda is an aspiring AI engineer and full-stack engineer based in Udaipur,
 1. **Full Stack Intern - Toba Tech Solutions** (Udaipur, July 2026 - November 2026)  
    ContentX frontend and Python backend; AI workflows from script input to generated content.
 
-2. **AI Research Intern - Tech Adaptive Pandit Pty Ltd** (Australia, remote, January 2026 - June 2026)  
+2. **AI Research Intern - Tech Adaptive Pandit Pty Ltd** (Australia, remote, December 2025 - June 2026)  
    Clinical LLM work: SOAP documentation, diagnostic reasoning; paper and book-chapter contributions.
 
 3. **AI/ML Intern - Grass Solutions Pvt. Ltd.** (Udaipur, June 2025 - August 2025)  
@@ -98,7 +98,7 @@ His largest project is UDR GO, a public transport platform for Udaipur with a bi
 
 ### What experience does Mohit Nagda have?
 
-Full Stack Intern at Toba Tech Solutions (July 2026 - November 2026) on ContentX frontend and Python backend. AI Research Intern at Tech Adaptive Pandit Pty Ltd (January 2026 - June 2026) on clinical LLM documentation. AI/ML Intern at Grass Solutions Pvt. Ltd. (June 2025 - August 2025) on machine learning pipelines.
+Full Stack Intern at Toba Tech Solutions (July 2026 - November 2026) on ContentX frontend and Python backend. AI Research Intern at Tech Adaptive Pandit Pty Ltd (December 2025 - June 2026) on clinical LLM documentation. AI/ML Intern at Grass Solutions Pvt. Ltd. (June 2025 - August 2025) on machine learning pipelines.
 
 ### What skills does Mohit Nagda use?
 

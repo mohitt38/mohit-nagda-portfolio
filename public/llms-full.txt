@@ -30,7 +30,7 @@ Last updated: 2026-12-26
    Focus: ContentX frontend and Python backend; AI content workflows from script input to generated output
 
 2. AI Research Intern - Tech Adaptive Pandit Pty Ltd (Australia, remote)
-   Dates: January 2026 - June 2026
+   Dates: December 2025 - June 2026
    Focus: Clinical LLM documentation (SOAP), diagnostic reasoning; paper and book-chapter contributions
 
 3. AI/ML Intern - Grass Solutions Pvt. Ltd. (Udaipur)
@@ -101,7 +101,7 @@ Mohit Nagda is an aspiring AI engineer and full-stack engineer from Udaipur, Ind
 His largest project is UDR GO, a public transport platform for Udaipur with a bilingual passenger app, an admin console and a FastAPI backend. Other projects include SkyGuard AI (weather sensor fault detection, a team project), AgriNova (a farming chatbot in Hindi, English and Punjabi), a document summarizer, a meeting task manager, a parcel label reader, and internal order and purchase portals for a pharmaceutical company.
 
 ### What experience does Mohit Nagda have?
-Full Stack Intern at Toba Tech Solutions (July 2026 - November 2026) on ContentX frontend and Python backend. AI Research Intern at Tech Adaptive Pandit Pty Ltd (January 2026 - June 2026) on clinical LLM documentation. AI/ML Intern at Grass Solutions Pvt. Ltd. (June 2025 - August 2025) on machine learning pipelines.
+Full Stack Intern at Toba Tech Solutions (July 2026 - November 2026) on ContentX frontend and Python backend. AI Research Intern at Tech Adaptive Pandit Pty Ltd (December 2025 - June 2026) on clinical LLM documentation. AI/ML Intern at Grass Solutions Pvt. Ltd. (June 2025 - August 2025) on machine learning pipelines.
 
 ### What skills does Mohit Nagda use?
 Python, FastAPI, Flask, PostgreSQL, React, Next.js, React Native, TypeScript, generative AI, RAG, LangChain, Hugging Face, PyTorch, scikit-learn, OpenCV and OCR. Daily AI tools include Claude Code, Codex, and Cursor.

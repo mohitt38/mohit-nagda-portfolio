@@ -18,7 +18,7 @@ export const faq: FaqItem[] = [
   {
     question: "What experience does Mohit Nagda have?",
     answer:
-      "Full Stack Intern at Toba Tech Solutions (July 2026 - November 2026) on ContentX frontend and Python backend. AI Research Intern at Tech Adaptive Pandit Pty Ltd (January 2026 - June 2026) on clinical LLM documentation. AI/ML Intern at Grass Solutions Pvt. Ltd. (June 2025 - August 2025) on machine learning pipelines.",
+      "Full Stack Intern at Toba Tech Solutions (July 2026 - November 2026) on ContentX frontend and Python backend. AI Research Intern at Tech Adaptive Pandit Pty Ltd (December 2025 - June 2026) on clinical LLM documentation. AI/ML Intern at Grass Solutions Pvt. Ltd. (June 2025 - August 2025) on machine learning pipelines.",
   },
   {
     question: "What skills does Mohit Nagda use?",

@@ -279,7 +279,7 @@ export function StitchPage() {
 </div>
 <h3 className="font-headline-md text-headline-md text-on-surface">AI Research Intern</h3>
 <span className="font-mono-metric text-mono-metric text-primary">Tech Adaptive Pandit Pty Ltd</span>
-<span className="font-mono-meta text-mono-meta text-outline">Australia • Remote • <span className="whitespace-nowrap">Jan 2026 - June 2026</span></span>
+<span className="font-mono-meta text-mono-meta text-outline">Australia • Remote • <span className="whitespace-nowrap">Dec 2025 - June 2026</span></span>
 </div>
 <div className="lg:w-2/3 flex flex-col gap-space-md">
 <ul className="flex flex-col gap-space-sm text-body-md font-body-md text-on-surface-variant list-none">

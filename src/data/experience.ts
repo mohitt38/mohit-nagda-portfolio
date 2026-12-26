@@ -30,7 +30,7 @@ export const experience: ExperienceItem[] = [
     role: "AI Research Intern",
     org: "Tech Adaptive Pandit Pty Ltd",
     place: "Australia · Remote",
-    dates: "January 2026 - June 2026",
+    dates: "December 2025 - June 2026",
     summary:
       "Applied LLM research for clinical healthcare systems, centered on SOAP note generation and diagnostic reasoning.",
     points: [
