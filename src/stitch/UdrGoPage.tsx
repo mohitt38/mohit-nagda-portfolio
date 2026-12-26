@@ -48,7 +48,7 @@ export function UdrGoPage() {
         no="01"
         note="UDR GO is a personal project. It is not an official app of any bus operator."
         tech={["React Native (Expo)", "TypeScript", "Next.js", "FastAPI", "PostgreSQL + PostGIS", "Redis"]}
-        text="UDR GO puts the city buses of Udaipur in one app, in English and Hindi. I designed and built all three parts: the Android app for passengers, the admin website for staff and the server behind both."
+        text="UDR GO is an Android app for the city buses of Udaipur, India, in English and Hindi. It covers 21 routes and more than 250 stops. I designed and built all three parts: the passenger app, the admin website for staff and the server behind both."
         title="UDR GO: Udaipur’s city buses in one app"
       >
         <div className="w-full rounded-xl bg-surface-container-low p-space-lg shadow-lg">

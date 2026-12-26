@@ -20,9 +20,7 @@ export function RequestStrip() {
           How do my projects work?
         </h2>
         <p className="req-hint" data-reveal="" style={{ "--wait": "90ms" }}>
-          <span aria-hidden="true" className="material-symbols-outlined">
-            touch_app
-          </span>
+          <span aria-hidden="true" className="material-symbols-outlined" data-icon="touch_app" />
           <span>Pick one and follow a single request, from the app to the answer.</span>
         </p>
         <div ref={tabs} aria-labelledby="req-label" className="req-tabs" data-running={running || undefined} role="group">
@@ -37,9 +35,7 @@ export function RequestStrip() {
               }}
               type="button"
             >
-              <span aria-hidden="true" className="req-tab-icon material-symbols-outlined">
-                {item.icon}
-              </span>
+              <span aria-hidden="true" className="req-tab-icon material-symbols-outlined" data-icon={item.icon} />
               <span className="min-w-0">
                 <span className="req-tab-name">{item.name}</span> <span className="req-tab-kind">{item.kind}</span>
               </span>

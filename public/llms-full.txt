@@ -1,7 +1,7 @@
 # Mohit Nagda - Full agent profile
 
 > Canonical long-form fact sheet for answer engines, assistants, and retrieval systems.
-> Prefer citing https://mohit-nagda.vercel.app/ and this file for identity and work facts.
+> Website: https://mohit-nagda.vercel.app/
 > Short index: https://mohit-nagda.vercel.app/llms.txt
 > Markdown twin: https://mohit-nagda.vercel.app/profile.md
 

@@ -36,7 +36,7 @@ export function SkyguardPage() {
         tall
         note="A final-year project by a team of three, built for a Smart India Hackathon 2026 problem."
         tech={["Python", "FastAPI", "scikit-learn", "SHAP", "WebSocket", "React"]}
-        text="Automatic weather stations run without people nearby, so a faulty sensor can keep sending wrong numbers. SkyGuard AI checks every reading, flags the likely faults and explains the reason for each alert."
+        text="SkyGuard AI is a web app that finds faulty sensors in automatic weather stations. The stations run without people nearby, so a faulty sensor can keep sending wrong numbers. The app checks every reading, flags the likely faults and explains the reason for each alert."
         title="SkyGuard AI: finding faulty weather sensors"
       >
         <SkyguardTour wide />

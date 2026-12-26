@@ -80,7 +80,7 @@ export function StitchHeader({ home = false }: { home?: boolean }) {
             className="hidden items-center gap-space-xs rounded bg-surface-container px-space-md py-2 font-mono-metric text-mono-metric text-on-surface transition-colors hover:bg-surface-container-high md:inline-flex"
             href="/Mohit-Nagda-Resume.pdf"
           >
-            <span className="material-symbols-outlined text-[16px]">description</span>
+            <span aria-hidden="true" className="material-symbols-outlined text-[16px]" data-icon="description" />
             <span>CV</span>
           </a>
           <a
@@ -96,7 +96,7 @@ export function StitchHeader({ home = false }: { home?: boolean }) {
             onClick={() => setOpen((value) => !value)}
             type="button"
           >
-            <span className="material-symbols-outlined text-[20px]">{open ? "close" : "menu"}</span>
+            <span aria-hidden="true" className="material-symbols-outlined text-[20px]" data-icon={open ? "close" : "menu"} />
           </button>
         </div>
       </div>
@@ -409,7 +409,7 @@ export function StitchSystemMap() {
       <div className="mx-auto flex max-w-[1280px] flex-col gap-space-xl px-gutter-mobile lg:px-gutter">
         <SectionHeader id="system-map" line="Most systems I build are made of the same few parts." note="INTERACTIVE MAP" title="The AI System Map">
           <div className="flex items-center gap-space-xs font-mono-meta text-mono-meta text-on-surface-variant">
-            <span className="material-symbols-outlined text-[16px] text-primary">touch_app</span>
+            <span aria-hidden="true" className="material-symbols-outlined text-[16px] text-primary" data-icon="touch_app" />
             <span>Select a block to see how I use it</span>
           </div>
         </SectionHeader>
@@ -435,7 +435,7 @@ export function StitchSystemMap() {
                     type="button"
                   >
                     <div className="flex items-center justify-between">
-                      <span className={`material-symbols-outlined text-[18px] ${on ? "" : "text-primary"}`}>{item.icon}</span>
+                      <span aria-hidden="true" className={`material-symbols-outlined text-[18px] ${on ? "" : "text-primary"}`} data-icon={item.icon} />
                       <span className={`font-mono-meta text-[10px] ${on ? "opacity-75" : "text-outline"}`}>0{index + 1}</span>
                     </div>
                     <span className="font-headline-sm text-headline-sm font-semibold">{item.label}</span>
@@ -496,7 +496,7 @@ export function StitchSystemMap() {
               href="#projects"
             >
               <span>View Projects</span>
-              <span className="material-symbols-outlined text-[14px]">arrow_forward</span>
+              <span aria-hidden="true" className="material-symbols-outlined text-[14px]" data-icon="arrow_forward" />
             </a>
           </div>
         </div>
@@ -679,7 +679,7 @@ export function StitchSkills() {
               >
                 <div className="flex items-center justify-between pb-space-xs">
                   <div className="flex items-center gap-space-xs">
-                    <span className="material-symbols-outlined text-[18px] text-primary">{group.icon}</span>
+                    <span aria-hidden="true" className="material-symbols-outlined text-[18px] text-primary" data-icon={group.icon} />
                     <span className="font-headline-sm text-headline-sm text-on-surface max-sm:text-[17px] lg:max-xl:text-[16px]">{group.title}</span>
                   </div>
                   <span className="shrink-0 font-mono-meta text-mono-meta text-outline">{group.count}</span>
@@ -724,7 +724,7 @@ export function StitchCopyEmail() {
           onClick={copyEmail}
           type="button"
         >
-          <span className="material-symbols-outlined text-[18px]">content_copy</span>
+          <span aria-hidden="true" className="material-symbols-outlined text-[18px]" data-icon="content_copy" />
           <span>
             Copy Email<span className="max-sm:hidden">: nagdamohit19@gmail.com</span>
           </span>
@@ -735,7 +735,7 @@ export function StitchCopyEmail() {
           rel="noopener noreferrer"
           target="_blank"
         >
-          <span className="material-symbols-outlined text-[18px] text-primary">chat</span>
+          <span aria-hidden="true" className="material-symbols-outlined text-[18px] text-primary" data-icon="chat" />
           <span>WhatsApp: +91 96012 58617</span>
         </a>
       </div>
@@ -744,7 +744,7 @@ export function StitchCopyEmail() {
           copied ? "" : "pointer-events-none opacity-0"
         }`}
       >
-        <span className="material-symbols-outlined text-[14px]">check</span>
+        <span aria-hidden="true" className="material-symbols-outlined text-[14px]" data-icon="check" />
         <span>Email address copied</span>
       </div>
     </div>
@@ -804,7 +804,7 @@ export function StitchContactForm() {
         disabled={sending}
         className="mt-space-lg inline-flex items-center gap-space-xs rounded bg-primary px-space-lg py-space-sm font-mono-metric text-mono-metric font-medium text-on-primary shadow-md transition-colors hover:bg-primary-fixed-dim disabled:opacity-60"
       >
-        <span className="material-symbols-outlined text-[16px]">send</span>
+        <span aria-hidden="true" className="material-symbols-outlined text-[16px]" data-icon="send" />
         <span>{sending ? "Sending..." : "Send message"}</span>
       </button>
       {sent ? <p className="mt-space-md font-body-sm text-body-sm text-primary">Message sent. I will reply at the email you entered.</p> : null}

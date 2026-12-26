@@ -127,6 +127,8 @@ public/
 
 `https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0&icon_names=...&display=block`
 
+Write an icon as `<span aria-hidden="true" className="material-symbols-outlined" data-icon="search" />`. The name goes in `data-icon`, not between the tags, so search engines and screen readers do not read it as text.
+
 ---
 
 ## Deployment

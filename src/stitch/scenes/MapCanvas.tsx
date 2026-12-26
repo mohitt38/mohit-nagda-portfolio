@@ -115,7 +115,7 @@ export function MapCanvas({ width, height, left, line, view, drawn = 1, glow = 1
       {bus > 0 ? (
         <div className="map-bus" style={{ translate: `${busX}px ${busY}px`, scale: bus }}>
           <span className="map-bus-ring" style={{ scale: 1 + beat * 1.2, opacity: 0.5 * (1 - beat) }} />
-          <span className="material-symbols-outlined text-[16px]">directions_bus</span>
+          <span aria-hidden="true" className="material-symbols-outlined text-[16px]" data-icon="directions_bus" />
         </div>
       ) : null}
       {tag && tagShown > 0 ? (

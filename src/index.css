@@ -606,6 +606,11 @@ html.light .theme-only-light {
     font-variation-settings: "FILL" 0, "wght" 400, "GRAD" 0, "opsz" 24;
     -webkit-font-smoothing: antialiased;
   }
+
+  /* The name comes from an attribute, so it is not part of the page text. */
+  .material-symbols-outlined::before {
+    content: attr(data-icon);
+  }
 }
 
 

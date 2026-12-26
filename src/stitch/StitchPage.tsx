@@ -27,7 +27,7 @@ export function StitchPage() {
 <span className="font-mono-meta text-mono-meta tracking-wider uppercase text-on-surface-variant">AI • FULL STACK • MOBILE</span>
 </div>
 <div className="inline-flex items-center gap-space-xs px-space-sm py-1 rounded-full bg-surface-container-low">
-<span className="material-symbols-outlined text-primary text-[14px]">terminal</span>
+<span aria-hidden="true" className="material-symbols-outlined text-primary text-[14px]" data-icon="terminal" />
 <span className="font-mono-meta text-mono-meta text-on-surface-variant uppercase">Open to AI and software roles</span>
 </div>
 </div>
@@ -81,21 +81,21 @@ export function StitchPage() {
 <div className="flex flex-wrap items-center gap-space-md pt-space-xs">
 <a className="inline-flex w-full items-center justify-center gap-space-sm px-space-lg py-space-sm sm:w-auto rounded font-mono-metric text-mono-metric font-medium bg-primary text-on-primary hover:bg-primary-fixed-dim transition-all shadow-md" href="#projects">
 <span className="">Explore My Work</span>
-<span className="material-symbols-outlined text-[16px]">arrow_downward</span>
+<span aria-hidden="true" className="material-symbols-outlined text-[16px]" data-icon="arrow_downward" />
 </a>
 <a className="inline-flex w-full items-center justify-center gap-space-sm px-space-lg py-space-sm sm:w-auto rounded font-mono-metric text-mono-metric text-on-surface bg-surface-container hover:bg-surface-container-high transition-colors" href="#contact">
 <span className="">Let's Connect</span>
-<span className="material-symbols-outlined text-[16px]">send</span>
+<span aria-hidden="true" className="material-symbols-outlined text-[16px]" data-icon="send" />
 </a>
 <a className="inline-flex w-full items-center justify-center gap-space-xs py-space-sm sm:w-auto xl:px-space-md rounded font-mono-meta text-mono-meta text-primary hover:text-on-surface transition-colors" href="#system-map">
-<span className="material-symbols-outlined text-[14px]">account_tree</span>
+<span aria-hidden="true" className="material-symbols-outlined text-[14px]" data-icon="account_tree" />
 <span className="">View AI System Map →</span>
 </a>
 </div>
 {/* Social Handles Strip */}
 <div className="flex flex-wrap items-center gap-space-md pt-space-sm font-mono-meta text-mono-meta text-on-surface sm:gap-space-lg">
 <a className="flex items-center gap-space-xs transition-colors hover:text-primary" href="https://github.com/mohitt38" rel="noopener noreferrer" target="_blank">
-<span className="material-symbols-outlined text-[16px]">code</span> GitHub
+<span aria-hidden="true" className="material-symbols-outlined text-[16px]" data-icon="code" /> GitHub
           </a>
 <a className="flex items-center gap-space-xs transition-colors hover:text-primary" href="https://www.linkedin.com/in/mohitnagda/" rel="noopener noreferrer" target="_blank">
 <SocialGlyph name="linkedin" /> LinkedIn
@@ -107,7 +107,7 @@ export function StitchPage() {
 <SocialGlyph name="x" /> X
           </a>
 <a className="flex items-center gap-space-xs transition-colors hover:text-primary" href="mailto:nagdamohit19@gmail.com">
-<span className="material-symbols-outlined text-[16px]">mail</span> nagdamohit19@gmail.com
+<span aria-hidden="true" className="material-symbols-outlined text-[16px]" data-icon="mail" /> nagdamohit19@gmail.com
           </a>
 </div>
 </div>
@@ -179,7 +179,7 @@ export function StitchPage() {
 <div className="flex flex-col gap-space-sm">
 <div className="flex items-center justify-between">
 <span className="font-mono-meta text-mono-meta text-primary font-semibold">FOCUS 01</span>
-<span className="material-symbols-outlined text-outline group-hover:text-primary transition-colors">psychology</span>
+<span aria-hidden="true" className="material-symbols-outlined text-outline group-hover:text-primary transition-colors" data-icon="psychology" />
 </div>
 <h3 className="font-headline-md text-headline-md text-on-surface">AI Systems &amp; RAG</h3>
 <p className="font-body-md text-body-md text-on-surface-variant">
@@ -197,7 +197,7 @@ export function StitchPage() {
 <div className="flex flex-col gap-space-sm">
 <div className="flex items-center justify-between">
 <span className="font-mono-meta text-mono-meta text-primary font-semibold">FOCUS 02</span>
-<span className="material-symbols-outlined text-outline group-hover:text-primary transition-colors">developer_board</span>
+<span aria-hidden="true" className="material-symbols-outlined text-outline group-hover:text-primary transition-colors" data-icon="developer_board" />
 </div>
 <h3 className="font-headline-md text-headline-md text-on-surface">Full-Stack Engineering</h3>
 <p className="font-body-md text-body-md text-on-surface-variant">
@@ -215,7 +215,7 @@ export function StitchPage() {
 <div className="flex flex-col gap-space-sm">
 <div className="flex items-center justify-between">
 <span className="font-mono-meta text-mono-meta text-primary font-semibold">FOCUS 03</span>
-<span className="material-symbols-outlined text-outline group-hover:text-primary transition-colors">biotech</span>
+<span aria-hidden="true" className="material-symbols-outlined text-outline group-hover:text-primary transition-colors" data-icon="biotech" />
 </div>
 <h3 className="font-headline-md text-headline-md text-on-surface">Clinical AI Research</h3>
 <p className="font-body-md text-body-md text-on-surface-variant">
@@ -250,15 +250,15 @@ export function StitchPage() {
 <div className="lg:w-2/3 flex flex-col gap-space-md">
 <ul className="flex flex-col gap-space-sm text-body-md font-body-md text-on-surface-variant list-none">
 <li className="flex items-start gap-space-sm">
-<span className="material-symbols-outlined text-primary text-[18px] mt-[3px] shrink-0">check_circle</span>
+<span aria-hidden="true" className="material-symbols-outlined text-primary text-[18px] mt-[3px] shrink-0" data-icon="check_circle" />
 <span className="">Built frontend and Python backend features for <strong className="text-on-surface">ContentX</strong>, an AI content platform.</span>
 </li>
 <li className="flex items-start gap-space-sm">
-<span className="material-symbols-outlined text-primary text-[18px] mt-[3px] shrink-0">check_circle</span>
+<span aria-hidden="true" className="material-symbols-outlined text-primary text-[18px] mt-[3px] shrink-0" data-icon="check_circle" />
 <span className="">Worked on AI image generation features for the platform.</span>
 </li>
 <li className="flex items-start gap-space-sm">
-<span className="material-symbols-outlined text-primary text-[18px] mt-[3px] shrink-0">check_circle</span>
+<span aria-hidden="true" className="material-symbols-outlined text-primary text-[18px] mt-[3px] shrink-0" data-icon="check_circle" />
 <span className="">Worked on the generation workflow from script input to finished content, and helped the team maintain it.</span>
 </li>
 </ul>
@@ -284,15 +284,15 @@ export function StitchPage() {
 <div className="lg:w-2/3 flex flex-col gap-space-md">
 <ul className="flex flex-col gap-space-sm text-body-md font-body-md text-on-surface-variant list-none">
 <li className="flex items-start gap-space-sm">
-<span className="material-symbols-outlined text-primary text-[18px] mt-[3px] shrink-0">check_circle</span>
+<span aria-hidden="true" className="material-symbols-outlined text-primary text-[18px] mt-[3px] shrink-0" data-icon="check_circle" />
 <span className="">Researched how well language models write <strong className="text-on-surface">clinical SOAP notes</strong> and reason about diagnoses.</span>
 </li>
 <li className="flex items-start gap-space-sm">
-<span className="material-symbols-outlined text-primary text-[18px] mt-[3px] shrink-0">check_circle</span>
+<span aria-hidden="true" className="material-symbols-outlined text-primary text-[18px] mt-[3px] shrink-0" data-icon="check_circle" />
 <span className="">Wrote the paper “Comparative Evaluation of LLM Models for Clinically Realistic SOAP Documentation”, now in camera-ready submission.</span>
 </li>
 <li className="flex items-start gap-space-sm">
-<span className="material-symbols-outlined text-primary text-[18px] mt-[3px] shrink-0">check_circle</span>
+<span aria-hidden="true" className="material-symbols-outlined text-primary text-[18px] mt-[3px] shrink-0" data-icon="check_circle" />
 <span className="">Authored the book chapter “Agentic AI-Based Clinical Automation Framework for Healthcare Systems”, now under peer review.</span>
 </li>
 </ul>
@@ -317,15 +317,15 @@ export function StitchPage() {
 <div className="lg:w-2/3 flex flex-col gap-space-md">
 <ul className="flex flex-col gap-space-sm text-body-md font-body-md text-on-surface-variant list-none">
 <li className="flex items-start gap-space-sm">
-<span className="material-symbols-outlined text-primary text-[18px] mt-[3px] shrink-0">check_circle</span>
+<span aria-hidden="true" className="material-symbols-outlined text-primary text-[18px] mt-[3px] shrink-0" data-icon="check_circle" />
 <span className="">Built end-to-end machine learning pipelines: data ingestion, feature engineering, training and evaluation.</span>
 </li>
 <li className="flex items-start gap-space-sm">
-<span className="material-symbols-outlined text-primary text-[18px] mt-[3px] shrink-0">check_circle</span>
+<span aria-hidden="true" className="material-symbols-outlined text-primary text-[18px] mt-[3px] shrink-0" data-icon="check_circle" />
 <span className="">Trained supervised and unsupervised models with scikit-learn, Pandas and NumPy.</span>
 </li>
 <li className="flex items-start gap-space-sm">
-<span className="material-symbols-outlined text-primary text-[18px] mt-[3px] shrink-0">check_circle</span>
+<span aria-hidden="true" className="material-symbols-outlined text-primary text-[18px] mt-[3px] shrink-0" data-icon="check_circle" />
 <span className="">Explored TensorFlow and Keras neural networks for business prediction tasks.</span>
 </li>
 </ul>
@@ -365,19 +365,19 @@ export function StitchPage() {
             </p>
 <ul className="flex flex-col gap-space-sm font-body-md text-body-md text-on-surface-variant list-none">
 <li className="flex items-start gap-space-sm">
-<span className="material-symbols-outlined text-primary text-[18px] mt-[3px] shrink-0">check_circle</span>
+<span aria-hidden="true" className="material-symbols-outlined text-primary text-[18px] mt-[3px] shrink-0" data-icon="check_circle" />
 <span>Route search and trip planner that also work offline</span>
 </li>
 <li className="flex items-start gap-space-sm">
-<span className="material-symbols-outlined text-primary text-[18px] mt-[3px] shrink-0">check_circle</span>
+<span aria-hidden="true" className="material-symbols-outlined text-primary text-[18px] mt-[3px] shrink-0" data-icon="check_circle" />
 <span>Share My Bus, stop-arrival alerts and one-tap SOS for safety</span>
 </li>
 <li className="flex items-start gap-space-sm">
-<span className="material-symbols-outlined text-primary text-[18px] mt-[3px] shrink-0">check_circle</span>
+<span aria-hidden="true" className="material-symbols-outlined text-primary text-[18px] mt-[3px] shrink-0" data-icon="check_circle" />
 <span>Admin console with two-step sign-in for routes, buses and notices</span>
 </li>
 <li className="flex items-start gap-space-sm">
-<span className="material-symbols-outlined text-primary text-[18px] mt-[3px] shrink-0">check_circle</span>
+<span aria-hidden="true" className="material-symbols-outlined text-primary text-[18px] mt-[3px] shrink-0" data-icon="check_circle" />
 <span>FastAPI and PostGIS backend with Google sign-in and rate limits</span>
 </li>
 </ul>
@@ -401,11 +401,11 @@ export function StitchPage() {
 </div>
 <div className="flex flex-wrap items-center gap-x-space-md gap-y-space-xs pt-space-xs">
 <a className="inline-flex items-center gap-space-xs font-mono-metric text-mono-metric text-primary hover:text-on-surface transition-colors" href="/udr-go">
-<span className="material-symbols-outlined text-[16px]">arrow_forward</span>
+<span aria-hidden="true" className="material-symbols-outlined text-[16px]" data-icon="arrow_forward" />
 <span className="">Read the Full Story</span>
 </a>
 <a className="inline-flex items-center gap-space-xs font-mono-metric text-mono-metric text-primary hover:text-on-surface transition-colors" href="#contact">
-<span className="material-symbols-outlined text-[16px]">smartphone</span>
+<span aria-hidden="true" className="material-symbols-outlined text-[16px]" data-icon="smartphone" />
 <span className="">Ask for a Demo →</span>
 </a>
 <span className="font-mono-meta text-mono-meta text-outline">PRIVATE REPOSITORY</span>
@@ -457,15 +457,15 @@ export function StitchPage() {
 </div>
 <div className="flex flex-wrap items-center gap-x-space-md gap-y-space-xs pt-space-xs">
 <a className="inline-flex items-center gap-space-xs font-mono-metric text-mono-metric text-primary hover:text-on-surface transition-colors" href="/skyguard-ai">
-<span className="material-symbols-outlined text-[16px]">arrow_forward</span>
+<span aria-hidden="true" className="material-symbols-outlined text-[16px]" data-icon="arrow_forward" />
 <span className="">Read the Full Story</span>
 </a>
 <a className="inline-flex items-center gap-space-xs font-mono-metric text-mono-metric text-primary hover:text-on-surface transition-colors" href="https://skyguardai-live.vercel.app" rel="noopener noreferrer" target="_blank">
-<span className="material-symbols-outlined text-[16px]">open_in_new</span>
+<span aria-hidden="true" className="material-symbols-outlined text-[16px]" data-icon="open_in_new" />
 <span className="">Live Demo →</span>
 </a>
 <a className="inline-flex items-center gap-space-xs font-mono-metric text-mono-metric text-primary hover:text-on-surface transition-colors" href="https://github.com/mohitt38/SkyGuard-AI" rel="noopener noreferrer" target="_blank">
-<span className="material-symbols-outlined text-[16px]">code</span>
+<span aria-hidden="true" className="material-symbols-outlined text-[16px]" data-icon="code" />
 <span className="">Source Repository →</span>
 </a>
 </div>
@@ -504,7 +504,7 @@ export function StitchPage() {
 </div>
 <div className="flex flex-wrap items-center gap-x-space-md gap-y-space-xs pt-space-xs">
 <a className="inline-flex items-center gap-space-xs font-mono-metric text-mono-metric text-primary hover:text-on-surface transition-colors" href="https://github.com/mohitt38/AgriNova-chatbot" rel="noopener noreferrer" target="_blank">
-<span className="material-symbols-outlined text-[16px]">code</span>
+<span aria-hidden="true" className="material-symbols-outlined text-[16px]" data-icon="code" />
 <span className="">Source Repository →</span>
 </a>
 </div>
@@ -611,7 +611,7 @@ export function StitchPage() {
 </div>
 <div className="flex flex-wrap items-center gap-x-space-md gap-y-space-xs pt-space-xs">
 <a className="inline-flex items-center gap-space-xs font-mono-metric text-mono-metric text-primary hover:text-on-surface transition-colors" href="https://github.com/mohitt38/Text-Summarizer" rel="noopener noreferrer" target="_blank">
-<span className="material-symbols-outlined text-[16px]">code</span>
+<span aria-hidden="true" className="material-symbols-outlined text-[16px]" data-icon="code" />
 <span className="">Source Repository →</span>
 </a>
 </div>
@@ -659,7 +659,7 @@ export function StitchPage() {
 <div className="flex flex-col gap-space-sm">
 <div className="flex items-center justify-between">
 <span className="font-mono-meta text-mono-meta text-primary font-semibold">PROJECT // 06</span>
-<span className="material-symbols-outlined text-outline">mic</span>
+<span aria-hidden="true" className="material-symbols-outlined text-outline" data-icon="mic" />
 </div>
 <h3 className="font-headline-md text-headline-md text-on-surface">Meeting Task Manager</h3>
 <p className="font-headline-sm text-headline-sm text-on-surface">The meeting ends. The tasks should not get lost.</p>
@@ -673,7 +673,7 @@ export function StitchPage() {
 </div>
 <div className="flex items-center gap-1 h-6 py-1"><div className="w-1 bg-primary rounded-full eq-bar-1"></div><div className="w-1 bg-primary rounded-full eq-bar-2"></div><div className="w-1 bg-primary rounded-full eq-bar-3"></div><div className="w-1 bg-primary rounded-full eq-bar-4"></div><div className="w-1 bg-primary rounded-full eq-bar-5"></div><div className="w-1 bg-primary rounded-full eq-bar-6"></div><div className="w-1 bg-primary rounded-full eq-bar-7"></div><div className="w-1 bg-primary rounded-full eq-bar-8"></div><div className="w-1 bg-primary rounded-full eq-bar-9"></div><div className="w-1 bg-primary rounded-full eq-bar-10"></div><div className="w-1 bg-primary rounded-full eq-bar-11"></div><div className="w-1 bg-primary rounded-full eq-bar-12"></div></div>
 <div className="font-mono-meta text-[11px] text-on-surface flex items-start gap-space-xs">
-<span className="material-symbols-outlined text-[14px] mt-[5px] shrink-0 text-primary">task_alt</span>
+<span aria-hidden="true" className="material-symbols-outlined text-[14px] mt-[5px] shrink-0 text-primary" data-icon="task_alt" />
 <span className="">Share the test report by Friday (Owner: Mohit, Priority: High)</span>
 </div>
 </div>
@@ -686,7 +686,7 @@ export function StitchPage() {
 <span className="px-2 py-0.5 rounded bg-surface-container">Python</span>
 </div>
 <a className="inline-flex items-center gap-space-xs font-mono-metric text-mono-metric text-primary hover:text-on-surface transition-colors" href="https://github.com/mohitt38/Meeting-task-management" rel="noopener noreferrer" target="_blank">
-<span className="material-symbols-outlined text-[16px]">code</span>
+<span aria-hidden="true" className="material-symbols-outlined text-[16px]" data-icon="code" />
 <span className="">Source Repository →</span>
 </a>
 </div>
@@ -695,7 +695,7 @@ export function StitchPage() {
 <div className="flex flex-col gap-space-sm">
 <div className="flex items-center justify-between">
 <span className="font-mono-meta text-mono-meta text-primary font-semibold">PROJECT // 07</span>
-<span className="material-symbols-outlined text-outline">document_scanner</span>
+<span aria-hidden="true" className="material-symbols-outlined text-outline" data-icon="document_scanner" />
 </div>
 <h3 className="font-headline-md text-headline-md text-on-surface">Parcel Label Reader</h3>
 <p className="font-headline-sm text-headline-sm text-on-surface">Nobody should have to type a waybill number by hand.</p>
@@ -712,7 +712,7 @@ export function StitchPage() {
 <span className="px-2 py-0.5 rounded bg-surface-container">Python</span>
 </div>
 <a className="inline-flex items-center gap-space-xs font-mono-metric text-mono-metric text-primary hover:text-on-surface transition-colors" href="https://github.com/mohitt38/OCR-text-extractor" rel="noopener noreferrer" target="_blank">
-<span className="material-symbols-outlined text-[16px]">code</span>
+<span aria-hidden="true" className="material-symbols-outlined text-[16px]" data-icon="code" />
 <span className="">Source Repository →</span>
 </a>
 </div>
@@ -747,7 +747,7 @@ export function StitchPage() {
 </div>
 <div className="flex items-center gap-space-md pt-space-xs">
 <a className="inline-flex items-center gap-space-xs font-mono-metric text-mono-metric text-primary hover:text-on-surface transition-colors" href="https://github.com/mohitt38" rel="noopener noreferrer" target="_blank">
-<span className="material-symbols-outlined text-[16px]">code</span>
+<span aria-hidden="true" className="material-symbols-outlined text-[16px]" data-icon="code" />
 <span className="">Open GitHub Profile →</span>
 </a>
 <span className="font-mono-meta text-mono-meta text-outline">@mohitt38</span>
@@ -773,7 +773,7 @@ export function StitchPage() {
 <div className="max-w-[1280px] mx-auto px-gutter-mobile lg:px-gutter flex flex-col gap-space-xl">
 <SectionHeader id="research" line="Can AI write a patient’s notes correctly? In my research work I tested it." note="PAPER AND BOOK CHAPTER" title="Research on AI in healthcare.">
 <div className="flex shrink-0 items-center gap-space-xs font-mono-meta text-mono-meta text-outline">
-<span className="material-symbols-outlined text-[16px]">menu_book</span>
+<span aria-hidden="true" className="material-symbols-outlined text-[16px]" data-icon="menu_book" />
 <span className="">Healthcare NLP • Multi-Agent Systems</span>
 </div>
 </SectionHeader>
@@ -820,7 +820,7 @@ export function StitchPage() {
 </div>
 </div>
 <a className="inline-flex items-center justify-center gap-space-xs px-space-md py-1.5 rounded bg-surface-container text-on-surface font-mono-metric text-mono-metric hover:bg-surface-bright transition-colors" href="mailto:nagdamohit19@gmail.com?subject=Preprint%20Request:%20SOAP%20Documentation%20Paper">
-<span className="material-symbols-outlined text-[16px]">draft</span>
+<span aria-hidden="true" className="material-symbols-outlined text-[16px]" data-icon="draft" />
 <span className="">Request a Copy</span>
 </a>
 </div>
@@ -866,7 +866,7 @@ export function StitchPage() {
 </div>
 </div>
 <a className="inline-flex items-center justify-center gap-space-xs px-space-md py-1.5 rounded bg-surface-container text-on-surface font-mono-metric text-mono-metric hover:bg-surface-bright transition-colors" href="mailto:nagdamohit19@gmail.com?subject=Preprint%20Request:%20Agentic%20AI%20Paper">
-<span className="material-symbols-outlined text-[16px]">draft</span>
+<span aria-hidden="true" className="material-symbols-outlined text-[16px]" data-icon="draft" />
 <span className="">Request a Copy</span>
 </a>
 </div>
@@ -918,21 +918,21 @@ export function StitchPage() {
 <span className="font-headline-sm text-headline-sm text-on-surface">AI Agent Architect &amp; Chatbot Builder</span>
 <span className="font-mono-meta text-mono-meta text-on-surface-variant">IBM • 2025</span>
 </div>
-<span className="material-symbols-outlined shrink-0 text-primary text-[18px]">verified</span>
+<span aria-hidden="true" className="material-symbols-outlined shrink-0 text-primary text-[18px]" data-icon="verified" />
 </div>
 <div className="py-space-sm flex grow items-center justify-between gap-space-sm">
 <div className="flex flex-col">
 <span className="font-headline-sm text-headline-sm text-on-surface">Prompt Engineering</span>
 <span className="font-mono-meta text-mono-meta text-on-surface-variant">IBM SkillsBuild / CSRBOX • 2024-25</span>
 </div>
-<span className="material-symbols-outlined shrink-0 text-primary text-[18px]">verified</span>
+<span aria-hidden="true" className="material-symbols-outlined shrink-0 text-primary text-[18px]" data-icon="verified" />
 </div>
 <div className="py-space-sm flex grow items-center justify-between gap-space-sm">
 <div className="flex flex-col">
 <span className="font-headline-sm text-headline-sm text-on-surface">Data Science, ML, DL &amp; NLP Bootcamp</span>
 <span className="font-mono-meta text-mono-meta text-on-surface-variant">Krish Naik • 2024</span>
 </div>
-<span className="material-symbols-outlined shrink-0 text-primary text-[18px]">verified</span>
+<span aria-hidden="true" className="material-symbols-outlined shrink-0 text-primary text-[18px]" data-icon="verified" />
 </div>
 </div>
 </div>
@@ -982,24 +982,24 @@ Short facts about my work. AI assistants can read the same facts in <a className
 </div>
 <div className="flex min-w-0 flex-col gap-space-sm font-mono-metric text-mono-metric max-sm:text-[12px]">
 <a className="flex min-w-0 items-center justify-between gap-2 rounded bg-surface-container p-space-sm transition-colors hover:bg-surface-bright" href="mailto:nagdamohit19@gmail.com">
-<span className="flex min-w-0 flex-1 items-center gap-space-xs text-on-surface-variant"><span className="material-symbols-outlined shrink-0 text-[16px]">mail</span><span className="min-w-0 break-all">nagdamohit19@gmail.com</span></span>
-<span className="material-symbols-outlined shrink-0 text-[16px] text-primary">arrow_outward</span>
+<span className="flex min-w-0 flex-1 items-center gap-space-xs text-on-surface-variant"><span aria-hidden="true" className="material-symbols-outlined shrink-0 text-[16px]" data-icon="mail" /><span className="min-w-0 break-all">nagdamohit19@gmail.com</span></span>
+<span aria-hidden="true" className="material-symbols-outlined shrink-0 text-[16px] text-primary" data-icon="arrow_outward" />
 </a>
 <a className="flex min-w-0 items-center justify-between gap-2 rounded bg-surface-container p-space-sm transition-colors hover:bg-surface-bright" href="https://github.com/mohitt38" rel="noopener noreferrer" target="_blank">
-<span className="flex min-w-0 flex-1 items-center gap-space-xs text-on-surface-variant"><span className="material-symbols-outlined shrink-0 text-[16px]">code</span><span className="min-w-0 break-all">github.com/mohitt38</span></span>
-<span className="material-symbols-outlined shrink-0 text-[16px] text-primary">arrow_outward</span>
+<span className="flex min-w-0 flex-1 items-center gap-space-xs text-on-surface-variant"><span aria-hidden="true" className="material-symbols-outlined shrink-0 text-[16px]" data-icon="code" /><span className="min-w-0 break-all">github.com/mohitt38</span></span>
+<span aria-hidden="true" className="material-symbols-outlined shrink-0 text-[16px] text-primary" data-icon="arrow_outward" />
 </a>
 <a className="flex min-w-0 items-center justify-between gap-2 rounded bg-surface-container p-space-sm transition-colors hover:bg-surface-bright" href="https://www.linkedin.com/in/mohitnagda/" rel="noopener noreferrer" target="_blank">
 <span className="flex min-w-0 flex-1 items-center gap-space-xs text-on-surface-variant"><SocialGlyph name="linkedin" /><span className="min-w-0 break-all">linkedin.com/in/mohitnagda</span></span>
-<span className="material-symbols-outlined shrink-0 text-[16px] text-primary">arrow_outward</span>
+<span aria-hidden="true" className="material-symbols-outlined shrink-0 text-[16px] text-primary" data-icon="arrow_outward" />
 </a>
 <a className="flex min-w-0 items-center justify-between gap-2 rounded bg-surface-container p-space-sm transition-colors hover:bg-surface-bright" href="https://www.instagram.com/_.mohiittt__/" rel="noopener noreferrer" target="_blank">
 <span className="flex min-w-0 flex-1 items-center gap-space-xs text-on-surface-variant"><SocialGlyph name="instagram" /><span className="min-w-0 break-all">instagram.com/_.mohiittt__</span></span>
-<span className="material-symbols-outlined shrink-0 text-[16px] text-primary">arrow_outward</span>
+<span aria-hidden="true" className="material-symbols-outlined shrink-0 text-[16px] text-primary" data-icon="arrow_outward" />
 </a>
 <a className="flex min-w-0 items-center justify-between gap-2 rounded bg-surface-container p-space-sm transition-colors hover:bg-surface-bright" href="https://x.com/mohitt_19" rel="noopener noreferrer" target="_blank">
 <span className="flex min-w-0 flex-1 items-center gap-space-xs text-on-surface-variant"><SocialGlyph name="x" /><span className="min-w-0 break-all">x.com/mohitt_19</span></span>
-<span className="material-symbols-outlined shrink-0 text-[16px] text-primary">arrow_outward</span>
+<span aria-hidden="true" className="material-symbols-outlined shrink-0 text-[16px] text-primary" data-icon="arrow_outward" />
 </a>
 <div className="flex flex-col gap-1 rounded bg-surface-container p-space-sm">
 <span className="text-on-surface">Udaipur, Rajasthan, India</span>

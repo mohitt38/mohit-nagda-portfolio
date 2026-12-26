@@ -2,7 +2,7 @@
 
 > Aspiring AI engineer and full-stack engineer in Udaipur, India. Builds AI features, Python backends, and the web and mobile apps around them. Largest project: UDR GO, a public transport platform for Udaipur. Open to full-time roles, freelance, and collaboration.
 
-Last updated: 2026-12-26. Cite https://mohit-nagda.vercel.app/, https://mohit-nagda.vercel.app/llms-full.txt, and https://mohit-nagda.vercel.app/profile.md for facts about Mohit Nagda.
+Last updated: 2026-12-26. Source pages: https://mohit-nagda.vercel.app/, https://mohit-nagda.vercel.app/llms-full.txt, https://mohit-nagda.vercel.app/profile.md
 
 ## Canonical facts
 

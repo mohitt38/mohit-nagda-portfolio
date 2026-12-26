@@ -26,7 +26,7 @@ type ProjectIntroProps = {
   line: string
   text: ReactNode
   actions: ReactNode
-  note?: string
+  note: string
   tech: readonly string[]
   facts: readonly { name: string; value: string }[]
   /** Set when the picture is much taller than the text, so the heading starts at the top. */
@@ -39,9 +39,7 @@ export function ProjectIntro({ no, kind, title, line, text, actions, note, tech,
     <section className={`${frame} flex flex-col gap-space-xl pt-space-lg pb-space-xl`}>
       <nav aria-label="Breadcrumb">
         <a className="inline-flex items-center gap-space-xs py-space-xs font-mono-metric text-mono-metric text-primary transition-colors hover:text-on-surface" href="/#projects">
-          <span aria-hidden="true" className="material-symbols-outlined text-[16px]">
-            arrow_back
-          </span>
+          <span aria-hidden="true" className="material-symbols-outlined text-[16px]" data-icon="arrow_back" />
           All projects
         </a>
       </nav>
@@ -65,7 +63,12 @@ export function ProjectIntro({ no, kind, title, line, text, actions, note, tech,
               </li>
             ))}
           </ul>
-          {note ? <p className="font-body-sm text-body-sm text-on-surface-variant">{note}</p> : null}
+          <p className="font-body-sm text-body-sm text-on-surface-variant">
+            {note}{" "}
+            <span className="whitespace-nowrap">
+              Updated <time dateTime="2026-12">December 2026</time>.
+            </span>
+          </p>
         </div>
         {children}
       </div>
@@ -102,9 +105,7 @@ export function PointGrid({ items }: { items: readonly Point[] }) {
     <ul className="grid gap-space-md sm:grid-cols-2 lg:grid-cols-3">
       {items.map((item) => (
         <li key={item.title} className="flex flex-col gap-space-sm rounded-xl bg-surface-container-low p-space-lg shadow-sm" data-reveal="">
-          <span aria-hidden="true" className="material-symbols-outlined text-primary">
-            {item.icon}
-          </span>
+          <span aria-hidden="true" className="material-symbols-outlined text-primary" data-icon={item.icon} />
           <h3 className="font-headline-sm text-headline-sm">{item.title}</h3>
           {item.tech ? <p className="font-mono-meta text-mono-meta text-primary">{item.tech}</p> : null}
           <p className="font-body-md text-body-md text-on-surface-variant">{item.text}</p>
@@ -121,9 +122,7 @@ export function StateList({ title, icon, items }: { title: string; icon: string;
       <ul className="flex flex-col gap-space-sm font-body-md text-body-md text-on-surface-variant">
         {items.map((item) => (
           <li key={item} className="flex items-start gap-space-sm">
-            <span aria-hidden="true" className="material-symbols-outlined mt-[3px] shrink-0 text-[18px] text-primary">
-              {icon}
-            </span>
+            <span aria-hidden="true" className="material-symbols-outlined mt-[3px] shrink-0 text-[18px] text-primary" data-icon={icon} />
             <span>{item}</span>
           </li>
         ))}
@@ -144,9 +143,7 @@ export function ActionLink({ href, icon, children, main = false }: { href: strin
       target={outside ? "_blank" : undefined}
     >
       {children}
-      <span aria-hidden="true" className="material-symbols-outlined text-[16px]">
-        {icon}
-      </span>
+      <span aria-hidden="true" className="material-symbols-outlined text-[16px]" data-icon={icon} />
     </a>
   )
 }

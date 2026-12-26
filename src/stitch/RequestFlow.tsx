@@ -26,13 +26,13 @@ export function RequestFlow({ request, lit = allOn, done = 1, rings = none }: Re
         {request.steps.map((item, index) => (
           <div key={item.title} className="req-step">
             <span className="req-tile">
-              <span className="material-symbols-outlined">{item.icon}</span>
+              <span aria-hidden="true" className="material-symbols-outlined" data-icon={item.icon} />
               <span className="req-tile-on" style={{ opacity: lit[index] }}>
-                <span className="material-symbols-outlined">{item.icon}</span>
+                <span aria-hidden="true" className="material-symbols-outlined" data-icon={item.icon} />
               </span>
               {index === 0 ? (
                 <span className="req-tile-on req-tile-done" style={{ opacity: done }}>
-                  <span className="material-symbols-outlined">check</span>
+                  <span aria-hidden="true" className="material-symbols-outlined" data-icon="check" />
                 </span>
               ) : null}
               {rings[index] > 0 && rings[index] < 1 ? <span className="req-ring" style={{ scale: 1 + rings[index] * 0.7, opacity: 0.7 * (1 - rings[index]) }} /> : null}
