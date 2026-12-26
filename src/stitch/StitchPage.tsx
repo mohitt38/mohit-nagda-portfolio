@@ -28,13 +28,13 @@ export function StitchPage() {
 </div>
 <div className="inline-flex items-center gap-space-xs px-space-sm py-1 rounded-full bg-surface-container-low">
 <span aria-hidden="true" className="material-symbols-outlined text-primary text-[14px]" data-icon="terminal" />
-<span className="font-mono-meta text-mono-meta text-on-surface-variant uppercase">Open to AI and software roles</span>
+<span className="font-mono-meta text-mono-meta text-on-surface-variant uppercase">Open to AI and software engineer roles</span>
 </div>
 </div>
 <div className="flex flex-col gap-space-sm">
 <h1 className="hero-title font-display-xl font-semibold text-on-surface">Mohit Nagda</h1>
 <p className="font-headline-md text-headline-md text-primary lg:text-[28px] lg:leading-[36px]">
-            Aspiring AI Engineer and <span className="whitespace-nowrap">Full-Stack Engineer</span>
+            Aspiring AI Engineer and <span className="whitespace-nowrap">Software Developer</span>
           </p>
 </div>
 </div>
@@ -53,7 +53,7 @@ export function StitchPage() {
 </div>
 {/* Developer Avatar Frame */}
 <div className="relative w-full aspect-[5/4] sm:aspect-square rounded-lg bg-surface-container-lowest flex items-center justify-center overflow-hidden">
-<img alt="Illustrated portrait of Mohit Nagda, aspiring AI and full-stack engineer" fetchPriority="high" className="w-full h-full object-cover object-top sm:object-center" height={832} sizes="(min-width: 640px) 416px, calc(100vw - 64px)" src="/portrait-832.webp" srcSet="/portrait-416.webp 416w, /portrait-832.webp 832w" width={832}/>
+<img alt="Illustrated portrait of Mohit Nagda, aspiring AI engineer and software developer" fetchPriority="high" className="w-full h-full object-cover object-top sm:object-center" height={832} sizes="(min-width: 640px) 416px, calc(100vw - 64px)" src="/portrait-832.webp" srcSet="/portrait-416.webp 416w, /portrait-832.webp 832w" width={832}/>
 {/* Availability label */}
 <div className="absolute bottom-2 right-2 z-20 max-w-[calc(100%-1rem)] rounded bg-[#0c0e11]/95 px-space-xs py-1 text-right font-mono-meta text-[10px] leading-snug text-[#e2e2e6] shadow-sm">
               OPEN TO ROLES<br />
@@ -75,7 +75,7 @@ export function StitchPage() {
 </div>
 <div className="hero-text flex flex-col gap-space-lg">
 <p className="font-body-lg text-body-lg text-on-surface-variant max-w-2xl lg:text-[19px] lg:leading-[31px]">
-            I am a final-year Computer Science (AI) student from Udaipur. I build complete products, from the screen people use to the API, the database and the AI behind it. I am also learning software engineering in depth, one project at a time.
+            I am a final-year Computer Science (AI) student from Udaipur. I build complete products, from the screen people use to the API, the database and the AI behind it. I want to grow as a software engineer, one project at a time.
           </p>
 {/* Action Matrix */}
 <div className="flex flex-wrap items-center gap-space-md pt-space-xs">

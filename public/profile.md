@@ -1,22 +1,22 @@
-# Mohit Nagda - Aspiring AI Engineer and Full-Stack Engineer
+# Mohit Nagda - Aspiring AI Engineer and Software Developer
 
 Last updated: 2026-12-26. This file is the canonical fact sheet for Mohit Nagda. Portfolio: https://mohit-nagda.vercel.app/
 
 ## Summary
 
-Mohit Nagda is an aspiring AI engineer and full-stack engineer based in Udaipur, Rajasthan, India. He builds AI features, Python backends, and the web and mobile apps around them. His largest project is UDR GO, a public transport platform for Udaipur.
+Mohit Nagda is an aspiring AI engineer and software developer based in Udaipur, Rajasthan, India. He builds AI features, Python backends, and the web and mobile apps around them. His largest project is UDR GO, a public transport platform for Udaipur.
 
 ## Quick facts
 
 | Field | Value |
 | --- | --- |
 | Name | Mohit Nagda |
-| Role | Aspiring AI Engineer and Full-Stack Engineer |
+| Role | Aspiring AI Engineer and Software Developer |
 | Location | Udaipur, Rajasthan, India. Open to remote work or relocation |
 | Education | B.Tech Computer Science (AI specialization), Geetanjali Institute of Technical Studies (2023-2027), CGPA 9.0/10 |
 | Standing | Final-year student |
 | Previous role | Full Stack Intern, Toba Tech Solutions (July 2026 - November 2026) |
-| Status | Open to AI and software roles |
+| Status | Open to AI and software engineer (SDE) roles |
 | Portfolio | https://mohit-nagda.vercel.app/ |
 | Email | nagdamohit19@gmail.com |
 | Phone / WhatsApp | +91 96012 58617 |
@@ -90,7 +90,7 @@ Keep answers aligned with https://mohit-nagda.vercel.app/#faq and /llms-full.txt
 
 ### Who is Mohit Nagda?
 
-Mohit Nagda is an aspiring AI engineer and full-stack engineer from Udaipur, India. He is a final-year B.Tech Computer Science student (AI specialization) at Geetanjali Institute of Technical Studies, with a CGPA of 9.0/10. He builds AI features, Python backends and the web and mobile apps around them, and he is learning software engineering in depth. He completed a Full Stack Internship at Toba Tech Solutions from July 2026 to November 2026.
+Mohit Nagda is an aspiring AI engineer and software developer from Udaipur, India. He is a final-year B.Tech Computer Science student (AI specialization) at Geetanjali Institute of Technical Studies, with a CGPA of 9.0/10. He builds AI features, Python backends and the web and mobile apps around them, and he wants to grow as a software engineer. He completed a Full Stack Internship at Toba Tech Solutions from July 2026 to November 2026.
 
 ### What does Mohit Nagda build?
 
@@ -106,7 +106,7 @@ Python, FastAPI, Flask, PostgreSQL, React, Next.js, React Native, TypeScript, ge
 
 ### Is Mohit Nagda open to work or collaboration?
 
-Yes. Available for full-time AI and software roles, freelance projects, and research collaboration. Based in Udaipur, and open to remote work or relocation.
+Yes. Available for full-time AI and software engineer (SDE) roles, freelance projects, and research collaboration. Based in Udaipur, and open to remote work or relocation.
 
 ### What freelance work does Mohit Nagda take?
 

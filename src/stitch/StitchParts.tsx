@@ -158,7 +158,7 @@ export function SocialGlyph({ name }: { name: "linkedin" | "instagram" | "x" }) 
 }
 
 const welcomeLines = [
-  "Aspiring AI and full-stack engineer",
+  "Aspiring AI engineer and developer",
   "Open to AI and software roles",
   "Built UDR GO, a bus app for Udaipur",
   "Python, FastAPI, RAG, React",

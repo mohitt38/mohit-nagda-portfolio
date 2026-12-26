@@ -1,9 +1,9 @@
 export const site = {
   url: "https://mohit-nagda.vercel.app",
-  title: "Mohit Nagda | Aspiring AI Engineer and Full-Stack Engineer",
+  title: "Mohit Nagda | Aspiring AI Engineer and Software Developer",
   description:
-    "Mohit Nagda, aspiring AI engineer and full-stack engineer from Udaipur. Web and mobile apps, Python backends, RAG chatbots and clinical NLP research.",
-  positioning: "Aspiring AI Engineer and Full-Stack Engineer",
+    "Mohit Nagda, aspiring AI engineer and software developer from Udaipur. Web and mobile apps, Python backends, RAG chatbots and clinical NLP research.",
+  positioning: "Aspiring AI Engineer and Software Developer",
   roles: "LLM pipelines • RAG • Clinical NLP • Python",
   /** Plain-language line for non-tech visitors (SEO keywords stay in title/meta). */
   plainPitch:

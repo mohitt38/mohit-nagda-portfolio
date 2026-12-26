@@ -8,7 +8,7 @@ export const faq: FaqItem[] = [
   {
     question: "Who is Mohit Nagda?",
     answer:
-      "Mohit Nagda is an aspiring AI engineer and full-stack engineer from Udaipur, India. He is a final-year B.Tech Computer Science student (AI specialization) at Geetanjali Institute of Technical Studies, with a CGPA of 9.0/10. He builds AI features, Python backends and the web and mobile apps around them, and he is learning software engineering in depth. He completed a Full Stack Internship at Toba Tech Solutions from July 2026 to November 2026.",
+      "Mohit Nagda is an aspiring AI engineer and software developer from Udaipur, India. He is a final-year B.Tech Computer Science student (AI specialization) at Geetanjali Institute of Technical Studies, with a CGPA of 9.0/10. He builds AI features, Python backends and the web and mobile apps around them, and he wants to grow as a software engineer. He completed a Full Stack Internship at Toba Tech Solutions from July 2026 to November 2026.",
   },
   {
     question: "What does Mohit Nagda build?",
@@ -28,7 +28,7 @@ export const faq: FaqItem[] = [
   {
     question: "Is Mohit Nagda open to work or collaboration?",
     answer:
-      "Yes. Available for full-time AI and software roles, freelance projects, and research collaboration. Based in Udaipur, and open to remote work or relocation.",
+      "Yes. Available for full-time AI and software engineer (SDE) roles, freelance projects, and research collaboration. Based in Udaipur, and open to remote work or relocation.",
   },
   {
     question: "What freelance work does Mohit Nagda take?",
