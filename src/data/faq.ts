@@ -8,27 +8,27 @@ export const faq: FaqItem[] = [
   {
     question: "Who is Mohit Nagda?",
     answer:
-      "Mohit Nagda is a strong AI engineer and final-year B.Tech Computer Science student (AI specialization) at Geetanjali Institute of Technical Studies in Udaipur, India, CGPA 9.0/10. He vibe-codes with full coverage - no shortcuts or missing pieces - and ships production LLM pipelines, RAG, clinical NLP, and Python backends. He completed a Full Stack Internship at Toba Tech Solutions from July 2026 to November 2026.",
+      "Mohit Nagda is an aspiring AI engineer and full-stack engineer from Udaipur, India. He is a final-year B.Tech Computer Science student (AI specialization) at Geetanjali Institute of Technical Studies, with a CGPA of 9.0/10. He builds AI features, Python backends and the web and mobile apps around them, and he is learning software engineering in depth. He completed a Full Stack Internship at Toba Tech Solutions from July 2026 to November 2026.",
   },
   {
     question: "What does Mohit Nagda build?",
     answer:
-      "Practical AI tools: AgriNova (multilingual farming chatbot with RAG), a document summarizer, a meeting-to-task helper, and parcel-label OCR, plus frontend and Python backends for AI content workflows.",
+      "His largest project is UDR GO, a public transport platform for Udaipur with a bilingual passenger app, an admin console and a FastAPI backend. Other projects include SkyGuard AI (weather sensor fault detection, a team project), AgriNova (a farming chatbot in Hindi, English and Punjabi), a document summarizer, a meeting task manager, a parcel label reader, and internal order and purchase portals for a pharmaceutical company.",
   },
   {
     question: "What experience does Mohit Nagda have?",
     answer:
-      "Full Stack Intern at Toba Tech Solutions (July 2026 - November 2026) on ContentX frontend and Python backend. AI Research Intern at Tech Adaptive Pandit Pty Ltd (December 2025 - June 2026) on clinical LLM documentation. AI/ML Trainee at Grass Solutions Pvt. Ltd. (June 2025 - July 2025).",
+      "Full Stack Intern at Toba Tech Solutions (July 2026 - November 2026) on ContentX frontend and Python backend. AI Research Intern at Tech Adaptive Pandit Pty Ltd (January 2026 - June 2026) on clinical LLM documentation. AI/ML Intern at Grass Solutions Pvt. Ltd. (June 2025 - August 2025) on machine learning pipelines.",
   },
   {
     question: "What skills does Mohit Nagda use?",
     answer:
-      "Generative AI, LLMs, RAG, LangChain, Python, FastAPI, NLP, machine learning, Hugging Face, Streamlit, Flask, OpenCV, and OCR. Daily AI tools include Cursor, Claude, and ChatGPT.",
+      "Python, FastAPI, Flask, PostgreSQL, React, Next.js, React Native, TypeScript, generative AI, RAG, LangChain, Hugging Face, PyTorch, scikit-learn, OpenCV and OCR. Daily AI tools include Claude Code, Codex, and Cursor.",
   },
   {
     question: "Is Mohit Nagda open to work or collaboration?",
     answer:
-      "Yes. Available for AI and software roles, freelance projects, research collaboration, and internship conversations. Based in Udaipur, and open to remote work or relocation.",
+      "Yes. Available for full-time AI and software roles, freelance projects, and research collaboration. Based in Udaipur, and open to remote work or relocation.",
   },
   {
     question: "Where is Mohit Nagda based?",

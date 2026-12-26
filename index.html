@@ -1,36 +1,37 @@
 <!doctype html>
-<html lang="en" class="dark">
+<html lang="en" class="light">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/jpeg" href="/favicon.jpg" />
-    <link rel="apple-touch-icon" href="/favicon.jpg" />
+    <link rel="icon" href="/favicon.ico?v=2" sizes="48x48" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg?v=2" sizes="any" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=2" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="theme-color" content="#111317" />
-    <meta name="color-scheme" content="dark" />
+    <meta name="theme-color" content="#f7f8fa" />
+    <meta name="color-scheme" content="light" />
     <script>
       (function () {
         try {
-          var stored = localStorage.getItem("theme")
-          var theme = stored === "light" || stored === "dark" ? stored : "dark"
+          // Light for everyone, unless the visitor picked dark with the switch
+          var theme = localStorage.getItem("theme-choice") === "dark" ? "dark" : "light"
           var root = document.documentElement
           root.classList.toggle("light", theme === "light")
           root.classList.toggle("dark", theme === "dark")
           root.style.colorScheme = theme
           var meta = document.querySelector('meta[name="theme-color"]')
-          if (meta) meta.setAttribute("content", theme === "light" ? "#eef1f7" : "#08090d")
+          if (meta) meta.setAttribute("content", theme === "light" ? "#f7f8fa" : "#18202b")
           var scheme = document.querySelector('meta[name="color-scheme"]')
           if (scheme) scheme.setAttribute("content", theme)
         } catch (e) {}
       })()
     </script>
-    <title>Mohit Nagda | AI Engineer - Generative AI, RAG &amp; Python</title>
+    <title>Mohit Nagda | Aspiring AI Engineer and Full-Stack Engineer</title>
     <meta
       name="description"
-      content="Mohit Nagda - strong AI engineer who vibe-codes with full coverage. Production LLM pipelines, RAG, clinical NLP, Python backends: farming chatbots, summarizers, meeting helpers, OCR. Open to roles."
+      content="Mohit Nagda, aspiring AI engineer and full-stack engineer from Udaipur. Web and mobile apps, Python backends, RAG chatbots and clinical NLP research."
     />
     <meta
       name="keywords"
-      content="Mohit Nagda, Mohit Nagda portfolio, Mohit Nagda AI Engineer, Mohit Nagda Udaipur, AI Engineer, Generative AI Engineer, LLM Engineer, RAG developer, LangChain developer, NLP engineer, Python AI developer, Machine Learning Engineer, Generative AI portfolio, AgriNova, Clinical NLP, Hugging Face, Streamlit AI projects, AI research intern, AI engineer India"
+      content="Mohit Nagda, Mohit Nagda portfolio, Mohit Nagda AI Engineer, Mohit Nagda Udaipur, AI Engineer, Generative AI Engineer, LLM Engineer, RAG developer, LangChain developer, NLP engineer, Python AI developer, Machine Learning Engineer, Generative AI portfolio, Full Stack Developer Udaipur, UDR GO, Udaipur bus app, SkyGuard AI, AgriNova, Clinical NLP, Hugging Face, Streamlit AI projects, AI research intern, AI engineer India"
     />
     <meta name="google-site-verification" content="AHLNiUs4grT1_Oe5N_P3FgMlO-GlHxBFO4ziuM7q-UY" />
     <meta name="author" content="Mohit Nagda" />
@@ -51,34 +52,35 @@
     <meta property="og:type" content="profile" />
     <meta property="og:site_name" content="Mohit Nagda" />
     <meta property="og:url" content="https://mohit-nagda.vercel.app/" />
-    <meta property="og:title" content="Mohit Nagda | AI Engineer - Generative AI, RAG &amp; Python" />
+    <meta property="og:title" content="Mohit Nagda | Aspiring AI Engineer and Full-Stack Engineer" />
     <meta
       property="og:description"
-      content="Mohit Nagda - strong AI engineer. Real code, vibe speed, zero shortcuts: LLM pipelines, RAG, clinical NLP, Python."
+      content="Aspiring AI engineer and full-stack engineer from Udaipur. I build web and mobile apps, Python backends and RAG chatbots."
     />
     <meta property="og:image" content="https://mohit-nagda.vercel.app/stitch-portrait.jpg" />
     <meta property="og:image:secure_url" content="https://mohit-nagda.vercel.app/stitch-portrait.jpg" />
     <meta property="og:image:type" content="image/jpeg" />
     <meta property="og:image:width" content="1024" />
     <meta property="og:image:height" content="1024" />
-    <meta property="og:image:alt" content="Illustrated portrait of Mohit Nagda, AI Engineer" />
+    <meta property="og:image:alt" content="Illustrated portrait of Mohit Nagda, aspiring AI and full-stack engineer" />
     <meta property="og:locale" content="en_IN" />
     <meta property="profile:first_name" content="Mohit" />
     <meta property="profile:last_name" content="Nagda" />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:creator" content="@mohitt_19" />
-    <meta name="twitter:title" content="Mohit Nagda | AI Engineer - Generative AI, RAG &amp; Python" />
+    <meta name="twitter:title" content="Mohit Nagda | Aspiring AI Engineer and Full-Stack Engineer" />
     <meta
       name="twitter:description"
-      content="Mohit Nagda - strong AI engineer who vibe-codes with full coverage. Production LLM, RAG, clinical NLP, Python tools."
+      content="Aspiring AI engineer and full-stack engineer from Udaipur. I build web and mobile apps, Python backends and RAG chatbots."
     />
     <meta name="twitter:image" content="https://mohit-nagda.vercel.app/stitch-portrait.jpg" />
-    <meta name="twitter:image:alt" content="Illustrated portrait of Mohit Nagda, AI Engineer"     />
+    <meta name="twitter:image:alt" content="Illustrated portrait of Mohit Nagda, aspiring AI and full-stack engineer"     />
     <link
-      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0&display=block"
       rel="stylesheet"
     />
     <link rel="sitemap" type="application/xml" title="Sitemap" href="/sitemap.xml" />
+    <link rel="preload" as="image" type="image/webp" href="/portrait-832.webp" imagesrcset="/portrait-416.webp 416w, /portrait-832.webp 832w" imagesizes="(min-width: 640px) 416px, calc(100vw - 64px)" fetchpriority="high" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -93,22 +95,22 @@
             "@type": "WebSite",
             "@id": "https://mohit-nagda.vercel.app/#website",
             "url": "https://mohit-nagda.vercel.app/",
-            "name": "Mohit Nagda | AI Engineer",
+            "name": "Mohit Nagda | Aspiring AI Engineer and Full-Stack Engineer",
             "alternateName": ["Mohit Nagda Portfolio", "Mohit Nagda AI Engineer"],
-            "description": "Portfolio of Mohit Nagda - AI Engineer building practical Generative AI, RAG, LLM, and Python tools.",
+            "description": "Portfolio of Mohit Nagda, an aspiring AI engineer and full-stack engineer from Udaipur, India.",
             "inLanguage": "en-IN",
-            "dateModified": "2026-11-08T01:30:00+05:30",
+            "dateModified": "2026-12-25T18:00:00+05:30",
             "publisher": { "@id": "https://mohit-nagda.vercel.app/#person" }
           },
           {
             "@type": "ProfilePage",
             "@id": "https://mohit-nagda.vercel.app/#profilepage",
             "url": "https://mohit-nagda.vercel.app/",
-            "name": "Mohit Nagda | AI Engineer - Generative AI, RAG & Python",
+            "name": "Mohit Nagda | Aspiring AI Engineer and Full-Stack Engineer",
             "isPartOf": { "@id": "https://mohit-nagda.vercel.app/#website" },
             "about": { "@id": "https://mohit-nagda.vercel.app/#person" },
             "mainEntity": { "@id": "https://mohit-nagda.vercel.app/#person" },
-            "dateModified": "2026-11-08T01:30:00+05:30",
+            "dateModified": "2026-12-25T18:00:00+05:30",
             "primaryImageOfPage": "https://mohit-nagda.vercel.app/stitch-portrait.jpg",
             "inLanguage": "en-IN",
             "speakable": {
@@ -125,9 +127,9 @@
             "alternateName": ["Mohit Nagda AI Engineer", "Mohitt38"],
             "url": "https://mohit-nagda.vercel.app/",
             "image": "https://mohit-nagda.vercel.app/stitch-portrait.jpg",
-            "jobTitle": "AI Engineer",
-            "description": "Strong AI engineer in Udaipur who vibe-codes with full coverage - no shortcuts. Ships production LLM pipelines, RAG, clinical NLP, and Python backends. Final-year CS (AI) student. Completed a Full Stack Internship at Toba Tech Solutions, July 2026 to November 2026.",
-            "disambiguatingDescription": "AI Engineer from Udaipur, India; portfolio at mohit-nagda.vercel.app; GitHub mohitt38; not the other LinkedIn profiles named Mohit Nagda.",
+            "jobTitle": "Aspiring AI Engineer and Full-Stack Engineer",
+            "description": "Aspiring AI engineer and full-stack engineer in Udaipur. Final-year Computer Science (AI) student. Built UDR GO, a public transport platform for Udaipur. Completed a Full Stack Internship at Toba Tech Solutions, July 2026 to November 2026.",
+            "disambiguatingDescription": "Aspiring AI and full-stack engineer from Udaipur, India; portfolio at mohit-nagda.vercel.app; GitHub mohitt38; not the other LinkedIn profiles named Mohit Nagda.",
             "email": "mailto:nagdamohit19@gmail.com",
             "telephone": "+91-96012-58617",
             "address": {
@@ -165,7 +167,10 @@
               "LangChain",
               "Computer Vision",
               "OCR",
-              "Clinical NLP"
+              "Clinical NLP",
+              "FastAPI",
+              "React",
+              "React Native"
             ],
             "sameAs": [
               "https://github.com/mohitt38",
@@ -177,35 +182,56 @@
           {
             "@type": "ItemList",
             "@id": "https://mohit-nagda.vercel.app/#projects",
-            "name": "Featured AI Projects by Mohit Nagda",
+            "name": "Featured Projects by Mohit Nagda",
             "itemListElement": [
               {
                 "@type": "ListItem",
                 "position": 1,
+                "name": "UDR GO",
+                "url": "https://mohit-nagda.vercel.app/#projects",
+                "description": "Public transport platform for Udaipur: bilingual passenger app, admin console and FastAPI backend."
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "SkyGuard AI",
+                "url": "https://skyguardai-live.vercel.app",
+                "description": "Fault detection for automatic weather station sensors, with an explanation for each alert. Team project."
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
                 "name": "AgriNova",
                 "url": "https://github.com/mohitt38/AgriNova-chatbot",
                 "description": "Farming advice chatbot with multilingual RAG in Hindi, English, and Punjabi."
               },
               {
                 "@type": "ListItem",
-                "position": 2,
-                "name": "Text Summarizer",
+                "position": 4,
+                "name": "Order and Purchase Portals",
+                "url": "https://mohit-nagda.vercel.app/#projects",
+                "description": "Internal order and purchase web apps for a pharmaceutical company."
+              },
+              {
+                "@type": "ListItem",
+                "position": 5,
+                "name": "Document Summarizer",
                 "url": "https://github.com/mohitt38/Text-Summarizer",
                 "description": "Long documents to short summaries with Hugging Face BART and Flask."
               },
               {
                 "@type": "ListItem",
-                "position": 3,
-                "name": "Meeting Task Management",
+                "position": 6,
+                "name": "Meeting Task Manager",
                 "url": "https://github.com/mohitt38/Meeting-task-management",
-                "description": "Meeting audio to clear action items - offline speech-to-task pipeline."
+                "description": "Meeting audio to a task list with owners, deadlines and priorities, offline."
               },
               {
                 "@type": "ListItem",
-                "position": 4,
-                "name": "OCR Text Extractor",
+                "position": 7,
+                "name": "Parcel Label Reader",
                 "url": "https://github.com/mohitt38/OCR-text-extractor",
-                "description": "Parcel label photos to readable text - barcode-first OCR."
+                "description": "Reads waybill numbers from parcel label photos with OpenCV and EasyOCR."
               }
             ]
           },
@@ -218,7 +244,7 @@
                 "name": "Who is Mohit Nagda?",
                 "acceptedAnswer": {
                   "@type": "Answer",
-                  "text": "Mohit Nagda is a strong AI engineer and final-year B.Tech Computer Science student (AI specialization) at Geetanjali Institute of Technical Studies in Udaipur, India, CGPA 9.0/10. He vibe-codes with full coverage - no shortcuts or missing pieces - and ships production LLM pipelines, RAG, clinical NLP, and Python backends. He completed a Full Stack Internship at Toba Tech Solutions from July 2026 to November 2026."
+                  "text": "Mohit Nagda is an aspiring AI engineer and full-stack engineer from Udaipur, India. He is a final-year B.Tech Computer Science student (AI specialization) at Geetanjali Institute of Technical Studies, with a CGPA of 9.0/10. He builds AI features, Python backends and the web and mobile apps around them, and he is learning software engineering in depth. He completed a Full Stack Internship at Toba Tech Solutions from July 2026 to November 2026."
                 }
               },
               {
@@ -226,7 +252,7 @@
                 "name": "What does Mohit Nagda build?",
                 "acceptedAnswer": {
                   "@type": "Answer",
-                  "text": "Practical AI tools: AgriNova (multilingual farming chatbot with RAG), a document summarizer, a meeting-to-task helper, and parcel-label OCR, plus frontend and Python backends for AI content workflows."
+                  "text": "His largest project is UDR GO, a public transport platform for Udaipur with a bilingual passenger app, an admin console and a FastAPI backend. Other projects include SkyGuard AI (weather sensor fault detection, a team project), AgriNova (a farming chatbot in Hindi, English and Punjabi), a document summarizer, a meeting task manager, a parcel label reader, and internal order and purchase portals for a pharmaceutical company."
                 }
               },
               {
@@ -234,7 +260,7 @@
                 "name": "What experience does Mohit Nagda have?",
                 "acceptedAnswer": {
                   "@type": "Answer",
-                  "text": "Full Stack Intern at Toba Tech Solutions (July 2026 - November 2026) on ContentX frontend and Python backend. AI Research Intern at Tech Adaptive Pandit Pty Ltd (December 2025 - June 2026) on clinical LLM documentation. AI/ML Trainee at Grass Solutions Pvt. Ltd. (June 2025 - July 2025)."
+                  "text": "Full Stack Intern at Toba Tech Solutions (July 2026 - November 2026) on ContentX frontend and Python backend. AI Research Intern at Tech Adaptive Pandit Pty Ltd (January 2026 - June 2026) on clinical LLM documentation. AI/ML Intern at Grass Solutions Pvt. Ltd. (June 2025 - August 2025) on machine learning pipelines."
                 }
               },
               {
@@ -242,7 +268,7 @@
                 "name": "What skills does Mohit Nagda use?",
                 "acceptedAnswer": {
                   "@type": "Answer",
-                  "text": "Generative AI, LLMs, RAG, LangChain, Python, FastAPI, NLP, machine learning, Hugging Face, Streamlit, Flask, OpenCV, and OCR. Daily AI tools include Cursor, Claude, and ChatGPT."
+                  "text": "Python, FastAPI, Flask, PostgreSQL, React, Next.js, React Native, TypeScript, generative AI, RAG, LangChain, Hugging Face, PyTorch, scikit-learn, OpenCV and OCR. Daily AI tools include Claude Code, Codex, and Cursor."
                 }
               },
               {
@@ -250,7 +276,7 @@
                 "name": "Is Mohit Nagda open to work or collaboration?",
                 "acceptedAnswer": {
                   "@type": "Answer",
-                  "text": "Yes. Available for AI and software roles, freelance projects, research collaboration, and internship conversations. Based in Udaipur, and open to remote work or relocation."
+                  "text": "Yes. Available for full-time AI and software roles, freelance projects, and research collaboration. Based in Udaipur, and open to remote work or relocation."
                 }
               },
               {
@@ -287,39 +313,41 @@
     <div id="root"></div>
     <noscript>
       <main style="max-width: 42rem; margin: 2rem auto; padding: 0 1.5rem; font-family: system-ui, sans-serif; line-height: 1.6">
-        <h1>Mohit Nagda - AI Engineer</h1>
+        <h1>Mohit Nagda - Aspiring AI Engineer and Full-Stack Engineer</h1>
         <p>
-          Strong AI engineer in Udaipur who also vibe-codes with full coverage - no shortcuts, no missing
-          pieces. Production LLM pipelines, RAG, clinical NLP, and Python backends: chatbots, summarizers,
-          meeting helpers, OCR.
+          Aspiring AI engineer and full-stack engineer from Udaipur. I build AI features, Python backends, and the web and
+          mobile apps around them.
         </p>
         <h2>Projects</h2>
         <ul>
-          <li>AgriNova - farming advice chatbot with multilingual RAG (Hindi, English, Punjabi)</li>
-          <li>Text Summarizer - long documents to short summaries (BART / Flask)</li>
-          <li>Meeting Task Management - meeting audio to clear action items</li>
-          <li>OCR Text Extractor - parcel label photos to readable text</li>
+          <li>UDR GO - public transport platform for Udaipur: passenger app, admin console and backend</li>
+          <li>SkyGuard AI - fault detection for weather station sensors (team project)</li>
+          <li>AgriNova - farming advice chatbot in Hindi, English and Punjabi</li>
+          <li>Order and Purchase Portals - internal web apps for a pharmaceutical company</li>
+          <li>Document Summarizer - long documents to short summaries (BART / Flask)</li>
+          <li>Meeting Task Manager - meeting audio to clear action items</li>
+          <li>Parcel Label Reader - parcel label photos to readable text</li>
         </ul>
         <h2>Hire me for</h2>
         <ul>
           <li>AI chatbots and Q&amp;A assistants</li>
-          <li>Document and meeting productivity tools</li>
-          <li>OCR / label reading and Python backends</li>
+          <li>Web and mobile apps with a Python backend</li>
+          <li>Internal business tools, document and OCR tools</li>
         </ul>
         <h2>Quick answers</h2>
         <h3>Who is Mohit Nagda?</h3>
         <p>
-          Mohit Nagda is a strong AI engineer and final-year B.Tech CS (AI) student at Geetanjali Institute of Technical
-          Studies in Udaipur (CGPA 9.0/10). He vibe-codes with full coverage - no shortcuts. He completed a Full Stack
-          Internship at Toba Tech Solutions from July 2026 to November 2026.
+          Mohit Nagda is an aspiring AI engineer, full-stack engineer and final-year B.Tech CS (AI) student at Geetanjali
+          Institute of Technical Studies in Udaipur (CGPA 9.0/10). He completed a Full Stack Internship at Toba Tech
+          Solutions from July 2026 to November 2026.
         </p>
         <h3>What experience does Mohit Nagda have?</h3>
         <p>
           Full Stack Intern at Toba Tech Solutions (July 2026 - November 2026), AI Research Intern at Tech Adaptive
-          Pandit Pty Ltd (December 2025 - June 2026), and AI/ML Trainee at Grass Solutions (June 2025 - July 2025).
+          Pandit Pty Ltd (January 2026 - June 2026), and AI/ML Intern at Grass Solutions (June 2025 - August 2025).
         </p>
         <h3>Is Mohit Nagda open to work?</h3>
-        <p>Yes - available for AI and software roles, freelance, research collaboration, and internship conversations. Based in Udaipur, and open to remote work or relocation.</p>
+        <p>Yes - available for full-time AI and software roles, freelance projects, and research collaboration. Based in Udaipur, and open to remote work or relocation.</p>
         <h3>How can I contact Mohit Nagda?</h3>
         <p>Email nagdamohit19@gmail.com or WhatsApp +91 96012 58617.</p>
         <h2>Contact</h2>

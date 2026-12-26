@@ -30,22 +30,22 @@ export const experience: ExperienceItem[] = [
     role: "AI Research Intern",
     org: "Tech Adaptive Pandit Pty Ltd",
     place: "Australia · Remote",
-    dates: "December 2025 - June 2026",
+    dates: "January 2026 - June 2026",
     summary:
       "Applied LLM research for clinical healthcare systems, centered on SOAP note generation and diagnostic reasoning.",
     points: [
       "Studied SOAP-style clinical documentation and the accuracy of diagnostic reasoning.",
       "Authored the paper “Comparative Evaluation of LLM Models for Clinically Realistic SOAP Documentation”.",
-      "Co-authored the book chapter “Agentic AI-Based Clinical Automation Framework for Healthcare Systems”.",
+      "Authored the book chapter “Agentic AI-Based Clinical Automation Framework for Healthcare Systems”.",
       "Gained practice in research methodology, academic writing, and deployment considerations for safety-critical healthcare settings.",
     ],
   },
   {
     id: "grass",
-    role: "AI/ML Trainee",
+    role: "AI/ML Intern",
     org: "Grass Solutions Pvt. Ltd.",
     place: "Udaipur",
-    dates: "June 2025 - July 2025",
+    dates: "June 2025 - August 2025",
     summary:
       "Built end-to-end machine learning pipelines across business use cases, from raw data through evaluation.",
     points: [

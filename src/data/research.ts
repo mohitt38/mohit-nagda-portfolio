@@ -24,7 +24,7 @@ export const research: ResearchItem[] = [
     kind: "Book chapter",
     title: "Agentic AI-Based Clinical Automation Framework for Healthcare Systems",
     area: "Agentic AI · Clinical workflows · Healthcare systems",
-    role: "Co-author",
+    role: "Author",
     status: "Under peer review",
     summary:
       "A chapter on an agentic framework for clinical automation, under peer review with a major technical publisher.",

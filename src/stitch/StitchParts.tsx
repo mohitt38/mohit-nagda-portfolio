@@ -1,14 +1,18 @@
 import { useEffect, useRef, useState, type FormEvent } from "react"
+import { useCurrentSection } from "../hooks/useSections"
+import { useMotionAllowed } from "../hooks/useMotion"
 import { sendContact } from "../lib/sendContact"
 import { useTheme, type Theme } from "../theme/ThemeProvider"
+import { SectionHeader } from "./Sections"
 
+// In the order of the page.
 const navLinks = [
   { href: "#about", label: "About" },
   { href: "#experience", label: "Experience" },
   { href: "#projects", label: "Projects" },
   { href: "#research", label: "Research" },
-  { href: "#skills", label: "Toolkit" },
   { href: "#system-map", label: "AI System Map" },
+  { href: "#skills", label: "Toolkit" },
   { href: "#faq", label: "Answers" },
 ]
 
@@ -40,34 +44,45 @@ export function StitchThemeSwitch() {
 
 export function StitchHeader() {
   const [open, setOpen] = useState(false)
+  const section = useCurrentSection()
 
   return (
     <header className="fixed top-0 right-0 left-0 z-50 bg-surface/85 shadow-[0_1px_8px_rgba(0,0,0,0.45)] backdrop-blur-md">
       <div className="mx-auto flex h-16 max-w-[1280px] items-center justify-between gap-space-sm px-gutter-mobile lg:px-gutter">
         <div className="flex min-w-0 items-center gap-space-sm">
           <a className="flex min-w-0 items-center gap-space-sm" href="#home">
-            <img alt="Mohit Nagda logo" className="h-8 w-8 shrink-0 rounded-md object-cover" src="/favicon.jpg" />
+            <img alt="Mohit Nagda logo" className="h-8 w-8 shrink-0" height={32} src="/favicon.svg" width={32} />
             <span className="truncate font-headline-sm text-headline-sm tracking-tight text-on-surface uppercase">Mohit Nagda</span>
           </a>
         </div>
         <nav className="hidden items-center gap-space-lg xl:flex">
-          {navLinks.map((link) => (
-            <a key={link.href} className="font-label-ui text-label-ui text-on-surface-variant transition-colors hover:text-on-surface" href={link.href}>
-              {link.label}
-            </a>
-          ))}
+          {navLinks.map((link) => {
+            const here = link.href === `#${section}`
+            return (
+              <a
+                key={link.href}
+                aria-current={here ? "location" : undefined}
+                className={`relative py-1 font-label-ui text-label-ui transition-colors after:absolute after:inset-x-0 after:-bottom-0.5 after:h-0.5 after:origin-left after:rounded-full after:bg-primary after:transition-transform after:duration-300 hover:text-on-surface ${
+                  here ? "text-on-surface after:scale-x-100" : "text-on-surface-variant after:scale-x-0"
+                }`}
+                href={link.href}
+              >
+                {link.label}
+              </a>
+            )
+          })}
         </nav>
         <div className="flex shrink-0 items-center gap-space-sm">
           <StitchThemeSwitch />
           <a
-            className="hidden items-center gap-space-xs rounded bg-surface-container px-space-md py-1.5 font-mono-metric text-mono-metric text-on-surface transition-colors hover:bg-surface-container-high md:inline-flex"
+            className="hidden items-center gap-space-xs rounded bg-surface-container px-space-md py-2 font-mono-metric text-mono-metric text-on-surface transition-colors hover:bg-surface-container-high md:inline-flex"
             href="/Mohit-Nagda-Resume.pdf"
           >
             <span className="material-symbols-outlined text-[16px]">description</span>
             <span>CV</span>
           </a>
           <a
-            className="hidden items-center justify-center rounded bg-primary px-space-sm py-1.5 font-mono-metric text-mono-metric font-medium text-on-primary transition-colors hover:bg-primary-fixed-dim sm:inline-flex sm:px-space-md"
+            className="hidden items-center justify-center rounded bg-primary px-space-sm py-2 font-mono-metric text-mono-metric font-medium text-on-primary transition-colors hover:bg-primary-fixed-dim sm:inline-flex sm:px-space-md"
             href="#contact"
           >
             Let's Talk
@@ -75,7 +90,7 @@ export function StitchHeader() {
           <button
             aria-expanded={open}
             aria-label={open ? "Close menu" : "Open menu"}
-            className="inline-flex h-8 w-8 items-center justify-center rounded bg-surface-container text-on-surface xl:hidden"
+            className="inline-flex size-9 items-center justify-center rounded bg-surface-container text-on-surface xl:hidden"
             onClick={() => setOpen((value) => !value)}
             type="button"
           >
@@ -141,11 +156,11 @@ export function SocialGlyph({ name }: { name: "linkedin" | "instagram" | "x" }) 
 }
 
 const welcomeLines = [
-  "I'm Mohit Nagda - strong coder first, vibe coding with full coverage.",
-  "Mohit Nagda: speed from vibes, depth from real engineering.",
-  "LLM pipelines, RAG, clinical NLP, Python - end to end.",
-  "No half-built demos. No missing pieces. Ships clean.",
-  "Chatbots, summarizers, OCR, RAG - complete systems by Mohit Nagda.",
+  "Aspiring AI and full-stack engineer",
+  "Open to AI and software roles",
+  "Built UDR GO, a bus app for Udaipur",
+  "Python, FastAPI, RAG, React",
+  "Email nagdamohit19@gmail.com",
 ]
 
 const commandResponses: Record<string, string> = {
@@ -156,9 +171,10 @@ const commandResponses: Record<string, string> = {
 }
 
 export function StitchTerminal() {
+  const motion = useMotionAllowed()
   const [cmd, setCmd] = useState("")
   const [output, setOutput] = useState(welcomeLines[0])
-  const [status, setStatus] = useState("INFERENCE: TYPING COMMAND")
+  const [status, setStatus] = useState("TYPING")
   const [hot, setHot] = useState(false)
   const [chip, setChip] = useState<string | null>(null)
   const cmdRef = useRef("")
@@ -168,6 +184,11 @@ export function StitchTerminal() {
   const [epoch, setEpoch] = useState(0)
 
   useEffect(() => {
+    if (!motion) {
+      setCmd(welcomeLines[0])
+      setStatus("READY")
+      return
+    }
     let cancelled = false
     const later = (fn: () => void, ms: number) => {
       window.clearTimeout(timer.current)
@@ -201,10 +222,10 @@ export function StitchTerminal() {
     function runAutoSequence() {
       if (cancelled || locked.current) return
       const line = welcomeLines[seq.current % welcomeLines.length]
-      setStatus("INFERENCE: TYPING COMMAND")
+      setStatus("TYPING")
       setHot(false)
       typeText(line, () => {
-        setStatus("STDOUT: EXECUTION COMPLETE")
+        setStatus("READY")
         setOutput(line)
         setHot(true)
         later(() => {
@@ -220,14 +241,20 @@ export function StitchTerminal() {
       cancelled = true
       window.clearTimeout(timer.current)
     }
-  }, [epoch])
+  }, [epoch, motion])
 
   function runChip(key: string) {
     window.clearTimeout(timer.current)
     locked.current = true
     setChip(key)
     const line = commandResponses[key] ?? key
-    setStatus("EXEC: INTERACTIVE OVERRIDE")
+    if (!motion) {
+      setCmd(line)
+      setOutput(line)
+      setHot(true)
+      return
+    }
+    setStatus("RUNNING")
     const later = (fn: () => void, ms: number) => {
       timer.current = window.setTimeout(fn, ms)
     }
@@ -252,7 +279,7 @@ export function StitchTerminal() {
         }
         setOutput(line)
         setHot(true)
-        setStatus("STDOUT: USER CALL SUCCESS")
+        setStatus("READY")
         later(() => {
           locked.current = false
           seq.current += 1
@@ -271,7 +298,7 @@ export function StitchTerminal() {
           <span className="inline-block h-2.5 w-2.5 rounded-full bg-error/70" />
           <span className="inline-block h-2.5 w-2.5 rounded-full bg-tertiary/70" />
           <span className="inline-block h-2.5 w-2.5 rounded-full bg-primary/70" />
-          <span className="ml-2 text-[11px] text-outline">nagda@core-arch:~ (bash)</span>
+          <span className="ml-2 text-[11px] text-outline">mohit@portfolio:~</span>
         </div>
         <div className="flex items-center gap-space-xs text-[10px] text-outline">
           <span className="h-1.5 w-1.5 animate-pulse rounded-full bg-primary" />
@@ -289,7 +316,7 @@ export function StitchTerminal() {
         <span className={`leading-relaxed whitespace-pre-wrap transition-colors ${hot ? "text-primary" : ""}`}>{output}</span>
       </div>
       <div className="flex flex-wrap items-center gap-1.5 px-1 pt-0.5 text-[10px] text-outline">
-        <span className="select-none text-[9px] tracking-wider text-outline uppercase">Quick Execute:</span>
+        <span className="select-none text-[9px] tracking-wider text-outline uppercase">Try:</span>
         {["who am i", "hire me", "contact", "clear"].map((key) => (
           <button
             key={key}
@@ -313,92 +340,85 @@ const mapNodes = [
     icon: "find_in_page",
     label: "RAG Retrieval",
     meta: "ChromaDB • Embeddings",
-    title: "RETRIEVAL-AUGMENTED GENERATION (RAG)",
-    desc: "Hybrid dense/sparse retrieval pipeline with reciprocal rank fusion. Integrated with ChromaDB and LangChain to mitigate factual hallucinations in domains such as agronomy and clinical documentation.",
-    stack: "LangChain, ChromaDB, Hugging Face Embeddings, Gemini-1.5, Reranking Pipelines",
-    metric: "Recall@5: 94.2% · Latency: 142ms",
+    title: "RETRIEVAL-AUGMENTED GENERATION",
+    desc: "The app searches a knowledge base first, then the model answers from what it found. This keeps answers tied to real sources.",
+    stack: "LangChain, ChromaDB, Hugging Face Embeddings, Gemini API",
+    usedIn: "AgriNova",
   },
   {
     id: "llm",
     icon: "neurology",
     label: "LLMs",
-    meta: "Llama-3 • Gemini API",
-    title: "LARGE LANGUAGE MODELS (LLMs)",
-    desc: "Fine-tuned parameter-efficient models and orchestrated prompt topologies for multi-turn structured extraction, medical clinical SOAP record synthesis, and multilingual generation.",
-    stack: "Llama-3, BART, Gemini API, PyTorch, LoRA/PEFT, Transformers",
-    metric: "Token Throughput: 78 t/s · Quantization: 4-bit AWQ",
+    meta: "Gemini API • BART",
+    title: "LARGE LANGUAGE MODELS",
+    desc: "Prompt design, answers in several languages, and comparing models on the same task, including clinical SOAP notes.",
+    stack: "Gemini API, BART, Hugging Face Transformers, PyTorch",
+    usedIn: "AgriNova • SOAP paper",
   },
   {
     id: "nlp",
     icon: "spellcheck",
     label: "NLP & BART",
-    meta: "Summarization • spaCy",
-    title: "NATURAL LANGUAGE PROCESSING (NLP)",
-    desc: "End-to-end tokenization, syntactic chunking, entity extraction, and dual-mode abstractive/extractive summarization pipelines designed for low-overhead inference engines.",
-    stack: "spaCy, NLTK, BART-Large-CNN, Hugging Face, KeyBERT",
-    metric: "ROUGE-1: 0.442 · Accuracy: 93.1%",
+    meta: "Summaries • Speech",
+    title: "NATURAL LANGUAGE PROCESSING",
+    desc: "Turning long text and meeting audio into something short and useful: summaries, tasks, owners and deadlines.",
+    stack: "BART-Large-CNN, Hugging Face Transformers, Whisper",
+    usedIn: "Summarizer • Meeting Tasks",
   },
   {
     id: "backend",
     icon: "dns",
     label: "Python Backend",
-    meta: "FastAPI • Async Queues",
-    title: "SYSTEM BACKENDS & APIS",
-    desc: "Asynchronous microservices engineered for real-time model invocation, rate-limited audio transcription queues, and streaming token responses with robust schema validation.",
-    stack: "Python, FastAPI, Flask, Pydantic",
-    metric: "P99 Latency: < 48ms · Concurrent Workers: 16",
+    meta: "FastAPI • PostgreSQL",
+    title: "BACKENDS AND APIS",
+    desc: "APIs with sign-in, input checks, rate limits and a proper database behind them.",
+    stack: "Python, FastAPI, SQLAlchemy, PostgreSQL, Redis",
+    usedIn: "UDR GO • SkyGuard AI",
   },
   {
     id: "cv",
     icon: "view_in_ar",
     label: "Computer Vision",
-    meta: "OCR • OpenCV Labels",
-    title: "COMPUTER VISION & OCR PIPELINES",
-    desc: "Preprocessing topologies, morphological filtering, bounding-box localization, and edge-extracted OCR inference for parcel and package shipping label verification.",
-    stack: "OpenCV, EasyOCR, Tesseract, PIL, PyTorch Vision",
-    metric: "Character Error Rate: < 1.2% · FPS: 32",
+    meta: "OpenCV • EasyOCR",
+    title: "COMPUTER VISION AND OCR",
+    desc: "Cleaning up label photos, reading the text and returning the waybill number with a confidence score.",
+    stack: "OpenCV, EasyOCR, Streamlit",
+    usedIn: "Parcel Label Reader",
   },
   {
     id: "agents",
     icon: "hub",
-    label: "Agentic Clinical",
+    label: "Clinical Agents",
     meta: "SOAP • Multi-Agent",
-    title: "AGENTIC CLINICAL REASONING",
-    desc: "Autonomous multi-agent orchestration for clinical SOAP triage, diagnostic verification, and self-correcting schema generators operating within deterministic execution loops.",
-    stack: "LangGraph, StateGraph, Python 3.12, Function Calling",
-    metric: "Task Completion: 96.8% · Redundant Cycles: 0.04%",
+    title: "AGENTIC CLINICAL WORKFLOWS",
+    desc: "Research on splitting a clinical task between several AI agents, with a person reviewing the result.",
+    stack: "LangGraph, Prompt Design, Python",
+    usedIn: "Book chapter",
   },
 ]
 
 export function StitchSystemMap() {
+  const motion = useMotionAllowed()
   const [active, setActive] = useState("rag")
   const node = mapNodes.find((item) => item.id === active) ?? mapNodes[0]
 
   return (
-    <section className="w-full bg-surface-container-lowest py-space-xl lg:py-margin" id="system-map">
+    <section className="relative w-full py-16 lg:py-24" data-section="" id="system-map">
       <div className="mx-auto flex max-w-[1280px] flex-col gap-space-xl px-gutter-mobile lg:px-gutter">
-        <div className="flex flex-col justify-between gap-space-md md:flex-row md:items-end">
-          <div className="flex flex-col gap-space-xs">
-            <div className="flex items-center gap-space-xs">
-              <span className="font-mono-meta text-mono-meta font-semibold text-primary">ARCHITECTURE CANVAS</span>
-              <span className="text-outline">-</span>
-              <span className="font-mono-meta text-mono-meta text-on-surface-variant uppercase">INTERACTIVE NODE MAP</span>
-            </div>
-            <h2 className="font-headline-lg text-headline-lg text-on-surface">The AI System Map</h2>
-          </div>
+        <SectionHeader id="system-map" line="Most systems I build are made of the same few parts." note="INTERACTIVE MAP" title="The AI System Map">
           <div className="flex items-center gap-space-xs font-mono-meta text-mono-meta text-on-surface-variant">
             <span className="material-symbols-outlined text-[16px] text-primary">touch_app</span>
-            <span>Click any subsystem node to inspect architectural telemetry</span>
+            <span>Select a block to see how I use it</span>
           </div>
-        </div>
-        <div className="grid grid-cols-1 items-start gap-space-md lg:grid-cols-12">
+        </SectionHeader>
+        <div className="grid grid-cols-1 gap-space-md lg:grid-cols-12" data-reveal="">
           <div className="relative flex flex-col gap-space-lg overflow-hidden rounded-lg bg-surface-container p-space-lg shadow-lg lg:col-span-8">
             <div className="flex flex-wrap items-center justify-between gap-2">
               <div className="flex items-center gap-space-xs font-mono-meta text-mono-meta text-outline">
                 <span className="h-2 w-2 rounded-full bg-primary" />
-                <span>TOPOLOGICAL BUS • V.2.4</span>
+                <span>SYSTEM PARTS</span>
               </div>
-              <span className="font-mono-meta text-mono-meta text-primary">REAL-TIME DATA FLOW: ACTIVE</span>
+              <span className="font-mono-meta text-mono-meta text-primary">6 AREAS</span>
             </div>
             <div className="z-10 grid grid-cols-2 gap-space-sm sm:grid-cols-3">
               {mapNodes.map((item, index) => {
@@ -414,66 +434,66 @@ export function StitchSystemMap() {
                   >
                     <div className="flex items-center justify-between">
                       <span className={`material-symbols-outlined text-[18px] ${on ? "" : "text-primary"}`}>{item.icon}</span>
-                      <span className={`font-mono-meta text-[10px] ${on ? "opacity-75" : "text-outline"}`}>NODE // 0{index + 1}</span>
+                      <span className={`font-mono-meta text-[10px] ${on ? "opacity-75" : "text-outline"}`}>0{index + 1}</span>
                     </div>
                     <span className="font-headline-sm text-headline-sm font-semibold">{item.label}</span>
-                    <span className={`font-mono-meta text-[11px] ${on ? "opacity-90" : "text-on-surface-variant"}`}>{item.meta}</span>
+                    <span className={`font-mono-meta text-[11px] leading-4 sm:leading-6 ${on ? "opacity-90" : "text-on-surface-variant"}`}>{item.meta}</span>
                   </button>
                 )
               })}
             </div>
-            <div className="flex w-full flex-col gap-2 rounded bg-surface-container-lowest p-space-sm">
-              <svg className="h-20 w-full text-primary sm:h-24" fill="none" preserveAspectRatio="none" viewBox="0 0 600 80">
+            <div className="flex w-full grow flex-col justify-between gap-2 rounded bg-surface-container-lowest p-space-sm">
+              <svg aria-hidden="true" className="h-14 w-full text-primary sm:h-24" fill="none" viewBox="0 0 600 80">
                 <path d="M 30 40 Q 150 10, 300 40 T 570 40" opacity="0.4" stroke="currentColor" strokeDasharray="4 4" strokeWidth="1.5" />
                 <path className="dash-animated" d="M 30 40 C 180 80, 420 0, 570 40" opacity="0.9" stroke="currentColor" strokeWidth="2.5" />
                 <circle cx="30" cy="40" fill="currentColor" r="5">
-                  <animate attributeName="r" dur="2s" repeatCount="indefinite" values="4;6;4" />
+                  {motion ? <animate attributeName="r" dur="2s" repeatCount="indefinite" values="4;6;4" /> : null}
                 </circle>
                 <circle cx="160" cy="28" fill="currentColor" r="4">
-                  <animate attributeName="opacity" dur="1.5s" repeatCount="indefinite" values="0.5;1;0.5" />
+                  {motion ? <animate attributeName="opacity" dur="1.5s" repeatCount="indefinite" values="0.5;1;0.5" /> : null}
                 </circle>
                 <circle cx="300" cy="40" fill="currentColor" r="5">
-                  <animate attributeName="r" dur="2.2s" repeatCount="indefinite" values="4;7;4" />
+                  {motion ? <animate attributeName="r" dur="2.2s" repeatCount="indefinite" values="4;7;4" /> : null}
                 </circle>
                 <circle cx="450" cy="22" fill="currentColor" r="4">
-                  <animate attributeName="opacity" dur="1.8s" repeatCount="indefinite" values="0.4;1;0.4" />
+                  {motion ? <animate attributeName="opacity" dur="1.8s" repeatCount="indefinite" values="0.4;1;0.4" /> : null}
                 </circle>
                 <circle cx="570" cy="40" fill="currentColor" r="5">
-                  <animate attributeName="r" dur="2s" repeatCount="indefinite" values="4;6;4" />
+                  {motion ? <animate attributeName="r" dur="2s" repeatCount="indefinite" values="4;6;4" /> : null}
                 </circle>
               </svg>
               <div className="flex items-start gap-space-xs font-mono-meta text-[10px] leading-relaxed text-outline">
                 <span className="mt-1 h-1.5 w-1.5 shrink-0 animate-pulse rounded-full bg-primary" />
-                <span>DATA STREAM: QUERY → RETRIEVAL MATRIX → CONTEXT WINDOW → FACTUAL RESYNTHESIS</span>
+                <span>QUESTION → SEARCH → CONTEXT → ANSWER</span>
               </div>
             </div>
           </div>
           <div className="flex flex-col gap-space-md rounded-lg bg-surface-container-high p-space-lg shadow-md lg:col-span-4">
             <div className="flex items-center justify-between pb-space-xs">
-              <span className="font-mono-meta text-mono-meta font-semibold text-primary">INSPECTOR PANEL</span>
-              <span className="font-mono-meta text-mono-meta text-outline">SYS.0x884</span>
+              <span className="font-mono-meta text-mono-meta font-semibold text-primary">DETAILS</span>
+              <span className="font-mono-meta text-mono-meta text-outline">0{mapNodes.indexOf(node) + 1} / 0{mapNodes.length}</span>
             </div>
             <div className="flex flex-col gap-space-xs">
-              <span className="font-mono-meta text-mono-meta text-outline uppercase">SELECTED SUBSYSTEM</span>
+              <span className="font-mono-meta text-mono-meta text-outline uppercase">AREA</span>
               <h4 className="font-headline-sm text-headline-sm text-on-surface">{node.title}</h4>
             </div>
             <div className="flex flex-col gap-space-xs">
-              <span className="font-mono-meta text-mono-meta text-outline uppercase">FUNCTIONAL DESCRIPTION</span>
+              <span className="font-mono-meta text-mono-meta text-outline uppercase">WHAT IT DOES</span>
               <p className="font-body-md text-body-md text-on-surface-variant">{node.desc}</p>
             </div>
             <div className="flex flex-col gap-space-xs">
-              <span className="font-mono-meta text-mono-meta text-outline uppercase">TECH ARTIFACTS</span>
+              <span className="font-mono-meta text-mono-meta text-outline uppercase">TOOLS</span>
               <p className="font-mono-meta text-mono-meta text-primary">{node.stack}</p>
             </div>
-            <div className="flex items-center justify-between rounded bg-surface-container-lowest p-space-sm">
-              <span className="font-mono-meta text-mono-meta text-outline">BENCHMARK</span>
-              <span className="font-mono-meta text-mono-meta font-semibold text-on-surface">{node.metric}</span>
+            <div className="mt-auto flex items-center justify-between gap-space-sm rounded bg-surface-container-lowest p-space-sm">
+              <span className="font-mono-meta text-mono-meta text-outline">USED IN</span>
+              <span className="font-mono-meta text-mono-meta text-right font-semibold text-on-surface">{node.usedIn}</span>
             </div>
             <a
               className="mt-space-xs inline-flex items-center justify-center gap-space-xs rounded bg-surface-container p-space-sm font-mono-meta text-mono-meta text-on-surface transition-colors hover:bg-surface-bright"
               href="#projects"
             >
-              <span>View Implemented Projects</span>
+              <span>View Projects</span>
               <span className="material-symbols-outlined text-[14px]">arrow_forward</span>
             </a>
           </div>
@@ -485,39 +505,38 @@ export function StitchSystemMap() {
 
 const skillFilters = [
   { id: "all", label: "All Tools" },
-  { id: "assist", label: "AI Tools" },
+  { id: "assist", label: "Dev Tools" },
   { id: "genai", label: "Generative AI" },
   { id: "aiml", label: "AI / ML" },
-  { id: "backend", label: "Backend & Infra" },
+  { id: "backend", label: "Full Stack" },
   { id: "cv", label: "Vision / OCR" },
 ]
 
 const toolLogos: Record<string, string[]> = {
   LangChain: ["langchain"],
-  "Gemini 1.5 API": ["googlegemini"],
+  "Gemini API": ["googlegemini"],
   "Hugging Face": ["huggingface"],
   "Scikit-learn": ["scikitlearn"],
   spaCy: ["spacy"],
   PyTorch: ["pytorch"],
-  "Python (Advanced)": ["python"],
+  Python: ["python"],
   FastAPI: ["fastapi"],
   Flask: ["flask"],
   Streamlit: ["streamlit"],
   Pandas: ["pandas"],
   NumPy: ["numpy"],
   OpenCV: ["opencv"],
-  "RHCSA (Red Hat Linux)": ["redhat"],
   "Git & GitHub": ["git", "github"],
   "Linux Shell Scripting": ["linux"],
+  "Claude Code": ["claude"],
+  Codex: ["chatgpt"],
   Cursor: ["cursor"],
-  Claude: ["claude"],
-  ChatGPT: ["chatgpt"],
 }
 
 const stackLogos = [
+  { name: "Claude Code", slug: "claude" },
+  { name: "Codex", slug: "chatgpt" },
   { name: "Cursor", slug: "cursor" },
-  { name: "Claude", slug: "claude" },
-  { name: "ChatGPT", slug: "chatgpt" },
   { name: "Python", slug: "python" },
   { name: "FastAPI", slug: "fastapi" },
   { name: "Flask", slug: "flask" },
@@ -534,17 +553,16 @@ const stackLogos = [
   { name: "Git", slug: "git" },
   { name: "GitHub", slug: "github" },
   { name: "Linux", slug: "linux" },
-  { name: "Red Hat", slug: "redhat" },
 ]
 
-const inkLogos = new Set(["cursor", "chatgpt", "github"])
+const inkLogos = new Set(["cursor", "chatgpt", "github", "pandas", "numpy"])
 
 export function StitchStackLine() {
   const row = [...stackLogos, ...stackLogos]
 
   return (
     <div className="flex w-full items-center gap-space-md overflow-hidden border-y border-outline/15 py-space-sm">
-      <span className="shrink-0 pl-gutter-mobile font-mono-meta text-mono-meta text-outline uppercase lg:pl-gutter">Stack</span>
+      <span className="shrink-0 pl-gutter-mobile font-mono-meta text-mono-meta text-outline uppercase lg:pl-[max(1.5rem,calc((100vw-1280px)/2+1.5rem))]">Stack</span>
       <div className="min-w-0 flex-1 overflow-hidden">
         <ul className="stack-run">
           {row.map((logo, index) => (
@@ -552,7 +570,9 @@ export function StitchStackLine() {
               <img
                 alt=""
                 className={`h-7 w-7 ${inkLogos.has(logo.slug) ? "stack-ink" : ""}`}
+                height={28}
                 src={`/icons/${logo.slug}.svg`}
+                width={28}
               />
             </li>
           ))}
@@ -579,51 +599,44 @@ const skillGroups = [
   {
     category: "assist",
     icon: "smart_toy",
-    title: "AI Tools I Work In",
-    count: "03 TOOLS",
-    items: ["Cursor", "Claude", "ChatGPT"],
+    title: "Developer Tools",
+    count: "07 TOOLS",
+    items: ["Claude Code", "Codex", "Cursor", "Git & GitHub", "Linux Shell Scripting", "Docker (Basic)", "REST APIs"],
   },
   {
     category: "genai",
     icon: "neurology",
     title: "Generative AI & RAG",
     count: "06 TECHS",
-    items: ["LangChain", "Retrieval Augmented Gen", "ChromaDB", "Gemini 1.5 API", "Prompt Engineering", "Vector Embeddings"],
+    items: ["LangChain", "LangGraph", "RAG", "ChromaDB", "Gemini API", "Prompt Engineering"],
   },
   {
     category: "aiml",
     icon: "psychology",
     title: "Machine Learning & NLP",
-    count: "06 TECHS",
-    items: ["BART Summarization", "Hugging Face", "Scikit-learn", "spaCy", "NLTK", "PyTorch"],
+    count: "07 TECHS",
+    items: ["PyTorch", "TensorFlow", "Scikit-learn", "Hugging Face", "BART", "spaCy", "NLTK"],
   },
   {
     category: "backend",
     icon: "terminal",
-    title: "Backend & Data APIs",
-    count: "06 TECHS",
-    items: ["Python (Advanced)", "FastAPI", "Flask", "Streamlit", "Pandas", "NumPy"],
+    title: "Backend & Data",
+    count: "07 TECHS",
+    items: ["Python", "FastAPI", "Flask", "PostgreSQL", "Streamlit", "Pandas", "NumPy"],
   },
   {
     category: "cv",
     icon: "visibility",
     title: "Vision & Processing",
     count: "04 TECHS",
-    items: ["OpenCV", "EasyOCR", "Image Segmentation", "Barcode / Label Parsing"],
+    items: ["OpenCV", "EasyOCR", "Image Preprocessing", "Label Reading"],
   },
   {
     category: "backend",
-    icon: "cloud",
-    title: "DevOps & OS Systems",
-    count: "04 TECHS",
-    items: ["RHCSA (Red Hat Linux)", "Git & GitHub", "Linux Shell Scripting", "RESTful Architecture"],
-  },
-  {
-    category: "all",
-    icon: "handshake",
-    title: "Engineering Disciplines",
-    count: "04 PRACTICES",
-    items: ["Model Benchmarking", "Latency Optimization", "Test-Driven ML", "Factual Verification"],
+    icon: "devices",
+    title: "Web & Mobile",
+    count: "05 TECHS",
+    items: ["React", "Next.js", "React Native", "TypeScript", "Tailwind CSS"],
   },
 ]
 
@@ -631,17 +644,9 @@ export function StitchSkills() {
   const [filter, setFilter] = useState("all")
 
   return (
-    <section className="w-full py-space-xl lg:py-margin" id="skills">
+    <section className="relative w-full bg-surface-container-lowest py-16 lg:py-24" data-section="" id="skills">
       <div className="mx-auto flex max-w-[1280px] flex-col gap-space-xl px-gutter-mobile lg:px-gutter">
-        <div className="flex flex-col justify-between gap-space-md lg:flex-row lg:items-end">
-          <div className="flex flex-col gap-space-xs">
-            <div className="flex items-center gap-space-xs">
-              <span className="font-mono-meta text-mono-meta font-semibold text-primary">05 // TECHNICAL MATRIX</span>
-              <span className="text-outline">-</span>
-              <span className="font-mono-meta text-mono-meta text-on-surface-variant uppercase">SYSTEM CAPABILITIES</span>
-            </div>
-            <h2 className="font-headline-lg text-headline-lg text-on-surface">The tools behind the work.</h2>
-          </div>
+        <SectionHeader id="skills" line="What I carry from one project to the next." note="TOOLS I USE" title="The tools behind the work.">
           <div className="flex flex-wrap items-center gap-space-xs font-mono-meta text-mono-meta">
             {skillFilters.map((item) => {
               const on = filter === item.id
@@ -659,21 +664,23 @@ export function StitchSkills() {
               )
             })}
           </div>
-        </div>
+        </SectionHeader>
         <div className="grid grid-cols-1 gap-space-md md:grid-cols-2 lg:grid-cols-3">
-          {skillGroups.map((group) => {
+          {skillGroups.map((group, index) => {
             const visible = filter === "all" || group.category === filter
             return (
               <div
                 key={group.title}
                 className={`flex flex-col gap-space-md rounded-lg bg-surface-container-low p-space-lg shadow-sm ${visible ? "" : "hidden"}`}
+                data-reveal=""
+                style={{ "--wait": `${(index % 3) * 90}ms` }}
               >
                 <div className="flex items-center justify-between pb-space-xs">
                   <div className="flex items-center gap-space-xs">
                     <span className="material-symbols-outlined text-[18px] text-primary">{group.icon}</span>
-                    <span className="font-headline-sm text-headline-sm text-on-surface">{group.title}</span>
+                    <span className="font-headline-sm text-headline-sm text-on-surface max-sm:text-[17px] lg:max-xl:text-[16px]">{group.title}</span>
                   </div>
-                  <span className="font-mono-meta text-mono-meta text-outline">{group.count}</span>
+                  <span className="shrink-0 font-mono-meta text-mono-meta text-outline">{group.count}</span>
                 </div>
                 <div className="flex flex-wrap gap-space-xs font-mono-meta text-[12px]">
                   {group.items.map((item) => (
@@ -708,35 +715,37 @@ export function StitchCopyEmail() {
   }
 
   return (
-    <>
-      <div className="flex flex-wrap items-center gap-space-md pt-space-xs">
+    <div className="relative w-full sm:w-fit">
+      <div className="grid gap-space-md pt-space-xs">
         <button
-          className="inline-flex items-center gap-space-sm rounded bg-primary px-space-lg py-space-sm font-mono-metric text-mono-metric font-medium text-on-primary shadow-md transition-all hover:bg-primary-fixed-dim"
+          className="inline-flex items-center justify-center gap-space-sm rounded bg-primary px-space-lg py-space-sm font-mono-metric text-mono-metric font-medium text-on-primary shadow-md transition-all hover:bg-primary-fixed-dim"
           onClick={copyEmail}
           type="button"
         >
           <span className="material-symbols-outlined text-[18px]">content_copy</span>
-          <span>Copy Email: nagdamohit19@gmail.com</span>
+          <span>
+            Copy Email<span className="max-sm:hidden">: nagdamohit19@gmail.com</span>
+          </span>
         </button>
         <a
-          className="inline-flex items-center gap-space-sm rounded bg-surface-container-high px-space-lg py-space-sm font-mono-metric text-mono-metric text-on-surface transition-colors hover:bg-surface-bright"
+          className="inline-flex items-center justify-center gap-space-sm rounded bg-surface-container-high px-space-lg py-space-sm font-mono-metric text-mono-metric text-on-surface transition-colors hover:bg-surface-bright"
           href="https://wa.me/919601258617"
           rel="noopener noreferrer"
           target="_blank"
         >
           <span className="material-symbols-outlined text-[18px] text-primary">chat</span>
-          <span>WhatsApp Direct (+91 96012 58617)</span>
+          <span>WhatsApp: +91 96012 58617</span>
         </a>
       </div>
       <div
-        className={`inline-flex w-fit items-center gap-space-xs rounded bg-surface-container-highest px-space-md py-1 font-mono-meta text-mono-meta text-primary transition-opacity duration-300 ${
+        className={`absolute top-full left-0 mt-space-sm inline-flex w-fit items-center gap-space-xs rounded bg-surface-container-highest px-space-md py-1 font-mono-meta text-mono-meta text-primary transition-opacity duration-300 ${
           copied ? "" : "pointer-events-none opacity-0"
         }`}
       >
         <span className="material-symbols-outlined text-[14px]">check</span>
-        <span>Copied to clipboard: nagdamohit19@gmail.com</span>
+        <span>Email address copied</span>
       </div>
-    </>
+    </div>
   )
 }
 
@@ -764,9 +773,9 @@ export function StitchContactForm() {
   }
 
   return (
-    <form onSubmit={onSubmit} className="rounded-xl bg-surface-container-low p-space-lg shadow-md" autoComplete="on">
-      <div className="flex items-center gap-space-xs">
-        <span className="font-mono-meta text-mono-meta font-semibold text-primary">08 // DIRECT BRIEF</span>
+    <form onSubmit={onSubmit} className="rounded-xl bg-surface-container-low p-space-lg shadow-md" autoComplete="on" data-reveal="">
+      <div className="flex items-center gap-space-sm">
+        <span className="font-mono-meta text-mono-meta font-semibold text-primary">GET IN TOUCH</span>
         <span className="text-outline">-</span>
         <span className="font-mono-meta text-mono-meta text-on-surface-variant uppercase">Send a message</span>
       </div>

@@ -2,39 +2,43 @@
 
 :root,
 html.dark {
-  --background: #111317;
-  --surface: #111317;
-  --surface-dim: #111317;
-  --surface-bright: #37393d;
-  --surface-container-lowest: #0c0e11;
-  --surface-container-low: #1a1c1f;
-  --surface-container: #1e2023;
-  --surface-container-high: #282a2d;
-  --surface-container-highest: #333538;
-  --on-surface: #e2e2e6;
-  --on-surface-variant: #c2c6d6;
-  --outline: #8c909f;
-  --outline-variant: #424754;
-  --primary: #adc6ff;
-  --on-primary: #002e6a;
-  --primary-container: #4d8eff;
-  --on-primary-container: #00285d;
-  --primary-fixed-dim: #adc6ff;
-  --secondary: #c0c1ff;
-  --tertiary: #ffb786;
-  --error: #ffb4ab;
+  --background: #18202b;
+  --surface: #18202b;
+  --surface-dim: #18202b;
+  --surface-bright: #3e4c5e;
+  --surface-container-lowest: #131922;
+  --surface-container-low: #1d2632;
+  --surface-container: #212b39;
+  --surface-container-high: #293445;
+  --surface-container-highest: #344153;
+  --on-surface: #dfe6ef;
+  --on-surface-variant: #b4c0cf;
+  --outline: #94a2b5;
+  --outline-variant: #3b485a;
+  --primary: #93bdf2;
+  --on-primary: #0b2444;
+  --primary-container: #2c5a94;
+  --on-primary-container: #eef5ff;
+  --primary-fixed-dim: #93bdf2;
+  --secondary: #b3bdf5;
+  --tertiary: #eebd8d;
+  --on-tertiary: #3a2208;
+  --error: #f5b0a8;
+  --orb-a: color-mix(in srgb, #6ea3e8 15%, transparent);
+  --orb-b: color-mix(in srgb, #5bb3b0 11%, transparent);
+  --grid-dots: 0.32;
   --ink: var(--background);
   --panel: var(--surface-container);
   --ivory: var(--on-surface);
   --mist: var(--on-surface-variant);
   --blue: var(--primary);
   --violet: var(--secondary);
-  --line: #424754;
-  --line-strong: #8c909f;
+  --line: #3b485a;
+  --line-strong: #94a2b5;
   --surface-2: var(--surface-container-high);
   --lift: #ffffff;
-  --selection-bg: #4d8eff;
-  --selection-fg: #00285d;
+  --selection-bg: #2c5a94;
+  --selection-fg: #eef5ff;
 }
 
 html.light {
@@ -58,7 +62,11 @@ html.light {
   --primary-fixed-dim: #1e40af;
   --secondary: #4f46e5;
   --tertiary: #c2410c;
+  --on-tertiary: #ffffff;
   --error: #b91c1c;
+  --orb-a: color-mix(in srgb, var(--primary) 28%, transparent);
+  --orb-b: color-mix(in srgb, var(--tertiary) 22%, transparent);
+  --grid-dots: 0.55;
   --ink: var(--background);
   --panel: var(--surface-container);
   --ivory: var(--on-surface);
@@ -153,6 +161,7 @@ html.light {
   --color-primary-fixed-dim: var(--primary-fixed-dim);
   --color-secondary: var(--secondary);
   --color-tertiary: var(--tertiary);
+  --color-on-tertiary: var(--on-tertiary);
   --color-error: var(--error);
   --color-ink: var(--ink);
   --color-panel: var(--panel);
@@ -209,7 +218,7 @@ html.light {
     inset: -20%;
     background-image: radial-gradient(circle, color-mix(in srgb, var(--primary) 42%, transparent) 1px, transparent 1.4px);
     background-size: 28px 28px;
-    opacity: 0.55;
+    opacity: var(--grid-dots);
     animation: gridPan 22s linear infinite;
   }
 
@@ -225,7 +234,7 @@ html.light {
     left: -8%;
     width: 42vw;
     height: 42vw;
-    background: color-mix(in srgb, var(--primary) 28%, transparent);
+    background: var(--orb-a);
     animation: orbDrift 16s ease-in-out infinite;
   }
 
@@ -234,7 +243,7 @@ html.light {
     bottom: 6%;
     width: 36vw;
     height: 36vw;
-    background: color-mix(in srgb, var(--tertiary) 22%, transparent);
+    background: var(--orb-b);
     animation: orbDrift 20s ease-in-out infinite reverse;
   }
 
@@ -244,7 +253,7 @@ html.light {
     width: 140%;
     height: 1px;
     background: linear-gradient(90deg, transparent, color-mix(in srgb, var(--primary) 70%, transparent), transparent);
-    opacity: 0.45;
+    opacity: 0.16;
     animation: beamTravel 11s ease-in-out infinite;
   }
 
@@ -280,7 +289,13 @@ html.light {
   }
 
   section[id] {
-    scroll-margin-top: 5.75rem;
+    scroll-margin-top: 1.5rem;
+  }
+
+  @media (min-width: 1024px) {
+    section[id] {
+      scroll-margin-top: 0;
+    }
   }
 }
 
@@ -302,7 +317,7 @@ html.light {
 }
 
 html.dark .stack-ink {
-  filter: invert(1);
+  filter: brightness(0) invert(1);
 }
 
 .theme-only-dark {
@@ -343,10 +358,10 @@ html.light .theme-only-light {
     opacity: 0;
   }
   18% {
-    opacity: 0.55;
+    opacity: 0.2;
   }
   82% {
-    opacity: 0.35;
+    opacity: 0.14;
   }
   100% {
     transform: translateY(70vh);
@@ -553,6 +568,12 @@ html.light .theme-only-light {
   }
 }
 
+/* Google's icon stylesheet sets 24px outside any layer, which beats the size classes. */
+.material-symbols-outlined.text-\[14px\] { font-size: 14px; }
+.material-symbols-outlined.text-\[16px\] { font-size: 16px; }
+.material-symbols-outlined.text-\[18px\] { font-size: 18px; }
+.material-symbols-outlined.text-\[20px\] { font-size: 20px; }
+
 .scanline-effect {
   animation: scanbeam 4s ease-in-out infinite;
 }
@@ -578,3 +599,880 @@ html.light .theme-only-light {
   animation: pulseWave 1.2s ease-in-out infinite;
 }
 
+/* ---------- The page as one line through every section ---------- */
+
+.story {
+  --gut: 1rem;
+  --edge: var(--gut); /* where the text starts */
+  --rail: 0.5rem; /* the line in the left margin */
+  position: relative;
+}
+
+@media (min-width: 1024px) {
+  .story {
+    --gut: 1.5rem;
+    --edge: max(var(--gut), calc((100vw - 1280px) / 2 + var(--gut)));
+    --rail: max(0.75rem, calc(var(--edge) - 2.5rem));
+  }
+}
+
+/* First screen: name, picture, text. On wide screens the picture stands beside both. */
+.hero {
+  display: grid;
+  gap: 1.75rem;
+}
+
+.hero-title {
+  font-size: clamp(2.875rem, 1.3rem + 6.4vw, 6rem);
+  line-height: 1;
+  letter-spacing: -0.045em;
+}
+
+.hero-card {
+  max-width: 28rem;
+}
+
+@media (min-width: 1024px) {
+  .hero {
+    grid-template: "name face" 1fr "text face" 1fr / minmax(0, 7fr) minmax(0, 5fr);
+    gap: 1.5rem 3rem;
+  }
+
+  .hero-name {
+    grid-area: name;
+    align-self: end;
+  }
+
+  .hero-face {
+    grid-area: face;
+    align-self: center;
+  }
+
+  .hero-text {
+    grid-area: text;
+  }
+
+  /* Keeps the start of the request line on the first screen of a normal laptop. */
+  .hero-card {
+    max-width: min(28rem, calc(100svh - 21.5rem));
+  }
+}
+
+/* The side line. Its dot sticks 45% down the screen; the filled part hangs above it and is clipped at the line. */
+.rail {
+  position: absolute;
+  top: calc(44px - 1rem);
+  left: calc(var(--rail) - 1rem);
+  width: 2rem;
+  height: calc(100% - 44px);
+  pointer-events: none;
+}
+
+.rail-start {
+  position: absolute;
+  top: 1rem;
+  left: 50%;
+  width: 1px;
+  height: 1px;
+}
+
+.rail-track {
+  position: absolute;
+  inset-block: 1rem;
+  left: calc(50% - 1px);
+  z-index: 5;
+  width: 2px;
+  overflow: clip;
+  background: var(--outline-variant);
+}
+
+.rail-fill {
+  position: sticky;
+  top: calc(45vh + 1rem);
+  height: 0;
+}
+
+.rail-fill::before {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 2px;
+  height: 60000px;
+  background: linear-gradient(to top, var(--primary), color-mix(in srgb, var(--primary) 55%, var(--outline-variant)) 22rem);
+}
+
+.rail-dot {
+  position: sticky;
+  top: 45vh;
+  z-index: 7;
+  display: grid;
+  height: 2rem;
+  place-items: center;
+}
+
+.rail-dot > span {
+  width: 12px;
+  height: 12px;
+  border-radius: 9999px;
+  background: var(--primary);
+  box-shadow: 0 0 0 3px var(--background), 0 0 0 5px color-mix(in srgb, var(--primary) 45%, transparent), 0 0 18px 4px color-mix(in srgb, var(--primary) 45%, transparent);
+  opacity: 0;
+  scale: 0.4;
+  transition: opacity 0.3s, scale 0.3s;
+}
+
+.story[data-moving] .rail-dot > span {
+  opacity: 1;
+  scale: 1;
+}
+
+/* No room for the big dot beside the text */
+@media (max-width: 1319px) {
+  .rail-dot > span {
+    width: 8px;
+    height: 8px;
+    box-shadow: 0 0 0 2px var(--background), 0 0 10px 3px color-mix(in srgb, var(--primary) 45%, transparent);
+  }
+}
+
+/* A section: marker on the line, arm to the heading, and the number that lights up when the reader arrives. */
+.section-marker,
+.section-arm {
+  position: absolute;
+  left: var(--rail);
+  transition: background-color 0.35s, border-color 0.35s;
+}
+
+.section-marker {
+  z-index: 6;
+  width: 9px;
+  height: 9px;
+  margin: 10.5px 0 0 -4.5px;
+  border: 2px solid var(--outline);
+  border-radius: 9999px;
+  background: var(--background);
+}
+
+.section-arm {
+  z-index: 4;
+  width: calc(var(--edge) - var(--rail));
+  height: 2px;
+  margin-top: 14px;
+  background: var(--outline-variant);
+}
+
+@media (min-width: 1024px) {
+  .section-marker {
+    width: 12px;
+    height: 12px;
+    margin: 9px 0 0 -6px;
+  }
+}
+
+[data-reached] .section-marker {
+  border-color: var(--primary);
+  background: var(--primary);
+}
+
+[data-reached] .section-arm {
+  background: var(--primary);
+}
+
+.section-chip {
+  display: inline-flex;
+  overflow: hidden;
+  border-radius: 0.375rem;
+  font-family: var(--font-mono-meta);
+  font-size: 12px;
+  font-weight: 500;
+  line-height: 18px;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.section-chip > span {
+  padding: 6px 10px;
+}
+
+.section-chip-no {
+  background: var(--surface-container-highest);
+  color: var(--on-surface-variant);
+  transition: background-color 0.35s, color 0.35s;
+}
+
+.section-chip-name {
+  background: var(--surface-container-high);
+  color: var(--on-surface);
+}
+
+[data-reached] .section-chip-no {
+  background: var(--primary);
+  color: var(--on-primary);
+}
+
+/* One request through a project. The line is 44px down, where the side line starts. */
+.req {
+  position: relative;
+  padding-bottom: 0.5rem;
+}
+
+.req-stage {
+  position: relative;
+}
+
+.req-line,
+.req-lit,
+.req-tail {
+  position: absolute;
+  top: 43px;
+  height: 2px;
+}
+
+.req-line {
+  left: 0;
+  width: calc(var(--edge) + (100% - 2 * var(--edge)) * 0.75 + 24px);
+  background: var(--outline-variant);
+}
+
+.req-lit {
+  background: color-mix(in srgb, var(--primary) 70%, var(--outline-variant));
+}
+
+.req-tail {
+  top: 42px;
+  height: 4px;
+  border-radius: 9999px;
+  background: linear-gradient(to left, var(--primary), transparent);
+}
+
+.req-tail-back {
+  background: linear-gradient(to right, var(--tertiary), transparent);
+}
+
+.req-tail-answer {
+  background: linear-gradient(to left, var(--tertiary), transparent);
+}
+
+.req-packet {
+  position: absolute;
+  top: 37px;
+  left: -7px;
+  width: 14px;
+  height: 14px;
+  border-radius: 9999px;
+  background: color-mix(in srgb, var(--primary) 60%, #fff);
+  box-shadow: 0 0 0 3px color-mix(in srgb, var(--primary) 40%, transparent), 0 0 22px 6px color-mix(in srgb, var(--primary) 55%, transparent);
+}
+
+.req-packet-back {
+  background: color-mix(in srgb, var(--tertiary) 70%, #fff);
+  box-shadow: 0 0 0 3px color-mix(in srgb, var(--tertiary) 40%, transparent), 0 0 22px 6px color-mix(in srgb, var(--tertiary) 50%, transparent);
+}
+
+.req-body {
+  position: relative;
+  width: 100%;
+  max-width: 1280px;
+  margin-inline: auto;
+  padding: 22px var(--gut) 0;
+}
+
+.req-steps {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.req-step {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.req-tile {
+  position: relative;
+  display: grid;
+  width: 44px;
+  height: 44px;
+  place-items: center;
+  border-radius: 0.75rem;
+  background: var(--surface-container-high);
+  box-shadow: inset 0 0 0 1.5px var(--outline-variant), 0 0 0 4px var(--background);
+  color: var(--outline);
+}
+
+.req-tile .material-symbols-outlined {
+  font-size: 22px;
+}
+
+.req-tile-on {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  border-radius: inherit;
+  background: color-mix(in srgb, var(--primary) 16%, var(--surface-container-high));
+  box-shadow: inset 0 0 0 1.5px var(--primary), 0 6px 24px color-mix(in srgb, var(--primary) 28%, transparent);
+  color: var(--primary);
+}
+
+.req-tile-done {
+  background: var(--tertiary);
+  box-shadow: 0 6px 24px color-mix(in srgb, var(--tertiary) 35%, transparent);
+  color: var(--on-tertiary);
+}
+
+.req-ring {
+  position: absolute;
+  inset: 0;
+  border: 2px solid var(--primary);
+  border-radius: inherit;
+}
+
+.req-title {
+  margin-top: 12px;
+  color: var(--on-surface);
+  font-family: var(--font-headline-sm);
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 20px;
+}
+
+.req-tech,
+.req-text,
+.req-reply {
+  display: none;
+}
+
+.req-tech {
+  color: var(--outline);
+  font-family: var(--font-mono-meta);
+  font-size: 11px;
+  line-height: 16px;
+}
+
+.req-text {
+  color: var(--on-surface-variant);
+  font-size: 14px;
+  line-height: 20px;
+}
+
+.req-now {
+  display: flex;
+  min-height: 72px;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 6px;
+  margin-top: 12px;
+  color: var(--on-surface);
+  font-size: 15px;
+  line-height: 22px;
+}
+
+.req-code {
+  display: inline-block;
+  border-radius: 0.25rem;
+  background: color-mix(in srgb, var(--primary) 16%, transparent);
+  padding: 2px 8px;
+  color: var(--primary);
+  font-family: var(--font-mono-meta);
+  font-size: 11px;
+  font-weight: 600;
+  line-height: 18px;
+  white-space: nowrap;
+}
+
+.req-code-done {
+  background: var(--tertiary);
+  color: var(--on-tertiary);
+}
+
+.req-card {
+  display: none;
+}
+
+.req-head {
+  max-width: 1280px;
+  margin-inline: auto;
+  padding: 0.5rem var(--gut) 0.75rem;
+}
+
+.req-ask {
+  color: var(--on-surface);
+  font-family: var(--font-headline-lg);
+  font-size: clamp(24px, 7.1vw, 28px);
+  font-weight: 500;
+  letter-spacing: -0.02em;
+  line-height: 36px;
+}
+
+.req-hint {
+  display: flex;
+  gap: 0.5rem;
+  margin-top: 0.375rem;
+  color: var(--on-surface-variant);
+  font-size: 16px;
+  line-height: 24px;
+}
+
+.req-hint .material-symbols-outlined {
+  flex: none;
+  color: var(--primary);
+  font-size: 20px;
+  line-height: 24px;
+}
+
+.req-tabs {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.5rem;
+  margin-top: 1.125rem;
+}
+
+.req-tab {
+  position: relative;
+  display: flex;
+  min-height: 60px;
+  align-items: center;
+  gap: 0.625rem;
+  overflow: hidden;
+  border-radius: 0.75rem;
+  background: var(--surface-container);
+  box-shadow: inset 0 0 0 1.5px var(--outline-variant), 0 6px 18px -10px color-mix(in srgb, var(--primary) 45%, transparent);
+  padding: 0.625rem 0.75rem;
+  color: var(--on-surface);
+  cursor: pointer;
+  text-align: left;
+  transition: background-color 0.25s, box-shadow 0.25s, color 0.25s, translate 0.25s;
+}
+
+.req-tab-icon {
+  display: grid;
+  width: 34px;
+  height: 34px;
+  flex: none;
+  place-items: center;
+  border-radius: 0.5rem;
+  background: color-mix(in srgb, var(--primary) 14%, transparent);
+  color: var(--primary);
+  font-size: 20px;
+  transition: background-color 0.25s, color 0.25s;
+}
+
+.req-tab-name,
+.req-tab-kind {
+  display: block;
+}
+
+.req-tab-name {
+  font-family: var(--font-headline-sm);
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 20px;
+  white-space: nowrap;
+}
+
+.req-tab-kind {
+  color: var(--on-surface-variant);
+  font-size: 12px;
+  line-height: 16px;
+  transition: color 0.25s;
+}
+
+@media (max-width: 359px) {
+  .req-tab {
+    gap: 0.5rem;
+    padding-inline: 0.625rem;
+  }
+
+  .req-tab-name {
+    font-size: 14px;
+  }
+}
+
+.req-tab:hover {
+  box-shadow: inset 0 0 0 1.5px var(--primary), 0 10px 24px -10px color-mix(in srgb, var(--primary) 60%, transparent);
+  translate: 0 -2px;
+}
+
+.req-tab[aria-pressed="true"] {
+  background: var(--primary-container);
+  box-shadow: 0 12px 28px -10px color-mix(in srgb, var(--primary) 75%, transparent);
+  color: var(--on-primary-container);
+}
+
+.req-tab[aria-pressed="true"] .req-tab-icon {
+  background: color-mix(in srgb, var(--on-primary-container) 18%, transparent);
+  color: inherit;
+}
+
+.req-tab[aria-pressed="true"] .req-tab-kind {
+  color: color-mix(in srgb, var(--on-primary-container) 86%, transparent);
+}
+
+/* Fills up while the request of the picked project is on its way. */
+.req-tab-time {
+  position: absolute;
+  inset: auto 0 0;
+  display: none;
+  height: 4px;
+  background: color-mix(in srgb, var(--on-primary-container) 26%, transparent);
+}
+
+.req-tab-time::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: var(--on-primary-container);
+  scale: var(--part, 0) 1;
+  transform-origin: left;
+}
+
+.req-tabs[data-running] .req-tab[aria-pressed="true"] .req-tab-time {
+  display: block;
+}
+
+@media (min-width: 640px) {
+  .req-body {
+    padding-top: 20px;
+  }
+
+  .req-tile {
+    width: 48px;
+    height: 48px;
+  }
+
+  .req-tile .material-symbols-outlined {
+    font-size: 24px;
+  }
+
+  .req-title {
+    font-size: 16px;
+    line-height: 22px;
+  }
+
+  .req-tech,
+  .req-text {
+    display: block;
+  }
+
+  .req-text {
+    min-height: 60px;
+    max-width: 15.5rem;
+    margin-top: 6px;
+    padding-right: 1rem;
+  }
+
+  .req-now {
+    display: none;
+  }
+
+  .req-reply {
+    display: flex;
+    min-height: 24px;
+    align-items: center;
+    gap: 0.75rem;
+    margin-top: 12px;
+    color: var(--on-surface);
+    font-size: 15px;
+    line-height: 22px;
+  }
+
+  .req-reply .req-code {
+    width: 58px;
+    text-align: center;
+  }
+
+  .req-ask {
+    font-size: 32px;
+    line-height: 40px;
+  }
+}
+
+/* On wide screens the line ends in a card with the answer. FlowScene.tsx uses the same card widths. */
+@media (min-width: 1024px) {
+  .req-stage {
+    --card: 250px;
+  }
+
+  .req-line {
+    width: calc(100% - var(--edge) - var(--card));
+  }
+
+  .req-body {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) var(--card);
+  }
+
+  .req-reply,
+  .req-tile-done {
+    display: none;
+  }
+
+  .req-card {
+    position: relative;
+    display: flex;
+    min-height: 108px;
+    flex-direction: column;
+    align-self: start;
+    gap: 0.625rem;
+    border-radius: 0.75rem;
+    background: var(--surface-container-high);
+    box-shadow: inset 0 0 0 1.5px var(--outline-variant);
+    padding: 0.875rem 1rem;
+  }
+
+  .req-card-on {
+    position: absolute;
+    inset: 0;
+    border-radius: inherit;
+    background: color-mix(in srgb, var(--tertiary) 9%, transparent);
+    box-shadow: inset 0 0 0 1.5px var(--tertiary), 0 10px 34px -10px color-mix(in srgb, var(--tertiary) 45%, transparent);
+  }
+
+  .req-card-head {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    color: var(--outline);
+    font-family: var(--font-mono-meta);
+    font-size: 11px;
+    line-height: 16px;
+  }
+
+  .req-card-text {
+    position: relative;
+    text-wrap: balance;
+    color: var(--on-surface);
+    font-size: 15px;
+    line-height: 22px;
+  }
+
+  .req-head {
+    padding-bottom: 1rem;
+  }
+
+  .req-tabs {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 1rem;
+  }
+
+  .req-tab {
+    min-height: 72px;
+    gap: 0.875rem;
+    padding: 0.875rem 1rem;
+  }
+
+  .req-tab-icon {
+    width: 42px;
+    height: 42px;
+    font-size: 24px;
+  }
+
+  .req-tab-name {
+    font-size: 17px;
+    line-height: 24px;
+  }
+
+  .req-tab-kind {
+    font-size: 13px;
+    line-height: 18px;
+  }
+}
+
+@media (min-width: 1280px) {
+  .req-stage {
+    --card: 310px;
+  }
+
+  .req-text {
+    min-height: 40px;
+  }
+}
+
+/* The bus map */
+.map-grid { stroke: color-mix(in srgb, var(--outline-variant) 34%, transparent); }
+.map-line { stroke: color-mix(in srgb, var(--primary) 48%, var(--surface-container-lowest)); stroke-width: 2.5; }
+.map-ahead { stroke: var(--tertiary); stroke-width: 4; }
+.map-halo { stroke: var(--tertiary); stroke-width: 14; }
+.map-ridden { stroke: var(--tertiary); stroke-width: 4.5; }
+.map-stop-ring { stroke: var(--surface-container-lowest); stroke-width: 8; }
+.map-stop { stroke: color-mix(in srgb, var(--primary) 80%, var(--on-surface)); stroke-width: 4.5; }
+.map-stop-passed { stroke: var(--on-surface); stroke-width: 5; }
+.map-traffic { stroke: var(--on-surface); stroke-width: 7; }
+
+.map-places text {
+  fill: var(--on-surface-variant);
+  font-family: var(--font-label-ui);
+  font-size: 12px;
+  font-weight: 500;
+  paint-order: stroke;
+  stroke: var(--surface-container-lowest);
+  stroke-linejoin: round;
+  stroke-width: 4px;
+}
+
+.map-bus,
+.map-tag {
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+
+.map-bus > span {
+  position: absolute;
+  display: grid;
+  width: 26px;
+  height: 26px;
+  margin: -13px;
+  place-items: center;
+  border-radius: 9999px;
+  background: var(--tertiary);
+  color: var(--on-tertiary);
+}
+
+.map-bus > span:last-child {
+  box-shadow: 0 0 0 3px var(--surface-container-lowest);
+}
+
+.map-tag > span {
+  position: absolute;
+  bottom: 0;
+  padding: 3px 10px;
+  border-radius: 0.375rem;
+  background: var(--on-surface);
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.35);
+  color: var(--background);
+  font-family: var(--font-label-ui);
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 20px;
+  translate: -50% 0;
+  white-space: nowrap;
+}
+
+.phone {
+  width: 100%;
+  height: auto;
+  border: 5px solid #0b0d11;
+  border-radius: 1.5rem;
+  box-shadow: 0 0 0 1px var(--outline-variant), 0 22px 40px -18px rgba(0, 0, 0, 0.65);
+}
+
+@media (min-width: 640px) {
+  .phone {
+    border-width: 7px;
+    border-radius: 2.1rem;
+  }
+}
+
+/* A request moving through its steps, drawn as four stops */
+@keyframes flow {
+  0%, 12% { translate: 0; opacity: 1; }
+  24%, 36% { translate: 25%; }
+  48%, 60% { translate: 50%; }
+  72%, 90% { translate: 75%; opacity: 1; }
+  94% { translate: 75%; opacity: 0; }
+  95% { translate: 0; opacity: 0; }
+}
+
+.flow {
+  position: relative;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  overflow: clip;
+  color: var(--on-surface);
+}
+
+.flow li {
+  position: relative;
+  padding-top: 20px;
+  padding-right: 4px;
+  font-size: clamp(9.5px, 2.7vw, 12px);
+  line-height: 16px;
+}
+
+.flow li::before {
+  content: "";
+  position: absolute;
+  top: 4px;
+  left: 0;
+  z-index: 1;
+  width: 10px;
+  height: 10px;
+  border: 2px solid var(--outline);
+  border-radius: 9999px;
+  background: var(--surface-container-lowest);
+}
+
+.flow li:not(:last-child)::after {
+  content: "";
+  position: absolute;
+  top: 8px;
+  left: 10px;
+  right: 0;
+  height: 2px;
+  background: var(--outline-variant);
+}
+
+.flow::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: 2;
+  width: 100%;
+  height: 18px;
+  background: radial-gradient(circle at 5px 9px, var(--tertiary) 5px, transparent 5.6px);
+  animation: flow 7s cubic-bezier(0.5, 0, 0.3, 1) var(--wait, 0s) infinite;
+}
+
+/* The frame that moves over the SkyGuard picture */
+.tour-ring {
+  position: absolute;
+  border-radius: 8px;
+  outline: 2.5px solid #c2410c;
+  box-shadow: 0 0 0 100vmax rgba(8, 14, 26, 0.34);
+}
+
+/* Gentle arrival on scroll. The "motion" class is only set when the visitor allows motion. */
+@keyframes arrive {
+  from {
+    opacity: 0;
+    translate: var(--from-x, 0) var(--from-y, 28px);
+  }
+}
+
+[data-reveal="side"] {
+  --from-x: -28px;
+  --from-y: 0;
+}
+
+[data-reveal="right"] {
+  --from-x: 36px;
+  --from-y: 0;
+}
+
+@media screen {
+  html.motion [data-reveal]:not([data-seen]) {
+    opacity: 0;
+  }
+
+  html.motion [data-reveal][data-seen] {
+    animation: arrive 0.75s cubic-bezier(0.16, 1, 0.3, 1) var(--wait, 0ms) backwards;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  ::before,
+  ::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}
