@@ -35,7 +35,7 @@ export const experience: ExperienceItem[] = [
       "Applied LLM research for clinical healthcare systems, centered on SOAP note generation and diagnostic reasoning.",
     points: [
       "Studied SOAP-style clinical documentation and the accuracy of diagnostic reasoning.",
-      "Authored the paper “Comparative Evaluation of LLM Models for Clinically Realistic SOAP Documentation”.",
+      "Co-authored the paper “Comparative Evaluation of LLM Models for Clinically Realistic SOAP Documentation”.",
       "Authored the book chapter “Agentic AI-Based Clinical Automation Framework for Healthcare Systems”.",
       "Gained practice in research methodology, academic writing, and deployment considerations for safety-critical healthcare settings.",
     ],

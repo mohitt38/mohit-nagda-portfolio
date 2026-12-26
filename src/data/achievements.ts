@@ -11,7 +11,7 @@ export const credentials: Credential[] = [
     id: "paper",
     kind: "Research paper",
     title: "Comparative Evaluation of LLM Models for Clinically Realistic SOAP Documentation",
-    detail: "Authored during the AI research internship.",
+    detail: "Co-authored during the AI research internship.",
     status: "Camera-ready submission",
   },
   {

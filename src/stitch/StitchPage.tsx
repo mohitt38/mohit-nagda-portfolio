@@ -289,7 +289,7 @@ export function StitchPage() {
 </li>
 <li className="flex items-start gap-space-sm">
 <span aria-hidden="true" className="material-symbols-outlined text-primary text-[18px] mt-[3px] shrink-0" data-icon="check_circle" />
-<span className="">Wrote the paper “Comparative Evaluation of LLM Models for Clinically Realistic SOAP Documentation”, now in camera-ready submission.</span>
+<span className="">Co-authored the paper “Comparative Evaluation of LLM Models for Clinically Realistic SOAP Documentation”, now in camera-ready submission.</span>
 </li>
 <li className="flex items-start gap-space-sm">
 <span aria-hidden="true" className="material-symbols-outlined text-primary text-[18px] mt-[3px] shrink-0" data-icon="check_circle" />
@@ -783,7 +783,7 @@ export function StitchPage() {
 <div className="p-space-lg rounded-xl bg-surface-container flex flex-col lg:flex-row gap-space-lg justify-between shadow-md" data-reveal="">
 <div className="lg:w-2/3 flex flex-col gap-space-sm">
 <div className="flex flex-wrap items-center gap-space-xs">
-<span className="px-2 py-0.5 rounded bg-primary text-on-primary font-mono-meta text-[11px] font-semibold">AUTHOR</span>
+<span className="px-2 py-0.5 rounded bg-primary text-on-primary font-mono-meta text-[11px] font-semibold">CO-AUTHOR</span>
 <span className="font-mono-meta text-mono-meta text-outline">STATUS: CAMERA-READY SUBMISSION</span>
 <span className="hidden text-outline sm:inline">•</span>
 <span className="font-mono-meta text-mono-meta text-primary">CLINICAL NLP</span>
@@ -807,7 +807,7 @@ export function StitchPage() {
 <div className="space-y-1 font-mono-meta text-[12px]">
 <div className="flex justify-between gap-space-sm">
 <span className="text-on-surface-variant">Role:</span>
-<span className="text-on-surface font-semibold text-right">Author</span>
+<span className="text-on-surface font-semibold text-right">Co-author</span>
 </div>
 <div className="flex justify-between gap-space-sm">
 <span className="text-on-surface-variant">Status:</span>

@@ -14,7 +14,7 @@ export const research: ResearchItem[] = [
     kind: "Research paper",
     title: "Comparative Evaluation of LLM Models for Clinically Realistic SOAP Documentation",
     area: "Healthcare AI · Clinical NLP · LLMs",
-    role: "Author",
+    role: "Co-author",
     status: "Camera-ready submission",
     summary:
       "A comparative study of language models for clinically realistic SOAP documentation, written during applied research on clinical healthcare systems. The manuscript is in the camera-ready submission phase.",
