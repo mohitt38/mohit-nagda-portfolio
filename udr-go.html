@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en" class="light">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" href="/favicon.ico?v=2" sizes="48x48" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg?v=2" sizes="any" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=2" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f7f8fa" />
+    <meta name="color-scheme" content="light" />
+    <script>
+      (function () {
+        try {
+          // Light for everyone, unless the visitor picked dark with the switch
+          var theme = localStorage.getItem("theme-choice") === "dark" ? "dark" : "light"
+          var root = document.documentElement
+          root.classList.toggle("light", theme === "light")
+          root.classList.toggle("dark", theme === "dark")
+          root.style.colorScheme = theme
+          var meta = document.querySelector('meta[name="theme-color"]')
+          if (meta) meta.setAttribute("content", theme === "light" ? "#f7f8fa" : "#18202b")
+          var scheme = document.querySelector('meta[name="color-scheme"]')
+          if (scheme) scheme.setAttribute("content", theme)
+        } catch (e) {}
+      })()
+    </script>
+    <title>UDR GO: Udaipur City Bus App | Mohit Nagda</title>
+    <meta name="description" content="UDR GO puts Udaipur's 21 city bus routes in one Android app, in English and Hindi, with search and trip planning that work offline." />
+    <meta name="author" content="Mohit Nagda" />
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+    <link rel="canonical" href="https://mohit-nagda.vercel.app/udr-go" />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="Mohit Nagda" />
+    <meta property="og:url" content="https://mohit-nagda.vercel.app/udr-go" />
+    <meta property="og:title" content="UDR GO: Udaipur City Bus App | Mohit Nagda" />
+    <meta property="og:description" content="UDR GO puts Udaipur's 21 city bus routes in one Android app, in English and Hindi, with search and trip planning that work offline." />
+    <meta property="og:image" content="https://mohit-nagda.vercel.app/share-udr-go.jpg" />
+    <meta property="og:image:type" content="image/jpeg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="UDR GO, Udaipur's city buses in one app, with two screens of the app" />
+    <meta property="og:locale" content="en_IN" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:creator" content="@mohitt_19" />
+    <meta name="twitter:title" content="UDR GO: Udaipur City Bus App | Mohit Nagda" />
+    <meta name="twitter:description" content="UDR GO puts Udaipur's 21 city bus routes in one Android app, in English and Hindi, with search and trip planning that work offline." />
+    <meta name="twitter:image" content="https://mohit-nagda.vercel.app/share-udr-go.jpg" />
+    <meta name="twitter:image:alt" content="UDR GO, Udaipur's city buses in one app, with two screens of the app" />
+    <link rel="preload" as="font" type="font/woff2" href="/src/assets/fonts/space-grotesk.woff2" crossorigin />
+    <link rel="preload" as="font" type="font/woff2" href="/src/assets/fonts/inter.woff2" crossorigin />
+    <link rel="preload" as="font" type="font/woff2" href="/src/assets/fonts/icons.woff2" crossorigin />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebPage",
+            "@id": "https://mohit-nagda.vercel.app/udr-go#page",
+            "url": "https://mohit-nagda.vercel.app/udr-go",
+            "name": "UDR GO: Udaipur City Bus App | Mohit Nagda",
+            "description": "UDR GO puts Udaipur's 21 city bus routes in one Android app, in English and Hindi, with search and trip planning that work offline.",
+            "inLanguage": "en-IN",
+            "isPartOf": {
+              "@id": "https://mohit-nagda.vercel.app/#website"
+            },
+            "mainEntity": {
+              "@id": "https://mohit-nagda.vercel.app/udr-go#project"
+            },
+            "dateModified": "2026-12-26T18:00:00+05:30"
+          },
+          {
+            "@type": "MobileApplication",
+            "@id": "https://mohit-nagda.vercel.app/udr-go#project",
+            "name": "UDR GO",
+            "applicationCategory": "TravelApplication",
+            "operatingSystem": "Android 7.0 or newer",
+            "inLanguage": [
+              "en",
+              "hi"
+            ],
+            "description": "Android app for the city buses of Udaipur, with an admin website and a server behind it. Covers 21 routes and more than 250 stops.",
+            "image": "https://mohit-nagda.vercel.app/share-udr-go.jpg",
+            "featureList": [
+              "Bus and stop search",
+              "Trip planning with one change",
+              "Nearby stops",
+              "Help chat in English and Hindi",
+              "Stop alerts",
+              "Works offline"
+            ],
+            "author": {
+              "@type": "Person",
+              "@id": "https://mohit-nagda.vercel.app/#person",
+              "name": "Mohit Nagda",
+              "url": "https://mohit-nagda.vercel.app/"
+            }
+          },
+          {
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Mohit Nagda",
+                "item": "https://mohit-nagda.vercel.app/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "UDR GO",
+                "item": "https://mohit-nagda.vercel.app/udr-go"
+              }
+            ]
+          }
+        ]
+      }
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/udr-go.tsx"></script>
+  </body>
+</html>

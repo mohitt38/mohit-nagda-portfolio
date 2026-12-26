@@ -97,8 +97,9 @@ npm run lint
 ## Project structure
 
 ```text
+index.html, udr-go.html, skyguard-ai.html  One file per page: title, share picture, structured data
 src/
-  stitch/        Main StitchPage layout, RequestStrip, Sections, UdrGoMap and StitchParts
+  stitch/        StitchPage (home), UdrGoPage, SkyguardPage, SiteShell, RequestStrip, Sections, UdrGoMap and StitchParts
     scenes/      Remotion scenes: request flow, UDR GO map, SkyGuard tour
   components/    Shared UI primitives and ContributionGraph
   sections/      Modular page sections
@@ -106,6 +107,8 @@ src/
   config/        Site metadata, contact details, verified links
   theme/         Dark / Light ThemeProvider
   hooks/         Scroll, motion and active-section hooks
+  assets/fonts/  Inter, JetBrains Mono, Space Grotesk and a small icon font
+  prerender.tsx  Page HTML, written into dist/ by scripts/prerender.mjs
 public/
   icons/         19 SVG tech stack logos
   favicon.*      Site icon (SVG and ICO), apple-touch-icon.png for phones
@@ -113,15 +116,22 @@ public/
   udr-go-*.webp  UDR GO app screenshots
   skyguard-live.webp  SkyGuard AI live page with a sample fault
   github-wrapped-2026-*.webp  GitHub Wrapped cards, dark and light
-  stitch-portrait.jpg  Picture shown when the site is shared
+  share-*.jpg    Wide pictures (1200 x 630) shown when a page is shared
+  stitch-portrait.jpg  Portrait named in the structured data
   Mohit-Nagda-Resume.pdf
 ```
+
+### Icons
+
+`src/assets/fonts/icons.woff2` holds only the Material Symbols this site uses. To add one, open this address in Chrome with every icon name in `icon_names` (sorted A to Z), then save the font file it links to:
+
+`https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0&icon_names=...&display=block`
 
 ---
 
 ## Deployment
 
-Deployed on Vercel (`npm run build` -> `dist/`). Security headers, cache policies, and agent discovery link headers are configured in `vercel.json`.
+Deployed on Vercel (`npm run build` -> `dist/`). The build also writes the text of every page into its HTML, so it can be read without JavaScript. Security headers, cache policies, and agent discovery link headers are configured in `vercel.json`.
 
 ## Author
 

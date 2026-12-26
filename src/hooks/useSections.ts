@@ -12,7 +12,7 @@ function subscribe(notify: () => void) {
 
 /** Id of the section the reader is in, or "" above the first one. */
 export function useCurrentSection() {
-  return useSyncExternalStore(subscribe, () => current)
+  return useSyncExternalStore(subscribe, () => current, () => "")
 }
 
 /**

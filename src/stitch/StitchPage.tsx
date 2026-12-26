@@ -6,6 +6,7 @@ import { RequestStrip } from "./RequestStrip"
 import { SectionHeader, SectionRail } from "./Sections"
 import { SkyguardTour } from "./SkyguardTour"
 import { SocialGlyph, StitchContactForm, StitchCopyEmail, StitchHeader, StitchSkills, StitchStackLine, StitchSystemMap, StitchTerminal } from "./StitchParts"
+import { PageField, SiteFooter } from "./SiteShell"
 import { UdrGoMap } from "./UdrGoMap"
 
 export function StitchPage() {
@@ -13,21 +14,8 @@ export function StitchPage() {
 
   return (
     <>
-<div aria-hidden="true" className="page-field">
-  <div className="page-field-grid" />
-  <div className="page-orb page-orb-a" />
-  <div className="page-orb page-orb-b" />
-  <div className="page-beam page-beam-1" />
-  <div className="page-beam page-beam-2" />
-  <div className="page-beam page-beam-3" />
-  <div className="page-dot page-dot-1" />
-  <div className="page-dot page-dot-2" />
-  <div className="page-dot page-dot-3" />
-  <div className="page-dot page-dot-4" />
-  <div className="page-dot page-dot-5" />
-  <div className="page-dot page-dot-6" />
-</div>
-<StitchHeader /><main className="relative z-10 w-full pt-16 min-h-screen"><div className="flex flex-col w-full text-on-surface">
+<PageField />
+<StitchHeader home /><main className="relative z-10 w-full pt-16 min-h-screen"><div className="flex flex-col w-full text-on-surface">
 {/* FIRST SCREEN */}
 <section className="relative w-full max-w-[1280px] mx-auto px-gutter-mobile lg:px-gutter pt-space-xl pb-space-xl lg:pt-margin overflow-hidden" id="home">
 <div className="hero relative">
@@ -412,6 +400,10 @@ export function StitchPage() {
 <span className="px-2 py-1 rounded bg-surface-container">Redis</span>
 </div>
 <div className="flex flex-wrap items-center gap-x-space-md gap-y-space-xs pt-space-xs">
+<a className="inline-flex items-center gap-space-xs font-mono-metric text-mono-metric text-primary hover:text-on-surface transition-colors" href="/udr-go">
+<span className="material-symbols-outlined text-[16px]">arrow_forward</span>
+<span className="">Read the Full Story</span>
+</a>
 <a className="inline-flex items-center gap-space-xs font-mono-metric text-mono-metric text-primary hover:text-on-surface transition-colors" href="#contact">
 <span className="material-symbols-outlined text-[16px]">smartphone</span>
 <span className="">Ask for a Demo →</span>
@@ -464,6 +456,10 @@ export function StitchPage() {
 <span className="px-2 py-1 rounded bg-surface-container">React</span>
 </div>
 <div className="flex flex-wrap items-center gap-x-space-md gap-y-space-xs pt-space-xs">
+<a className="inline-flex items-center gap-space-xs font-mono-metric text-mono-metric text-primary hover:text-on-surface transition-colors" href="/skyguard-ai">
+<span className="material-symbols-outlined text-[16px]">arrow_forward</span>
+<span className="">Read the Full Story</span>
+</a>
 <a className="inline-flex items-center gap-space-xs font-mono-metric text-mono-metric text-primary hover:text-on-surface transition-colors" href="https://skyguardai-live.vercel.app" rel="noopener noreferrer" target="_blank">
 <span className="material-symbols-outlined text-[16px]">open_in_new</span>
 <span className="">Live Demo →</span>
@@ -948,7 +944,7 @@ export function StitchPage() {
 <div className="mx-auto flex max-w-[1280px] flex-col gap-space-xl px-gutter-mobile lg:px-gutter">
 <SectionHeader id="faq" line="In a hurry? Here are the short answers." note="COMMON QUESTIONS" title="Straight answers about Mohit Nagda." titleId="faq-heading" />
 <p className="max-w-3xl font-body-md text-body-md text-on-surface-variant">
-Short facts about my work. AI assistants can read the same facts in <a className="text-primary hover:underline" href="/llms.txt">/llms.txt</a>, <a className="text-primary hover:underline" href="/llms-full.txt">/llms-full.txt</a>, and <a className="text-primary hover:underline" href="/profile.md">/profile.md</a>.
+Short facts about my work. AI assistants can read the same facts in <a className="text-primary underline underline-offset-2 hover:text-on-surface" href="/llms.txt">/llms.txt</a>, <a className="text-primary underline underline-offset-2 hover:text-on-surface" href="/llms-full.txt">/llms-full.txt</a>, and <a className="text-primary underline underline-offset-2 hover:text-on-surface" href="/profile.md">/profile.md</a>.
 </p>
 <dl className="grid grid-cols-1 gap-space-md md:grid-cols-2">
 {faq.map((item) => (
@@ -1023,7 +1019,7 @@ Short facts about my work. AI assistants can read the same facts in <a className
 </div>
 </section>
 </div>
-</div></main><footer className="w-full bg-surface-container-lowest mt-margin"><div className="max-w-[1280px] mx-auto px-gutter-mobile lg:px-gutter py-space-xl flex flex-col xl:flex-row items-start xl:items-center justify-between gap-space-lg"><div className="flex flex-col gap-space-xs"><div className="flex items-center gap-space-sm"><img alt="Mohit Nagda logo" className="h-6 w-6" height={24} loading="lazy" src="/favicon.svg" width={24}/><span className="font-headline-sm text-headline-sm text-on-surface uppercase">Mohit Nagda</span></div><p className="font-mono-meta text-mono-meta text-on-surface-variant">Aspiring AI Engineer and Full-Stack Engineer</p></div><div className="flex flex-wrap items-center gap-x-space-md gap-y-space-sm lg:gap-x-space-lg font-mono-metric text-mono-metric"><a className="flex items-center gap-space-xs text-on-surface-variant hover:text-primary transition-colors" href="https://github.com/mohitt38" rel="noopener noreferrer" target="_blank"><span className="material-symbols-outlined text-[16px]">code</span><span className="">GitHub</span></a><a className="flex items-center gap-space-xs text-on-surface-variant hover:text-primary transition-colors" href="https://www.linkedin.com/in/mohitnagda/" rel="noopener noreferrer" target="_blank"><SocialGlyph name="linkedin" /><span>LinkedIn</span></a><a className="flex items-center gap-space-xs text-on-surface-variant hover:text-primary transition-colors" href="https://www.instagram.com/_.mohiittt__/" rel="noopener noreferrer" target="_blank"><SocialGlyph name="instagram" /><span>Instagram</span></a><a className="flex items-center gap-space-xs text-on-surface-variant hover:text-primary transition-colors" href="https://x.com/mohitt_19" rel="noopener noreferrer" target="_blank"><SocialGlyph name="x" /><span>X</span></a><a className="flex items-center gap-space-xs text-on-surface-variant hover:text-primary transition-colors" href="mailto:nagdamohit19@gmail.com"><span className="material-symbols-outlined text-[16px]">mail</span><span>nagdamohit19@gmail.com</span></a><a className="flex items-center gap-space-xs text-on-surface-variant hover:text-primary transition-colors" href="https://wa.me/919601258617" rel="noopener noreferrer" target="_blank"><span className="material-symbols-outlined text-[16px]">chat</span><span className="">+91 96012 58617</span></a></div></div><div className="max-w-[1280px] mx-auto px-gutter-mobile lg:px-gutter py-space-md flex flex-col sm:flex-row items-start sm:items-center justify-between gap-space-sm"><div className="flex flex-col gap-1 font-mono-meta text-mono-meta text-outline"><span>© 2026 Mohit Nagda. All rights reserved.</span><span>My ideas and decisions, with coding help from Claude Code and Codex.</span></div><span className="font-mono-meta text-mono-meta text-outline">Udaipur, India</span></div></footer>
+</div></main><SiteFooter />
     </>
   )
 }

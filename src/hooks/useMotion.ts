@@ -1,4 +1,4 @@
-import { useEffect, useState, useSyncExternalStore, type RefObject } from "react"
+import { useEffect, useLayoutEffect, useState, useSyncExternalStore, type RefObject } from "react"
 
 const lessMotion = "(prefers-reduced-motion: reduce)"
 
@@ -14,12 +14,17 @@ function watchMotion(notify: () => void) {
 
 /** False for visitors who asked their device for less motion. */
 export function useMotionAllowed() {
-  return useSyncExternalStore(watchMotion, motionAllowed)
+  return useSyncExternalStore(watchMotion, motionAllowed, () => false)
 }
 
 /** Lets every [data-reveal] element arrive gently the first time it is seen (styles in index.css). */
 export function useReveals() {
-  useEffect(() => {
+  useLayoutEffect(() => {
+    const items = document.querySelectorAll("[data-reveal]")
+    // The page is readable before this code runs, so what is already on screen stays still.
+    for (const item of items) if (item.getBoundingClientRect().top < window.innerHeight) item.setAttribute("data-seen", "still")
+    document.documentElement.classList.toggle("motion", motionAllowed())
+
     const observer = new IntersectionObserver(
       (entries) => {
         for (const entry of entries) {
@@ -30,7 +35,7 @@ export function useReveals() {
       },
       { rootMargin: "0px 0px -8% 0px" },
     )
-    for (const element of document.querySelectorAll("[data-reveal]")) observer.observe(element)
+    for (const item of items) if (!item.hasAttribute("data-seen")) observer.observe(item)
     return () => observer.disconnect()
   }, [])
 }

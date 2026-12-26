@@ -1,12 +1,4 @@
-import {
-  createContext,
-  useCallback,
-  useContext,
-  useEffect,
-  useMemo,
-  useState,
-  type ReactNode,
-} from "react"
+import { createContext, useCallback, useContext, useMemo, useSyncExternalStore, type ReactNode } from "react"
 
 export type Theme = "dark" | "light"
 
@@ -20,21 +12,18 @@ type ThemeContextValue = {
 const STORAGE_KEY = "theme-choice"
 const ThemeContext = createContext<ThemeContextValue | null>(null)
 
-function readTheme(): Theme {
-  try {
-    if (localStorage.getItem(STORAGE_KEY) === "dark") return "dark"
-  } catch {
-    /* ignore */
+// The script in the page head puts the theme on <html> before anything is drawn. That class is the only source.
+const listeners = new Set<() => void>()
+
+function subscribe(notify: () => void) {
+  listeners.add(notify)
+  return () => {
+    listeners.delete(notify)
   }
-  return "light"
 }
 
-function saveTheme(theme: Theme) {
-  try {
-    localStorage.setItem(STORAGE_KEY, theme)
-  } catch {
-    /* ignore */
-  }
+function currentTheme(): Theme {
+  return document.documentElement.classList.contains("dark") ? "dark" : "light"
 }
 
 function applyTheme(theme: Theme) {
@@ -46,30 +35,18 @@ function applyTheme(theme: Theme) {
   if (meta) meta.setAttribute("content", theme === "light" ? "#F7F8FA" : "#18202b")
   const scheme = document.querySelector('meta[name="color-scheme"]')
   if (scheme) scheme.setAttribute("content", theme)
+  try {
+    localStorage.setItem(STORAGE_KEY, theme)
+  } catch {
+    /* ignore */
+  }
+  for (const notify of listeners) notify()
 }
 
 export function ThemeProvider({ children }: { children: ReactNode }) {
-  const [theme, setThemeState] = useState<Theme>(() =>
-    typeof document === "undefined" ? "light" : readTheme(),
-  )
-
-  useEffect(() => {
-    applyTheme(theme)
-  }, [theme])
-
-  const setTheme = useCallback((next: Theme) => {
-    setThemeState(next)
-    saveTheme(next)
-  }, [])
-
-  const toggleTheme = useCallback(() => {
-    setTheme(theme === "dark" ? "light" : "dark")
-  }, [setTheme, theme])
-
-  const value = useMemo(
-    () => ({ theme, setTheme, toggleTheme }),
-    [theme, setTheme, toggleTheme],
-  )
+  const theme = useSyncExternalStore<Theme>(subscribe, currentTheme, () => "light")
+  const toggleTheme = useCallback(() => applyTheme(theme === "dark" ? "light" : "dark"), [theme])
+  const value = useMemo(() => ({ theme, setTheme: applyTheme, toggleTheme }), [theme, toggleTheme])
 
   return <ThemeContext.Provider value={value}>{children}</ThemeContext.Provider>
 }

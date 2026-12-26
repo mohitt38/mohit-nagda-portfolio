@@ -42,7 +42,9 @@ export function StitchThemeSwitch() {
   )
 }
 
-export function StitchHeader() {
+/** On the project pages the menu links lead back to the home page. */
+export function StitchHeader({ home = false }: { home?: boolean }) {
+  const base = home ? "" : "/"
   const [open, setOpen] = useState(false)
   const section = useCurrentSection()
 
@@ -50,7 +52,7 @@ export function StitchHeader() {
     <header className="fixed top-0 right-0 left-0 z-50 bg-surface/85 shadow-[0_1px_8px_rgba(0,0,0,0.45)] backdrop-blur-md">
       <div className="mx-auto flex h-16 max-w-[1280px] items-center justify-between gap-space-sm px-gutter-mobile lg:px-gutter">
         <div className="flex min-w-0 items-center gap-space-sm">
-          <a className="flex min-w-0 items-center gap-space-sm" href="#home">
+          <a className="flex min-w-0 items-center gap-space-sm" href={home ? "#home" : "/"}>
             <img alt="Mohit Nagda logo" className="h-8 w-8 shrink-0" height={32} src="/favicon.svg" width={32} />
             <span className="truncate font-headline-sm text-headline-sm tracking-tight text-on-surface uppercase">Mohit Nagda</span>
           </a>
@@ -65,7 +67,7 @@ export function StitchHeader() {
                 className={`relative py-1 font-label-ui text-label-ui transition-colors after:absolute after:inset-x-0 after:-bottom-0.5 after:h-0.5 after:origin-left after:rounded-full after:bg-primary after:transition-transform after:duration-300 hover:text-on-surface ${
                   here ? "text-on-surface after:scale-x-100" : "text-on-surface-variant after:scale-x-0"
                 }`}
-                href={link.href}
+                href={base + link.href}
               >
                 {link.label}
               </a>
@@ -83,7 +85,7 @@ export function StitchHeader() {
           </a>
           <a
             className="hidden items-center justify-center rounded bg-primary px-space-sm py-2 font-mono-metric text-mono-metric font-medium text-on-primary transition-colors hover:bg-primary-fixed-dim sm:inline-flex sm:px-space-md"
-            href="#contact"
+            href={`${base}#contact`}
           >
             Let's Talk
           </a>
@@ -105,7 +107,7 @@ export function StitchHeader() {
               <a
                 key={link.href}
                 className="rounded px-space-sm py-space-sm font-label-ui text-label-ui text-on-surface hover:bg-surface-container-high"
-                href={link.href}
+                href={base + link.href}
                 onClick={() => setOpen(false)}
               >
                 {link.label}
@@ -120,7 +122,7 @@ export function StitchHeader() {
             </a>
             <a
               className="rounded bg-primary px-space-sm py-space-sm text-center font-label-ui text-label-ui font-medium text-on-primary sm:hidden"
-              href="#contact"
+              href={`${base}#contact`}
               onClick={() => setOpen(false)}
             >
               Let's Talk
@@ -475,7 +477,7 @@ export function StitchSystemMap() {
             </div>
             <div className="flex flex-col gap-space-xs">
               <span className="font-mono-meta text-mono-meta text-outline uppercase">AREA</span>
-              <h4 className="font-headline-sm text-headline-sm text-on-surface">{node.title}</h4>
+              <h3 className="font-headline-sm text-headline-sm text-on-surface">{node.title}</h3>
             </div>
             <div className="flex flex-col gap-space-xs">
               <span className="font-mono-meta text-mono-meta text-outline uppercase">WHAT IT DOES</span>

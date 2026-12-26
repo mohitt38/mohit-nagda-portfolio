@@ -10,12 +10,12 @@ const steps = [
 ]
 
 /** A real picture of the live dashboard. The camera visits each step while its box lights up. */
-export function SkyguardTour() {
+export function SkyguardTour({ wide = false }: { wide?: boolean }) {
   const motion = useMotionAllowed()
   const [step, setStep] = useState(-1)
 
   return (
-    <div className="flex w-full flex-col gap-space-sm rounded-lg bg-surface-container-lowest p-space-md font-mono-meta text-[12px] shadow-inner lg:w-1/2" data-reveal="right">
+    <div className={`flex w-full flex-col gap-space-sm rounded-lg bg-surface-container-lowest p-space-md font-mono-meta text-[12px] shadow-inner ${wide ? "" : "lg:w-1/2"}`} data-reveal="right">
       <div className="flex items-center justify-between gap-space-sm pb-space-xs">
         <span className="text-outline">EXAMPLE // SENSOR CHECK</span>
         <span className="text-right text-primary">SAMPLE DATA</span>

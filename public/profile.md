@@ -45,13 +45,13 @@ Mohit Nagda is an aspiring AI engineer and full-stack engineer based in Udaipur,
 
 ## Featured projects
 
-1. **UDR GO** - Public transport platform for Udaipur: bilingual passenger app, admin console and backend. Covers 21 routes and 310 stops, with offline route search.  
+1. **UDR GO** - Public transport platform for Udaipur: bilingual passenger app, admin console and backend. Covers 21 routes and more than 250 stops, with offline route search.  
    Stack: React Native (Expo), Next.js, TypeScript, FastAPI, PostgreSQL + PostGIS, Redis.  
-   Private repository, demo on request
+   Page: https://mohit-nagda.vercel.app/udr-go | Private repository, demo on request
 
 2. **SkyGuard AI** - Fault detection for automatic weather station sensors, with an explanation for each alert. Team of three; Mohit worked on AI/ML, detection and APIs.  
    Stack: Python, FastAPI, scikit-learn, SHAP, React.  
-   Demo: https://skyguardai-live.vercel.app | Repo: https://github.com/mohitt38/SkyGuard-AI
+   Page: https://mohit-nagda.vercel.app/skyguard-ai | Demo: https://skyguardai-live.vercel.app | Repo: https://github.com/mohitt38/SkyGuard-AI
 
 3. **AgriNova** - Farming advice chatbot with multilingual RAG (Hindi, English, Punjabi).  
    Stack: Gemini API, LangChain, ChromaDB, Streamlit.  

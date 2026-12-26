@@ -1,5 +1,42 @@
 @import "tailwindcss";
 
+/* Fonts live in src/assets/fonts. icons.woff2 holds only the icons this site uses.
+   To add an icon, download a new file: see "Icons" in README.md. */
+@font-face {
+  font-family: "Inter";
+  font-weight: 400 600;
+  font-display: swap;
+  src: url("./assets/fonts/inter.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "JetBrains Mono";
+  font-weight: 400 500;
+  font-display: swap;
+  src: url("./assets/fonts/jetbrains-mono.woff2") format("woff2");
+}
+
+/* Stands in on Windows until JetBrains Mono arrives, scaled to the same letter width so no line moves. */
+@font-face {
+  font-family: "JetBrains Mono Stand-in";
+  src: local("Consolas");
+  size-adjust: 109.13%;
+}
+
+@font-face {
+  font-family: "Space Grotesk";
+  font-weight: 500 600;
+  font-display: swap;
+  src: url("./assets/fonts/space-grotesk.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "Material Symbols Outlined";
+  font-weight: 400;
+  font-display: block;
+  src: url("./assets/fonts/icons.woff2") format("woff2");
+}
+
 :root,
 html.dark {
   --background: #18202b;
@@ -52,8 +89,8 @@ html.light {
   --surface-container-high: #f0f2f5;
   --surface-container-highest: #e5e8ed;
   --on-surface: #171a21;
-  --on-surface-variant: #687180;
-  --outline: #687180;
+  --on-surface-variant: #5f6877;
+  --outline: #5f6877;
   --outline-variant: #e5e8ed;
   --primary: #1d4ed8;
   --on-primary: #ffffff;
@@ -92,8 +129,8 @@ html.light {
   --font-body-md: "Inter", ui-sans-serif, system-ui, sans-serif;
   --font-body-sm: "Inter", ui-sans-serif, system-ui, sans-serif;
   --font-label-ui: "Inter", ui-sans-serif, system-ui, sans-serif;
-  --font-mono-meta: "JetBrains Mono", ui-monospace, monospace;
-  --font-mono-metric: "JetBrains Mono", ui-monospace, monospace;
+  --font-mono-meta: "JetBrains Mono", "JetBrains Mono Stand-in", ui-monospace, monospace;
+  --font-mono-metric: "JetBrains Mono", "JetBrains Mono Stand-in", ui-monospace, monospace;
   --text-display-xl: 56px;
   --text-display-xl--line-height: 64px;
   --text-display-xl--letter-spacing: -0.03em;
@@ -560,6 +597,9 @@ html.light .theme-only-light {
     letter-spacing: normal;
     text-transform: none;
     display: inline-block;
+    flex-shrink: 0;
+    width: 1em;
+    overflow: hidden;
     white-space: nowrap;
     word-wrap: normal;
     direction: ltr;
@@ -568,11 +608,6 @@ html.light .theme-only-light {
   }
 }
 
-/* Google's icon stylesheet sets 24px outside any layer, which beats the size classes. */
-.material-symbols-outlined.text-\[14px\] { font-size: 14px; }
-.material-symbols-outlined.text-\[16px\] { font-size: 16px; }
-.material-symbols-outlined.text-\[18px\] { font-size: 18px; }
-.material-symbols-outlined.text-\[20px\] { font-size: 20px; }
 
 .scanline-effect {
   animation: scanbeam 4s ease-in-out infinite;
@@ -1459,7 +1494,7 @@ html.light .theme-only-light {
     opacity: 0;
   }
 
-  html.motion [data-reveal][data-seen] {
+  html.motion [data-reveal][data-seen=""] {
     animation: arrive 0.75s cubic-bezier(0.16, 1, 0.3, 1) var(--wait, 0ms) backwards;
   }
 }

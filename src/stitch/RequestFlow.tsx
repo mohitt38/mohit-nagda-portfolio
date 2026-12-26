@@ -37,7 +37,7 @@ export function RequestFlow({ request, lit = allOn, done = 1, rings = none }: Re
               ) : null}
               {rings[index] > 0 && rings[index] < 1 ? <span className="req-ring" style={{ scale: 1 + rings[index] * 0.7, opacity: 0.7 * (1 - rings[index]) }} /> : null}
             </span>
-            <span className="req-title" style={{ opacity: 0.55 + 0.45 * lit[index] }}>
+            <span className="req-title" style={{ opacity: 0.68 + 0.32 * lit[index] }}>
               {item.title}
             </span>
             <span className="req-tech">{item.tech}</span>

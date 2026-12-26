@@ -34,7 +34,7 @@ export function UdrGoMap() {
         <div className="flex flex-col gap-1">
           <span className="font-mono-meta text-mono-meta text-outline uppercase">Coverage</span>
           <span className="font-headline-lg text-[26px] leading-[34px] font-medium tracking-[-0.02em] whitespace-nowrap text-on-surface">
-            <CountUp value="21" /> routes, <CountUp value="310" /> stops
+            <CountUp value="21" /> routes, <CountUp value="250" />+ stops
           </span>
         </div>
         <div aria-label="Pick a line and the bus rides it" className="flex flex-col gap-space-sm" role="group">
