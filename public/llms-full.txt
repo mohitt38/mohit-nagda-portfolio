@@ -5,7 +5,7 @@
 > Short index: https://mohit-nagda.vercel.app/llms.txt
 > Markdown twin: https://mohit-nagda.vercel.app/profile.md
 
-Last updated: 2026-12-26
+Last updated: 2026-12-30
 
 ## Identity
 
@@ -43,7 +43,7 @@ Python, FastAPI, Flask, PostgreSQL, React, Next.js, React Native, TypeScript, ge
 
 ## Projects
 
-1. UDR GO - Public transport platform for Udaipur: bilingual passenger app, admin console and backend. Covers 21 routes and more than 250 stops, with offline route search
+1. UDR GO - Public transport platform for Udaipur: bilingual passenger app, admin console and backend. Covers 21 routes and more than 250 stops, with a live bus map and offline route search
    Stack: React Native (Expo), Next.js, TypeScript, FastAPI, PostgreSQL + PostGIS, Redis
    Page: https://mohit-nagda.vercel.app/udr-go | Private repository, demo on request
 

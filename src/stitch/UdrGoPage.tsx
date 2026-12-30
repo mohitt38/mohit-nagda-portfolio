@@ -10,17 +10,23 @@ const passenger: readonly Point[] = [
   { icon: "wifi_off", title: "Use it offline", text: "All routes and stops are saved in the app. Search, trip planning and the help chat work without internet." },
 ]
 
+const live = [
+  { src: "/udr-go-conductor.webp", alt: "UDR GO page of the conductor: the trip is on and passengers can see the bus", title: "The conductor starts the trip", text: "One touch on “Start trip”, and the conductor’s phone sends the place of the bus until the trip ends. Staff allow each phone first." },
+  { src: "/udr-go-hindi.webp", alt: "UDR GO live map in Hindi, with a practice bus six stops away from Delhi Gate", title: "Passengers see it on the map", text: "The bus moves along its line. The app counts the stops and the kilometres that are left, in English or Hindi." },
+  { src: "/udr-go-alarm.webp", alt: "UDR GO alarm: the bus is almost at Delhi Gate", title: "The phone rings in time", text: "Touch the bell beside a stop. The alarm rings before the bus gets there, also when the phone is locked." },
+]
+
 const parts: readonly Point[] = [
   { icon: "smartphone", title: "Passenger app", tech: "React Native (Expo), TypeScript, Kotlin", text: "An Android app in English and Hindi. It works out trips on the phone itself, so nobody has to wait for the server. Browsing needs no account." },
-  { icon: "devices", title: "Admin website", tech: "Next.js, React", text: "Staff sign in with a password and an email code. They manage routes, stops, buses and drivers, and send messages to passengers." },
-  { icon: "dns", title: "Server", tech: "FastAPI, PostgreSQL + PostGIS, Redis", text: "Serves the routes, finds nearby stops, handles accounts and limits repeated requests. More than 90 tests check every change before it goes in." },
+  { icon: "devices", title: "Admin website", tech: "Next.js, React", text: "Staff sign in with a password and an email code. They manage routes, stops, buses and drivers, connect the conductors’ phones, and send messages to passengers." },
+  { icon: "dns", title: "Server", tech: "FastAPI, PostgreSQL + PostGIS, Redis", text: "Serves the routes, finds nearby stops, handles accounts and checks each position of a live bus. More than 200 tests check every change before it goes in." },
 ]
 
 const screens = [
   { src: "/udr-go-search.webp", alt: "UDR GO search for Delhi Gate, showing every bus that stops there", name: "Search" },
+  { src: "/udr-go-plan.webp", alt: "UDR GO trip planner with five direct buses from Surajpol to Fatehpura", name: "Trip plan" },
   { src: "/udr-go-chat.webp", alt: "UDR GO help chat answering how to go from Surajpol to Fatehpura", name: "Help chat" },
   { src: "/udr-go-stop-alert.webp", alt: "UDR GO route PM4 with a stop alert switched on for Delhi Gate", name: "Stop alert" },
-  { src: "/udr-go-hindi.webp", alt: "UDR GO list of routes in Hindi", name: "Hindi" },
 ]
 
 export function UdrGoPage() {
@@ -48,13 +54,13 @@ export function UdrGoPage() {
         no="01"
         note="UDR GO is a personal project. It is not an official app of any bus operator."
         tech={["React Native (Expo)", "TypeScript", "Next.js", "FastAPI", "PostgreSQL + PostGIS", "Redis"]}
-        text="UDR GO is an Android app for the city buses of Udaipur, India, in English and Hindi. It covers 21 routes and more than 250 stops. I designed and built all three parts: the passenger app, the admin website for staff and the server behind both."
+        text="UDR GO is an Android app for the city buses of Udaipur, India, in English and Hindi. It covers 21 routes and more than 250 stops, and shows a bus on the live map while its conductor shares it. I designed and built all three parts: the passenger app, the admin website for staff and the server behind both."
         title="UDR GO: Udaipur’s city buses in one app"
       >
         <div className="w-full rounded-xl bg-surface-container-low p-space-lg shadow-lg">
           <div className="mx-auto grid w-full max-w-[480px] grid-cols-2 gap-space-md sm:gap-space-lg">
-            <img alt="UDR GO home screen showing nearby Udaipur bus stops and the buses at each stop" className="phone sm:mb-10" decoding="async" fetchPriority="high" height={1280} src="/udr-go-home.webp" width={640} />
-            <img alt="UDR GO trip planner showing a direct bus from Sukhadia Circle to Dabok Airport" className="phone sm:mt-10" decoding="async" height={1280} src="/udr-go-plan.webp" width={640} />
+            <img alt="UDR GO home screen showing nearby Udaipur bus stops and the buses at each stop" className="phone sm:mb-10" decoding="async" fetchPriority="high" height={1169} src="/udr-go-home.webp" width={540} />
+            <img alt="UDR GO live map with a practice bus on route PM4, six stops and 2.6 km away from Delhi Gate" className="phone sm:mt-10" decoding="async" height={1169} src="/udr-go-live.webp" width={540} />
           </div>
         </div>
       </ProjectIntro>
@@ -68,6 +74,30 @@ export function UdrGoPage() {
             </li>
           ))}
         </ul>
+      </ProjectPart>
+      <ProjectPart label="Live buses" line="Built for all 21 routes and tested with practice buses, so the pictures say “Demo”. The first real trip needs the bus company’s agreement." title="See where the bus is">
+        <ol className="grid gap-space-md md:grid-cols-3">
+          {live.map((step, index) => (
+            <li key={step.src} className="flex flex-col gap-space-lg rounded-xl bg-surface-container-low p-space-lg shadow-sm" data-reveal="">
+              <div className="flex flex-col gap-space-sm">
+                <span className="font-mono-meta text-mono-meta text-primary">{`0${index + 1}`}</span>
+                <h3 className="font-headline-sm text-headline-sm">{step.title}</h3>
+                <p className="font-body-md text-body-md text-on-surface-variant">{step.text}</p>
+              </div>
+              <img alt={step.alt} className="phone mx-auto mt-auto w-full max-w-[250px]" decoding="async" height={1169} loading="lazy" src={step.src} width={540} />
+            </li>
+          ))}
+        </ol>
+        <figure className="flex flex-col gap-space-sm rounded-xl bg-surface-container-low p-space-md shadow-sm" data-reveal="">
+          <img alt="UDR GO admin website with a map of two practice buses and a list of their next stops" className="h-auto w-full rounded-lg" decoding="async" height={855} loading="lazy" src="/udr-go-admin-live.webp" width={1440} />
+          <figcaption className="font-body-sm text-body-sm text-on-surface-variant">
+            Staff see the same buses on the admin website. Names and numbers in the picture are samples. Map data ©{" "}
+            <a className="text-primary underline-offset-4 hover:underline" href="https://www.openstreetmap.org/copyright" rel="noopener noreferrer" target="_blank">
+              OpenStreetMap contributors
+            </a>
+            .
+          </figcaption>
+        </figure>
       </ProjectPart>
       <div className="scroll-mt-16" id="map">
         <ProjectPart label="The network" line="Pick a line and watch the bus ride it from stop to stop." title="The routes on a map">
@@ -85,13 +115,14 @@ export function UdrGoPage() {
         <div className="grid gap-space-md lg:grid-cols-2">
           <StateList
             icon="check_circle"
-            items={["The Android app installs on Android 7 or newer.", "All 21 routes are in the app, in both languages.", "The admin website, the server and the database are online."]}
+            items={["The Android app installs on Android 7 or newer.", "All 21 routes are in the app, in both languages.", "The admin website, the server and the database are online.", "The live map and the stop alarm are in the app, tested with practice buses."]}
             title="Works today"
           />
           <StateList
             icon="arrow_forward"
             items={[
-              "Live bus positions: the server is ready, but a bus company has to share its data first.",
+              "The first real bus on the live map: the bus company has to agree first.",
+              "Some stop places: the bus company has not checked them yet. Where the app is not sure, it says “Approximate place”.",
               "Timetable and fares: there is no official source yet, so the app says so instead of guessing.",
               "Google Play and iPhone: not released yet.",
             ]}

@@ -1,9 +1,9 @@
 import { useId, useMemo } from "react"
 import { busLines, mapPlaces, mapSize, type BusLine } from "../../data/busLines"
-import { dotsPath, frameMap, pathTo, pointAt, stopDistances, type MapView } from "./mapMath"
+import { dotsPath, frameMap, pathTo, pointAt, pointDistances, type MapView } from "./mapMath"
 
-const measured = busLines.map((line) => ({ line, distances: stopDistances(line.path) }))
-const everyStop = dotsPath([...new Map(busLines.flatMap((line) => line.path).map((point) => [point.join(), point])).values()])
+const measured = busLines.map((line) => ({ line, distances: pointDistances(line.path) }))
+const everyStop = dotsPath([...new Map(busLines.flatMap((line) => line.stops.map((index) => line.path[index])).map((point) => [point.join(), point])).values()])
 
 const labelSides = {
   left: { dx: -11, dy: 4, anchor: "end" },
@@ -55,7 +55,7 @@ export function MapCanvas({ width, height, left, line, view, drawn = 1, glow = 1
   const total = active.distances[active.distances.length - 1]
   const distance = ridden ?? total
   const [busX, busY] = toScreen(...pointAt(active.line.path, active.distances, distance))
-  const passed = active.line.path.filter((_, index) => active.distances[index] <= distance + 0.5)
+  const passed = active.line.stops.filter((index) => active.distances[index] <= distance + 0.5).map((index) => active.line.path[index])
   const tagHalf = (tag?.length ?? 0) * 3.8 + 14
   const tagX = Math.min(width - tagHalf - 8, Math.max(left + tagHalf + 8, busX))
   const busBox = { x: busX, y: busY, width: 32, height: 32 }

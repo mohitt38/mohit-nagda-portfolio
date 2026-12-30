@@ -361,20 +361,24 @@ export function StitchPage() {
 <h3 className="font-headline-lg text-headline-lg text-on-surface">UDR GO - Udaipur City Bus App</h3>
 <p className="font-headline-sm text-headline-sm text-on-surface">My biggest project: one app for the buses of my city.</p>
 <p className="font-body-md text-body-md text-on-surface-variant">
-              A public transport platform for Udaipur that I designed and built: a passenger app, an admin console for staff, and the backend behind both. Riders can find buses, plan a trip and save their daily commute in English or Hindi.
+              A public transport platform for Udaipur that I designed and built: a passenger app, an admin console for staff, and the backend behind both. Riders can find buses, plan a trip and follow a shared bus on the live map, in English or Hindi.
             </p>
 <ul className="flex flex-col gap-space-sm font-body-md text-body-md text-on-surface-variant list-none">
+<li className="flex items-start gap-space-sm">
+<span aria-hidden="true" className="material-symbols-outlined text-primary text-[18px] mt-[3px] shrink-0" data-icon="check_circle" />
+<span>Live bus map, with an alarm that rings before your stop</span>
+</li>
 <li className="flex items-start gap-space-sm">
 <span aria-hidden="true" className="material-symbols-outlined text-primary text-[18px] mt-[3px] shrink-0" data-icon="check_circle" />
 <span>Route search and trip planner that also work offline</span>
 </li>
 <li className="flex items-start gap-space-sm">
 <span aria-hidden="true" className="material-symbols-outlined text-primary text-[18px] mt-[3px] shrink-0" data-icon="check_circle" />
-<span>Share My Bus, stop-arrival alerts and one-tap SOS for safety</span>
+<span>Route sharing and emergency call buttons for safety</span>
 </li>
 <li className="flex items-start gap-space-sm">
 <span aria-hidden="true" className="material-symbols-outlined text-primary text-[18px] mt-[3px] shrink-0" data-icon="check_circle" />
-<span>Admin console with two-step sign-in for routes, buses and notices</span>
+<span>Admin console with two-step sign-in for routes, live buses and notices</span>
 </li>
 <li className="flex items-start gap-space-sm">
 <span aria-hidden="true" className="material-symbols-outlined text-primary text-[18px] mt-[3px] shrink-0" data-icon="check_circle" />
@@ -417,8 +421,8 @@ export function StitchPage() {
 <span className="text-primary text-right">ENGLISH + हिंदी</span>
 </div>
 <div className="mx-auto grid w-full max-w-[520px] grid-cols-2 gap-space-md pt-space-sm pb-space-xs sm:gap-space-lg sm:px-space-md">
-<img alt="UDR GO home screen showing nearby Udaipur bus stops and the buses at each stop" className="phone sm:mb-10" decoding="async" height={1280} loading="lazy" src="/udr-go-home.webp" width={640}/>
-<img alt="UDR GO trip planner showing a direct bus from Sukhadia Circle to Dabok Airport" className="phone sm:mt-10" decoding="async" height={1280} loading="lazy" src="/udr-go-plan.webp" width={640}/>
+<img alt="UDR GO home screen showing nearby Udaipur bus stops and the buses at each stop" className="phone sm:mb-10" decoding="async" height={1169} loading="lazy" src="/udr-go-home.webp" width={540}/>
+<img alt="UDR GO live map with a practice bus on route PM4, six stops and 2.6 km away from Delhi Gate" className="phone sm:mt-10" decoding="async" height={1169} loading="lazy" src="/udr-go-live.webp" width={540}/>
 </div>
 </div>
 </div>
@@ -930,7 +934,7 @@ export function StitchPage() {
 <div className="py-space-sm flex grow items-center justify-between gap-space-sm">
 <div className="flex flex-col">
 <span className="font-headline-sm text-headline-sm text-on-surface">Data Science, ML, DL &amp; NLP Bootcamp</span>
-<span className="font-mono-meta text-mono-meta text-on-surface-variant">Krish Naik • 2024</span>
+<span className="font-mono-meta text-mono-meta text-on-surface-variant">Krish Naik • 2025</span>
 </div>
 <span aria-hidden="true" className="material-symbols-outlined shrink-0 text-primary text-[18px]" data-icon="verified" />
 </div>

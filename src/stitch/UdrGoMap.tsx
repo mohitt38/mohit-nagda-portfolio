@@ -59,7 +59,7 @@ export function UdrGoMap() {
             })}
           </div>
         </div>
-        <p className="font-body-sm text-body-sm text-on-surface-variant">Seven of the 21 routes, drawn from the stop locations saved in the app.</p>
+        <p className="font-body-sm text-body-sm text-on-surface-variant">Seven of the 21 routes, drawn along the same roads as in the app.</p>
       </div>
     </div>
   )

@@ -51,7 +51,7 @@ All 19 tool and framework logos showcased on the portfolio:
 ## Features
 
 - **One request, through the stack**: the first animation follows a real request in four of the projects, from the app to the backend, the data and the AI, and back. A thin line then joins every section as you scroll
-- Bus map of Udaipur drawn from real UDR GO stop locations: pick one of seven lines and the bus rides it
+- Bus map of Udaipur drawn along the roads of the UDR GO live map: pick one of seven lines and the bus rides it
 - Guided look at a real SkyGuard AI alert
 - Motion plays only while it is on screen, loads only when needed, and is off for visitors who prefer reduced motion
 - **Light (`#f7f8fa`, default) and Dark (`#18202b`)** themes with instant CSS token switching

@@ -37,7 +37,7 @@ export const credentials: Credential[] = [
     id: "bootcamp",
     kind: "Bootcamp",
     title: "Data Science, ML, Deep Learning & NLP - Krish Naik",
-    detail: "End-to-end training across the ML, deep learning, and NLP stack, with project work. 2024.",
+    detail: "End-to-end training across the ML, deep learning, and NLP stack, with project work. 2025.",
   },
 ]
 

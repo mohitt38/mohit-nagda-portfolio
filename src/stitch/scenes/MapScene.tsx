@@ -2,7 +2,7 @@ import { useMemo } from "react"
 import { Easing, interpolate, useCurrentFrame, useVideoConfig } from "remotion"
 import { busLines, type BusLine } from "../../data/busLines"
 import { MapCanvas } from "./MapCanvas"
-import { frameMap, pointAt, stopDistances, type MapView } from "./mapMath"
+import { frameMap, pointAt, pointDistances, type MapView } from "./mapMath"
 import type { SceneInput } from "./Stage"
 
 /** The network is drawn once in the first seconds. The ride after it repeats. */
@@ -23,8 +23,8 @@ const soft = { ...clamp, easing: Easing.bezier(0.16, 1, 0.3, 1) }
 
 /** When the bus reaches and leaves each bigger stop, in seconds after the intro. */
 function planRide(line: BusLine) {
-  const distances = stopDistances(line.path)
-  const places = line.halts.map(([index, name]) => ({ name, distance: distances[index] }))
+  const distances = pointDistances(line.path)
+  const places = line.halts.map(([stop, name]) => ({ name, distance: distances[line.stops[stop]] }))
   let time = zoomIn
   const halts = places.map((place, index) => {
     if (index > 0) time += Math.min(2.6, Math.max(0.8, (place.distance - places[index - 1].distance) / speed))

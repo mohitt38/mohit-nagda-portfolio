@@ -2,7 +2,7 @@
 
 > Aspiring AI engineer and software developer in Udaipur, India. Builds AI features, Python backends, and the web and mobile apps around them. Largest project: UDR GO, a public transport platform for Udaipur. Open to full-time roles, freelance, and collaboration.
 
-Last updated: 2026-12-26. Source pages: https://mohit-nagda.vercel.app/, https://mohit-nagda.vercel.app/llms-full.txt, https://mohit-nagda.vercel.app/profile.md
+Last updated: 2026-12-30. Source pages: https://mohit-nagda.vercel.app/, https://mohit-nagda.vercel.app/llms-full.txt, https://mohit-nagda.vercel.app/profile.md
 
 ## Canonical facts
 
@@ -32,7 +32,7 @@ Last updated: 2026-12-26. Source pages: https://mohit-nagda.vercel.app/, https:/
 
 ## Projects
 
-- [UDR GO](https://mohit-nagda.vercel.app/udr-go): Public transport platform for Udaipur: bilingual passenger app, admin console and backend. Covers 21 routes and more than 250 stops, with offline route search
+- [UDR GO](https://mohit-nagda.vercel.app/udr-go): Public transport platform for Udaipur: bilingual passenger app, admin console and backend. Covers 21 routes and more than 250 stops, with a live bus map and offline route search
 - [SkyGuard AI](https://mohit-nagda.vercel.app/skyguard-ai): Fault detection for automatic weather station sensors, with an explanation for each alert. Team of three; Mohit worked on AI/ML, detection and APIs. Demo: https://skyguardai-live.vercel.app
 - [AgriNova](https://github.com/mohitt38/AgriNova-chatbot): Farming advice chatbot with multilingual RAG (Hindi, English, Punjabi)
 - [Order and Purchase Portals](https://mohit-nagda.vercel.app/#projects): Internal web apps for a pharmaceutical company, covering sales orders and purchase requests

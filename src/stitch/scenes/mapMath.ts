@@ -1,7 +1,7 @@
 import { mapSize, type MapPoint } from "../../data/busLines"
 
-/** Distance from the start of the line to each of its stops. */
-export function stopDistances(path: readonly MapPoint[]) {
+/** Distance from the start of the line to each of its points. */
+export function pointDistances(path: readonly MapPoint[]) {
   let total = 0
   return path.map(([x, y], index) => {
     if (index > 0) total += Math.hypot(x - path[index - 1][0], y - path[index - 1][1])

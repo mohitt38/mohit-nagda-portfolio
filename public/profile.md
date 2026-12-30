@@ -1,6 +1,6 @@
 # Mohit Nagda - Aspiring AI Engineer and Software Developer
 
-Last updated: 2026-12-26. This file is the canonical fact sheet for Mohit Nagda. Portfolio: https://mohit-nagda.vercel.app/
+Last updated: 2026-12-30. This file is the canonical fact sheet for Mohit Nagda. Portfolio: https://mohit-nagda.vercel.app/
 
 ## Summary
 
@@ -45,7 +45,7 @@ Mohit Nagda is an aspiring AI engineer and software developer based in Udaipur, 
 
 ## Featured projects
 
-1. **UDR GO** - Public transport platform for Udaipur: bilingual passenger app, admin console and backend. Covers 21 routes and more than 250 stops, with offline route search.  
+1. **UDR GO** - Public transport platform for Udaipur: bilingual passenger app, admin console and backend. Covers 21 routes and more than 250 stops, with a live bus map and offline route search.  
    Stack: React Native (Expo), Next.js, TypeScript, FastAPI, PostgreSQL + PostGIS, Redis.  
    Page: https://mohit-nagda.vercel.app/udr-go | Private repository, demo on request
 
